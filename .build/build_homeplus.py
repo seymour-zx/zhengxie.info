@@ -402,9 +402,17 @@ def load_pages():
     return pages
 
 
-# 【步骤 13】load_cards：602 行全量读入
+# 【步骤 13】load_cards：602 行全量读入（数据源改为 cards-pages/ 下各 xlsx 逐份读取累加）
 def load_cards():
-    _, rows = read_xlsx(CARDS)
+    # 每个拆分 xlsx 等价于一份 cards.unified.xlsx；按文件名排序后逐份 read_xlsx 并累加，
+    # 保持与旧统一表逐行同序（含 row_seq 重复项的相对顺序）。首页.xlsx 只读第一个 tab。
+    rows = []
+    cards_dir = os.path.join(XLSX, "cards-pages")
+    for name in sorted(os.listdir(cards_dir)):
+        if not name.lower().endswith(".xlsx"):
+            continue
+        _, part = read_xlsx(os.path.join(cards_dir, name))
+        rows.extend(part)
     return rows
 
 
