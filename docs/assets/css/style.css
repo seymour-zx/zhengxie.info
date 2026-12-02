@@ -960,3 +960,38 @@ body.has-notice .scroll-btns { bottom: calc(var(--taskbar-inset, 0px) + 76px); }
 /* T6 修复（2026-08-31）：禁用整页橡皮筋回弹，杜绝 MIUI 把页面 overscroll
    钩成「左滑回桌面」系统手势，避免用户被甩出站点。本产品无下拉刷新，无副作用。 */
 html, body { overscroll-behavior: none; }
+
+/* ═══ 专题导航 hub 频道卡（原 build_homeplus.py 内联 CHANNEL_CSS，2026-12-02 移入）═══ */
+    .channel-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px; }
+    .channel-card {
+      display: flex; flex-direction: column; align-items: flex-start;
+      background: var(--bg, #fff);
+      border: 1px solid var(--gold, #C9A227);
+      border-top: 4px solid var(--red, #9E1B22);
+      border-radius: 12px; padding: 28px 24px;
+      text-decoration: none; color: inherit;
+      transition: transform .18s ease, box-shadow .18s ease;
+    }
+    .channel-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 12px 28px rgba(158,27,34,.16);
+    }
+    .channel-card__icon {
+      width: 52px; height: 52px; border-radius: 12px;
+      display: flex; align-items: center; justify-content: center;
+      font-family: var(--serif, serif); font-size: 26px; font-weight: 700;
+      color: #fff; background: linear-gradient(135deg, #9E1B22, #C0392B);
+      margin-bottom: 16px;
+    }
+    .channel-card__title {
+      font-family: var(--serif, serif); font-size: 22px; color: var(--red, #9E1B22);
+      margin: 0 0 10px;
+    }
+    .channel-card__desc {
+      font-size: 14px; line-height: 1.8; color: var(--text-sub, #555);
+      margin: 0 0 18px; flex: 1;
+    }
+    .channel-card__more {
+      font-size: 14px; font-weight: 600; color: var(--gold-deep, #A8841A);
+    }
+    .channel-card:hover .channel-card__more { color: var(--red, #9E1B22); }

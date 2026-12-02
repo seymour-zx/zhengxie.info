@@ -10,9 +10,6 @@ build_homeplus.py —— 页面生成器
   分派集中在 build_page / output_path，片段内部不做页面判断。
 - 片段：head 元信息（自动）/ GA4（stat_ga4）/ 百度统计（stat_baidu）/ 广告位（ad_slots）/ 搜索框（search_box）/ 导语（channel_intro_enabled+channel_intro）/ 卡片区（dir_path）/ footer / 首次访问声明条
 
-xlsx 读取健壮性（契约 03 §一·B）：
-- 读第一个 tab / 自动识别表头行 / 列乱序不影响 / 额外列安全
-
 排序（契约 03 §二·B，2026-09-30 修订）：
 - 分类按钮 = 分类名首次出现顺序；卡片 = 仅按 row_seq（type 不参与排序），渲染时相邻 type 变化处插 grid-break 分行；py 不自动编号
 
@@ -367,7 +364,7 @@ def rel_prefix(dp):
 
 # 【步骤 14】read_xlsx：首 tab / 自动表头 / 列乱序容错
 # ─────────────────────────────────────────────────────────────
-# xlsx 读取（契约 03 §一·B：第一个 tab / 自动表头 / 列乱序 / 额外列安全）
+# xlsx 读取（第一个 tab / 自动表头 / 列乱序 / 额外列安全）
 # ─────────────────────────────────────────────────────────────
 def read_xlsx(path):
     """读 xlsx 第一个 tab，自动识别表头行，返回 (header, rows)，rows 为 dict 列表。"""
@@ -918,42 +915,7 @@ def build_page(dp, page, cards, pages):
     )
 
 
-# 【步骤 35】CHANNEL_CSS【改写候选：内联样式，为还原旧世界】
-CHANNEL_CSS = """<style>
-    .channel-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px; }
-    .channel-card {
-      display: flex; flex-direction: column; align-items: flex-start;
-      background: var(--bg, #fff);
-      border: 1px solid var(--gold, #C9A227);
-      border-top: 4px solid var(--red, #9E1B22);
-      border-radius: 12px; padding: 28px 24px;
-      text-decoration: none; color: inherit;
-      transition: transform .18s ease, box-shadow .18s ease;
-    }
-    .channel-card:hover {
-      transform: translateY(-4px);
-      box-shadow: 0 12px 28px rgba(158,27,34,.16);
-    }
-    .channel-card__icon {
-      width: 52px; height: 52px; border-radius: 12px;
-      display: flex; align-items: center; justify-content: center;
-      font-family: var(--serif, serif); font-size: 26px; font-weight: 700;
-      color: #fff; background: linear-gradient(135deg, #9E1B22, #C0392B);
-      margin-bottom: 16px;
-    }
-    .channel-card__title {
-      font-family: var(--serif, serif); font-size: 22px; color: var(--red, #9E1B22);
-      margin: 0 0 10px;
-    }
-    .channel-card__desc {
-      font-size: 14px; line-height: 1.8; color: var(--text-sub, #555);
-      margin: 0 0 18px; flex: 1;
-    }
-    .channel-card__more {
-      font-size: 14px; font-weight: 600; color: var(--gold-deep, #A8841A);
-    }
-    .channel-card:hover .channel-card__more { color: var(--red, #9E1B22); }
-  </style>"""
+# 【步骤 35】已执行：频道卡样式已移入 assets/css/style.css，hub 页不再内联 <style>
 
 
 # 【步骤 37】HUB_THEME_SCRIPT【必要冗余：hub 不加载 main.js】
@@ -979,7 +941,7 @@ def build_topics_hub(page, pages, rel):
     """专题导航 hub：完全还原旧世界频道导航页（channel-grid/channel-card + 独立 main，不走统一模板）。
     旧 hub 页 = hero + 标题区 + channel-grid（首字图标卡）+ 非官方声明 + footer；head 内联 channel 样式。"""
     dp = "topics"
-    head = frag_head(page, dp, False, rel, pages) + "\n" + CHANNEL_CSS
+    head = frag_head(page, dp, False, rel, pages)
     cards = []
     for ch in TOPIC_CHANNELS:
         d = ch["path"]
@@ -1017,7 +979,6 @@ def main():
     for dp, page in pages.items():
         html = build_page(dp, page, cards, pages)
         write(os.path.join(BASE, *output_path(dp).split("/")), html)
-# 【步骤 38b】手写页 CSS 戳注入【建议删：pages/* 已带旧戳，逻辑失效】
     print("=" * 50)
     print("生成完成。")
 
