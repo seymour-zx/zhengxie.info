@@ -4,13 +4,13 @@ build_homeplus.py —— 页面生成器
 ================================================================
 读 cards.unified.xlsx + pages.unified.xlsx → 生成全部导航产品页（首页/专题页/专题导航 hub）。
 
-片段化拼装（契约 05 §二，D-16）：
+片段化拼装（D-16）：
 - 页面 = 骨架 + 片段，绝大多数由 pages.unified.xlsx 字段驱动。
   结构性特例仅两处：首页（WebSite JSON-LD）与 topics hub（独立频道模板）；
   分派集中在 build_page / output_path，片段内部不做页面判断。
 - 片段：head 元信息（自动）/ GA4（stat_ga4）/ 百度统计（stat_baidu）/ 广告位（ad_slots）/ 搜索框（search_box）/ 导语（channel_intro_enabled+channel_intro）/ 卡片区（dir_path）/ footer / 首次访问声明条
 
-排序（契约 03 §二·B，2026-09-30 修订）：
+排序（2026-09-30 修订）：
 - 分类按钮 = 分类名首次出现顺序；卡片 = 仅按 row_seq（type 不参与排序），渲染时相邻 type 变化处插 grid-break 分行；py 不自动编号
 
 真理值：xlsx 布尔列统一由 is_true 判定（大小写不敏感，接受 true / 1）。
@@ -69,10 +69,9 @@ JS_VER = asset_ver(os.path.join(BASE, "assets", "js", "main.js"))
 
 # 【步骤 5】统计广告 ID 与脚本片段（唯一权威，2026-12-02 修正）
 # ─────────────────────────────────────────────────────────────
-# 片段库（契约 05 §七：广告编号 = 片段索引；新增需 AdSense 后台建单元拿 slot）
+# 片段库（广告编号 = 片段索引；新增需 AdSense 后台建单元拿 slot）
 # ─────────────────────────────────────────────────────────────
 # 统计/广告 ID 唯一数据源（改 ID 只动这里）
-# 2026-12-02：main.js 的百度 ID 兜底注入已删除，本处为百度 ID 唯一权威
 ADSENSE_CLIENT = "ca-pub-6434243103158481"
 GA4_ID = "G-B880S4NQVK"
 BAIDU_ID = "70e38224e5ebd850150b00a19835a25f"  # 唯一数据源；main.js 仅保留 _hmt 事件埋点，不含 ID
@@ -393,7 +392,7 @@ def read_xlsx(path):
 
 # 【步骤 12】load_pages：enabled 过滤 → {dir_path: row}
 def load_pages():
-    """返回 {dir_path: row}；enabled 空 / 0 = 不生成该页（契约 03 §一）。"""
+    """返回 {dir_path: row}；enabled 空 / 0 = 不生成该页。"""
     _, rows = read_xlsx(PAGES)
     pages = {}
     for r in rows:
