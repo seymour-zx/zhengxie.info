@@ -4,16 +4,13 @@ build_homeplus.py —— 页面生成器
 ================================================================
 读 cards.unified.xlsx + pages.unified.xlsx → 生成全部导航产品页（首页/专题页/专题导航 hub）。
 
-片段化拼装（契约 05 §二，D-16）：
+片段化拼装（D-16）：
 - 页面 = 骨架 + 片段，绝大多数由 pages.unified.xlsx 字段驱动。
   结构性特例仅两处：首页（WebSite JSON-LD）与 topics hub（独立频道模板）；
   分派集中在 build_page / output_path，片段内部不做页面判断。
 - 片段：head 元信息（自动）/ GA4（stat_ga4）/ 百度统计（stat_baidu）/ 广告位（ad_slots）/ 搜索框（search_box）/ 导语（channel_intro_enabled+channel_intro）/ 卡片区（dir_path）/ footer / 首次访问声明条
 
-xlsx 读取健壮性（契约 03 §一·B）：
-- 读第一个 tab / 自动识别表头行 / 列乱序不影响 / 额外列安全
-
-排序（契约 03 §二·B，2026-09-30 修订）：
+排序（2026-09-30 修订）：
 - 分类按钮 = 分类名首次出现顺序；卡片 = 仅按 row_seq（type 不参与排序），渲染时相邻 type 变化处插 grid-break 分行；py 不自动编号
 
 真理值：xlsx 布尔列统一由 is_true 判定（大小写不敏感，接受 true / 1）。
@@ -22,6 +19,8 @@ xlsx 读取健壮性（契约 03 §一·B）：
     python .build/build_homeplus.py
 """
 
+# ===== A. 脚本加载期（import 时执行） =====
+# 【步骤 1】import 依赖
 import os
 import re
 import sys
@@ -29,6 +28,7 @@ import json
 import hashlib
 import openpyxl
 
+# 【步骤 2】路径常量：HERE/REPO/BASE/XLSX/CARDS/PAGES
 # ─────────────────────────────────────────────────────────────
 # 路径（仓库根 .build/ → 仓库根 → docs 发布源 / xlsx 源数据）
 # ─────────────────────────────────────────────────────────────
@@ -39,6 +39,7 @@ XLSX = os.path.join(REPO, "xlsx")                    # xlsx/（源数据，已�
 CARDS = os.path.join(XLSX, "cards.unified.xlsx")
 PAGES = os.path.join(XLSX, "pages.unified.xlsx")
 
+# 【步骤 3】站点常量：SITE_DOMAIN/BRAND/SLOGAN/TRUE_FLAGS
 # ─────────────────────────────────────────────────────────────
 # 站点常量
 # ─────────────────────────────────────────────────────────────
@@ -50,6 +51,7 @@ SLOGAN = "让每一次寻找，都不止于找到"
 TRUE_FLAGS = ("true", "1")
 
 
+# 【步骤 4】版本戳：asset_ver() + CSS_VER/JS_VER（DEC 拍板，保留）
 # ─────────────────────────────────────────────────────────────
 # 资源版本戳（内容 hash，防浏览器缓存不同步——2026-08-30 造物主拍板方案 A）
 # ─────────────────────────────────────────────────────────────
@@ -65,11 +67,11 @@ CSS_VER = asset_ver(os.path.join(BASE, "assets", "css", "style.css"))
 JS_VER = asset_ver(os.path.join(BASE, "assets", "js", "main.js"))
 
 
+# 【步骤 5】统计广告 ID 与脚本片段（唯一权威，2026-12-02 修正）
 # ─────────────────────────────────────────────────────────────
-# 片段库（契约 05 §七：广告编号 = 片段索引；新增需 AdSense 后台建单元拿 slot）
+# 片段库（广告编号 = 片段索引；新增需 AdSense 后台建单元拿 slot）
 # ─────────────────────────────────────────────────────────────
 # 统计/广告 ID 唯一数据源（改 ID 只动这里）
-# 2026-12-02：main.js 的百度 ID 兜底注入已删除，本处为百度 ID 唯一权威
 ADSENSE_CLIENT = "ca-pub-6434243103158481"
 GA4_ID = "G-B880S4NQVK"
 BAIDU_ID = "70e38224e5ebd850150b00a19835a25f"  # 唯一数据源；main.js 仅保留 _hmt 事件埋点，不含 ID
@@ -99,6 +101,7 @@ BAIDU_SCRIPT = ('<script>var _hmt=_hmt||[];(function(){var hm=document.createEle
 FOUC = ('<script>(function(){try{var t=localStorage.getItem("zx_theme");'
         'if(t==="dark"){document.documentElement.setAttribute("data-theme","dark");}}catch(e){}})();</script>')
 
+# 【步骤 6】10 个 HTML 模板常量【改写候选：外置为 .html 片段文件】
 # ── 页面模板常量（结构固定，函数只负责装配数据）──────────────────
 # 注意：这些字符串里的 HTML 必须逐字保持旧世界产物，改动需 md5 复核。
 HEAD_TEMPLATE = """  <meta charset="UTF-8">
@@ -287,6 +290,7 @@ HUB_PAGE_TEMPLATE = """<!DOCTYPE html>
 # 不再内联进 HTML：消除与 main.js 的重复维护，并去除内联脚本的 CSP 隐患。
 # 收敛后声明条逻辑仅由 main.js 顶部 IIFE 负责（详见 assets/js/main.js 第 13 节）。
 
+# 【步骤 7】TOPIC_CHANNELS【改写候选：外置 xlsx；顺序不可变，与 JSON-LD 共用】
 # 专题频道唯一数据源：build_jsonld（hub 的 ItemList/Breadcrumb）与 build_topics_hub（卡片网格）共用。
 # 顺序即陈列顺序；补 snh48 与 build_jsonld hub order 对齐（2026-09-30 修补：此前漏列致孤儿页）。
 TOPIC_CHANNELS = [
@@ -305,6 +309,7 @@ TOPIC_CHANNELS = [
 ]
 
 
+# 【步骤 8】外链属性预设与域名列表（README 权威，保留）
 # ─────────────────────────────────────────────────────────────
 # 外链属性预设（继承旧世界：同主域/同族/营销/评论/公开/默认）
 # ─────────────────────────────────────────────────────────────
@@ -320,6 +325,7 @@ UGCCOMMENT = []
 EXPOSED = ["beian.miit.gov.cn", "gov.cn"]  # .gov.cn 全覆盖（含 www/cppcc/各省市）
 
 
+# 【步骤 9】通用工具函数（val/int_val/esc/is_true/rel_prefix）
 # ─────────────────────────────────────────────────────────────
 # 通用工具
 # ─────────────────────────────────────────────────────────────
@@ -355,8 +361,9 @@ def rel_prefix(dp):
     return ("../" * depth) if depth else ""
 
 
+# 【步骤 14】read_xlsx：首 tab / 自动表头 / 列乱序容错
 # ─────────────────────────────────────────────────────────────
-# xlsx 读取（契约 03 §一·B：第一个 tab / 自动表头 / 列乱序 / 额外列安全）
+# xlsx 读取（第一个 tab / 自动表头 / 列乱序 / 额外列安全）
 # ─────────────────────────────────────────────────────────────
 def read_xlsx(path):
     """读 xlsx 第一个 tab，自动识别表头行，返回 (header, rows)，rows 为 dict 列表。"""
@@ -383,8 +390,9 @@ def read_xlsx(path):
     return header, rows
 
 
+# 【步骤 12】load_pages：enabled 过滤 → {dir_path: row}
 def load_pages():
-    """返回 {dir_path: row}；enabled 空 / 0 = 不生成该页（契约 03 §一）。"""
+    """返回 {dir_path: row}；enabled 空 / 0 = 不生成该页。"""
     _, rows = read_xlsx(PAGES)
     pages = {}
     for r in rows:
@@ -394,11 +402,13 @@ def load_pages():
     return pages
 
 
+# 【步骤 13】load_cards：602 行全量读入
 def load_cards():
     _, rows = read_xlsx(CARDS)
     return rows
 
 
+# 【步骤 24-26】frag_head + build_jsonld：head 元信息与三态 JSON-LD
 # ─────────────────────────────────────────────────────────────
 # 片段生成
 # ─────────────────────────────────────────────────────────────
@@ -477,6 +487,7 @@ def build_jsonld(page, dp, canonical, pages=None):
     return [webpage_ld, bc]
 
 
+# 【步骤 17】frag_search_box【改写候选：21 个引擎外置 xlsx】
 def frag_search_box():
     """集合搜索框：还原旧世界 engine 页结构（hero__search + hero__engines 主引擎 + hero__searchrow + track 更多引擎滑道）。
     main.js 用 [data-engine] 绑定 + #engine-input，类名必须匹配旧 CSS。"""
@@ -529,6 +540,7 @@ def frag_search_box():
 """
 
 
+# 【步骤 18】frag_intro：channel_intro 开关
 def frag_intro(page):
     enabled = is_true(page, "channel_intro_enabled")
     content = val(page, "channel_intro")
@@ -537,6 +549,7 @@ def frag_intro(page):
     return ""
 
 
+# 【步骤 19】frag_ads：按 ad--bottom 拆顶/底
 def frag_ads(slot_numbers):
     """按插槽 CSS 类拆分顶部/底部广告片段：含 ad--bottom 类 → 底部，其余 → 顶部。
     返回 (top_html, bottom_html)；无对应插槽时返回空串。
@@ -551,6 +564,7 @@ def frag_ads(slot_numbers):
             "\n".join(bottom) + "\n" if bottom else "")
 
 
+# 【步骤 23】frag_category_nav【改写候选：删除未使用的 active 参数】
 def frag_category_nav(categories, active="all"):
     """分类导航：还原旧世界结构——category-nav__inner + logo 双文字 + ul.category-nav__list.track 滑道（id=category-bar，main.js 依赖）+ 文本星标 fav。
     结构与旧世界 index.html 一致，main.js / style.css 继承自旧世界，类名必须匹配。"""
@@ -563,12 +577,14 @@ def frag_category_nav(categories, active="all"):
     )
 
 
+# 【步骤 27】frag_scroll_btns：4 枚滚动按钮
 def frag_scroll_btns():
     """滚动按钮组：4 个独立按钮（up/top/down/bottom），按滚动位置只显示 1 个。
     还原旧世界结构（id=scroll-btns，main.js 依赖 data-target 循环切换）。"""
     return SCROLL_BTNS_HTML
 
 
+# 【步骤 27】frag_star_sprite：收藏星形 symbol
 def frag_star_sprite():
     return ('<svg width="0" height="0" aria-hidden="true" focusable="false" '
             'style="position:absolute;width:0;height:0;overflow:hidden">'
@@ -578,6 +594,7 @@ def frag_star_sprite():
             'stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/></symbol></svg>')
 
 
+# 【步骤 31】parse_tags：英文逗号分隔、去空去重
 def parse_tags(raw):
     """tags 用英文逗号分隔，去空去重，保持顺序"""
     seen = []
@@ -588,6 +605,7 @@ def parse_tags(raw):
     return seen
 
 
+# 【步骤 32】collect_links【改写候选：循环 10 组，实际仅 link1~4 非空】
 def collect_links(c):
     """从 linkN_name/linkN_url 组读取链接（url 非空才计入；name 缺省回退 url）。
     按 link1→linkN 顺序，保证第 1 组优先作收藏 key / JSON-LD 首项。"""
@@ -600,6 +618,7 @@ def collect_links(c):
     return items
 
 
+# 【步骤 30】is_url / first_char / is_color：media 与链接的校验工具
 _DOMAIN_RE = re.compile(r"^(?:[a-zA-Z0-9](?:[a-zA-Z0-9-]{0,61}[a-zA-Z0-9])?\.)+[a-zA-Z]{2,}$")
 _IP_RE = re.compile(r"^\d{1,3}(?:\.\d{1,3}){3}$")
 
@@ -675,6 +694,7 @@ def is_color(s):
     return True
 
 
+# 【步骤 33】link_attr：6 档外链属性优先级（README 权威）
 def link_attr(url):
     """同主域 → 原地打开；命中预设域名 → 对应属性；均未命中 → DEFAULT（nofollow）。"""
     try:
@@ -700,6 +720,7 @@ def link_attr(url):
     return DEFAULT_LINK_ATTR
 
 
+# 【步骤 30】build_media【改写候选：L722 第三分支忽略 tail】
 def build_media(media, title):
     """卡片图区：5 形态（与旧世界一致）——纯URL图 / URL+色衬底 / 纯色块 / 字符+色 / 标题首字兜底 fallback"""
     raw = (media or "").strip()
@@ -731,6 +752,7 @@ def build_media(media, title):
             '<span class="card__media-fallback" aria-hidden="true">{fb}</span></div>').format(fb=esc(first_char(title)))
 
 
+# 【步骤 31】build_tags：分类名固定第 1 个标签（铁律）
 def build_tags(category, tags):
     """标签行：分类名自动放第 1 位，其余标签随后（去重）——按钮可点击筛选"""
     parts = [f'<button type="button" class="card__tag card__tag--cat" '
@@ -743,6 +765,7 @@ def build_tags(category, tags):
     return '<div class="card__tags">' + "".join(parts) + "</div>"
 
 
+# 【步骤 32】build_links：外链属性 + 箭头；无链接空占位
 def build_links(links):
     """卡片外链：按域名匹配属性（link_attr）+ 箭头；无链接 → 空 div 占位（与旧世界一致）。
     造物主拍板：无链接卡「空行占位就行」，不加任何提示文字（如暂无网址），备注列由造物主在 xlsx 自加。"""
@@ -756,9 +779,11 @@ def build_links(links):
     return '<div class="card__links">' + "".join(parts) + "</div>"
 
 
+# FAV_SVG：收藏按钮 SVG
 FAV_SVG = '<svg aria-hidden="true" focusable="false"><use href="#zx-fav-star"></use></svg>'
 
 
+# 【步骤 29】frag_card：单卡渲染（type 类/ad 标识/fav key）
 def frag_card(c):
     """卡片渲染：对齐旧世界 build_card（type 类 / media 5 形态 / tags 按钮 / links 属性+箭头 / fav key 规则）
     + 新世界新增：is_ad 广告标识（True=广告卡）。无链接卡 = 空行占位（与旧世界一致，不加提示文字，造物主拍板）。"""
@@ -788,19 +813,23 @@ def frag_card(c):
             f'</article>\n')
 
 
+# 【步骤 27】frag_consent_bar：第三方声明条
 def frag_consent_bar():
     return CONSENT_BAR_HTML
 
 
+# 【步骤 27】frag_footer：页脚 + 主题切换
 def frag_footer(rel=""):
     return FOOTER_TEMPLATE.format(
         brand=BRAND, slogan=SLOGAN, domain=SITE_DOMAIN, tools=THEME_TOGGLE_HTML,
     )
 
 
+# ===== C. 页面组装 =====
 # ─────────────────────────────────────────────────────────────
 # 页面组装
 # ─────────────────────────────────────────────────────────────
+# 【步骤 16】parse_ad_slots：逗号串 → 插槽号列表
 def parse_ad_slots(page):
     """解析 ad_slots 字段（"1,3" 式逗号分隔），返回插槽号列表；空/缺失返回 []。"""
     raw = page.get("ad_slots")
@@ -814,6 +843,7 @@ def parse_ad_slots(page):
     return slots
 
 
+# 【步骤 20】select_page_cards【铁律：仅 row_seq 排序 + enabled 过滤】
 def select_page_cards(cards, dp):
     """本页卡片：dir_path 匹配且 enabled，仅按 row_seq 排序（type 不参与排序，2026-09-30 拍板）。"""
     selected = [c for c in cards if val(c, "dir_path") == dp and is_true(c, "enabled")]
@@ -821,6 +851,7 @@ def select_page_cards(cards, dp):
     return selected
 
 
+# 【步骤 21】ordered_categories【铁律：首次出现顺序】
 def ordered_categories(cards):
     """分类按钮顺序 = 本页卡片 cat_name 首次出现顺序。"""
     cats = []
@@ -831,6 +862,7 @@ def ordered_categories(cards):
     return cats
 
 
+# 【步骤 22】render_cards【铁律：type 变化插 grid-break】
 def render_cards(cards):
     """卡片区渲染：相邻 type（card_layout）变化处插入 grid-break 强制换行（不同类型不共行）。
     type 不参与排序（2026-09-30 拍板修订，有意偏离旧世界"先 type 分组"模式）。"""
@@ -845,6 +877,7 @@ def render_cards(cards):
     return "".join(parts)
 
 
+# 【步骤 38a】output_path：/ → index.html；topics → topics/index.html
 def output_path(dp):
     """dir_path → 发布目录下的文件路径（结构性特例集中于此，其余一律 <dp>/index.html）。"""
     if dp == "/":
@@ -854,6 +887,7 @@ def output_path(dp):
     return dp + "/index.html"
 
 
+# 【步骤 15】build_page：普通页装配；hub 特例提前返回
 def build_page(dp, page, cards, pages):
     """生成页面：分类按钮只显示本页分类（首次出现顺序）；topics hub 页罗列专题。
     铁律：enabled 空 = 不渲染。"""
@@ -880,43 +914,10 @@ def build_page(dp, page, cards, pages):
     )
 
 
-CHANNEL_CSS = """<style>
-    .channel-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px; }
-    .channel-card {
-      display: flex; flex-direction: column; align-items: flex-start;
-      background: var(--bg, #fff);
-      border: 1px solid var(--gold, #C9A227);
-      border-top: 4px solid var(--red, #9E1B22);
-      border-radius: 12px; padding: 28px 24px;
-      text-decoration: none; color: inherit;
-      transition: transform .18s ease, box-shadow .18s ease;
-    }
-    .channel-card:hover {
-      transform: translateY(-4px);
-      box-shadow: 0 12px 28px rgba(158,27,34,.16);
-    }
-    .channel-card__icon {
-      width: 52px; height: 52px; border-radius: 12px;
-      display: flex; align-items: center; justify-content: center;
-      font-family: var(--serif, serif); font-size: 26px; font-weight: 700;
-      color: #fff; background: linear-gradient(135deg, #9E1B22, #C0392B);
-      margin-bottom: 16px;
-    }
-    .channel-card__title {
-      font-family: var(--serif, serif); font-size: 22px; color: var(--red, #9E1B22);
-      margin: 0 0 10px;
-    }
-    .channel-card__desc {
-      font-size: 14px; line-height: 1.8; color: var(--text-sub, #555);
-      margin: 0 0 18px; flex: 1;
-    }
-    .channel-card__more {
-      font-size: 14px; font-weight: 600; color: var(--gold-deep, #A8841A);
-    }
-    .channel-card:hover .channel-card__more { color: var(--red, #9E1B22); }
-  </style>"""
+# 【步骤 35】已执行：频道卡样式已移入 assets/css/style.css，hub 页不再内联 <style>
 
 
+# 【步骤 37】HUB_THEME_SCRIPT【必要冗余：hub 不加载 main.js】
 HUB_THEME_SCRIPT = """  <script>
     (function () {
       var themeToggle = document.getElementById('theme-toggle');
@@ -934,11 +935,12 @@ HUB_THEME_SCRIPT = """  <script>
   </script>"""
 
 
+# 【步骤 36】build_topics_hub：6 张频道卡 + 独立模板
 def build_topics_hub(page, pages, rel):
     """专题导航 hub：完全还原旧世界频道导航页（channel-grid/channel-card + 独立 main，不走统一模板）。
     旧 hub 页 = hero + 标题区 + channel-grid（首字图标卡）+ 非官方声明 + footer；head 内联 channel 样式。"""
     dp = "topics"
-    head = frag_head(page, dp, False, rel, pages) + "\n" + CHANNEL_CSS
+    head = frag_head(page, dp, False, rel, pages)
     cards = []
     for ch in TOPIC_CHANNELS:
         d = ch["path"]
@@ -957,6 +959,7 @@ def build_topics_hub(page, pages, rel):
     )
 
 
+# 【步骤 38a】write：makedirs + 落盘 + 日志
 def write(path, content):
     os.makedirs(os.path.dirname(path), exist_ok=True)
     with open(path, "w", encoding="utf-8") as f:
@@ -964,6 +967,7 @@ def write(path, content):
     print(f"  生成 {os.path.relpath(path, BASE)} ({len(content)} 字节)")
 
 
+# ===== B. main 主流程（步骤 11-14） =====
 def main():
     print("=" * 50)
     print("miniworld build_homeplus（片段化拼装）")
