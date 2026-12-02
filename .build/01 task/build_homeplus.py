@@ -18,9 +18,6 @@ build_homeplus.py —— 页面生成器
 用法：
     python ".build/01 task/build_homeplus.py"
 """
-
-# ===== A. 脚本加载期（import 时执行） =====
-# 【步骤 1】import 依赖
 import os
 import re
 import sys
@@ -28,16 +25,22 @@ import json
 import hashlib
 import openpyxl
 
-# 【步骤 2】路径常量：HERE/REPO/BASE/XLSX/CARDS/PAGES
-# ─────────────────────────────────────────────────────────────
+
 # 路径（脚本目录 .build/01 task/ → 上溯两级到仓库根 → docs 发布源 / xlsx 源数据同目录）
-# ─────────────────────────────────────────────────────────────
 HERE = os.path.dirname(os.path.abspath(__file__))            # 脚本所在目录 .build/01 task/（xlsx 源数据同目录）
 REPO = os.path.dirname(os.path.dirname(HERE))                # 仓库根（不随 GitHub Pages 发布）
 BASE = os.path.join(REPO, "docs")                            # docs/（发布源）
 XLSX = HERE                                                  # xlsx/ 已随脚本移入同目录
 CARDS = os.path.join(XLSX, "cards.unified.xlsx")
 PAGES = os.path.join(XLSX, "pages.unified.xlsx")
+
+
+
+
+
+
+
+
 
 # 【步骤 3】站点常量：SITE_DOMAIN/BRAND/SLOGAN/TRUE_FLAGS
 # ─────────────────────────────────────────────────────────────
@@ -390,22 +393,7 @@ def read_xlsx(path):
     return header, rows
 
 
-# 【步骤 12】load_pages：enabled 过滤 → {dir_path: row}
-def load_pages():
-    """返回 {dir_path: row}；enabled 空 / 0 = 不生成该页。"""
-    _, rows = read_xlsx(PAGES)
-    pages = {}
-    for r in rows:
-        dp = str(r.get("dir_path") or "").strip()
-        if dp and is_true(r, "enabled"):
-            pages[dp] = r
-    return pages
 
-
-# 【步骤 13】load_cards：602 行全量读入
-def load_cards():
-    _, rows = read_xlsx(CARDS)
-    return rows
 
 
 # 【步骤 24-26】frag_head + build_jsonld：head 元信息与三态 JSON-LD
@@ -887,32 +875,6 @@ def output_path(dp):
     return dp + "/index.html"
 
 
-# 【步骤 15】build_page：普通页装配；hub 特例提前返回
-def build_page(dp, page, cards, pages):
-    """生成页面：分类按钮只显示本页分类（首次出现顺序）；topics hub 页罗列专题。
-    铁律：enabled 空 = 不渲染。"""
-    rel = rel_prefix(dp)
-    # guard：hub 页走独立模板，先返回，避免为它白算卡片/广告/分类
-    if dp == "topics":
-        return build_topics_hub(page, pages, rel)
-    slot_numbers = parse_ad_slots(page)
-    search_box = frag_search_box() if is_true(page, "search_box") else ""
-    intro = frag_intro(page)
-    ads_top, ads_bottom = frag_ads(slot_numbers)
-    page_cards = select_page_cards(cards, dp)
-    page_cats = ordered_categories(page_cards)
-    cards_html = render_cards(page_cards)
-    nav = frag_category_nav(page_cats)
-    return PAGE_TEMPLATE.format(
-        head=frag_head(page, dp, bool(slot_numbers), rel, pages),
-        sprite=frag_star_sprite(), consent=frag_consent_bar(),
-        brand=BRAND, slogan=SLOGAN,
-        search=search_box, intro=intro,
-        ads_top=ads_top, nav=nav, card_count=len(page_cards), cards=cards_html,
-        ads_bottom=ads_bottom, footer=frag_footer(rel), scroll_btns=frag_scroll_btns(),
-        rel=rel, js_ver=JS_VER,
-    )
-
 
 # 【步骤 35】已执行：频道卡样式已移入 assets/css/style.css，hub 页不再内联 <style>
 
@@ -959,6 +921,27 @@ def build_topics_hub(page, pages, rel):
     )
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 # 【步骤 38a】write：makedirs + 落盘 + 日志
 def write(path, content):
     os.makedirs(os.path.dirname(path), exist_ok=True)
@@ -967,10 +950,58 @@ def write(path, content):
     print(f"  生成 {os.path.relpath(path, BASE)} ({len(content)} 字节)")
 
 
-# ===== B. main 主流程（步骤 11-14） =====
+
+
+# 【步骤 15】build_page：普通页装配；hub 特例提前返回
+def build_page(dp, page, cards, pages):
+    """生成页面：分类按钮只显示本页分类（首次出现顺序）；topics hub 页罗列专题。
+    铁律：enabled 空 = 不渲染。"""
+    rel = rel_prefix(dp)
+    # guard：hub 页走独立模板，先返回，避免为它白算卡片/广告/分类
+    if dp == "topics":
+        return build_topics_hub(page, pages, rel)
+    slot_numbers = parse_ad_slots(page)
+    search_box = frag_search_box() if is_true(page, "search_box") else ""
+    intro = frag_intro(page)
+    ads_top, ads_bottom = frag_ads(slot_numbers)
+    page_cards = select_page_cards(cards, dp)
+    page_cats = ordered_categories(page_cards)
+    cards_html = render_cards(page_cards)
+    nav = frag_category_nav(page_cats)
+    return PAGE_TEMPLATE.format(
+        head=frag_head(page, dp, bool(slot_numbers), rel, pages),
+        sprite=frag_star_sprite(), consent=frag_consent_bar(),
+        brand=BRAND, slogan=SLOGAN,
+        search=search_box, intro=intro,
+        ads_top=ads_top, nav=nav, card_count=len(page_cards), cards=cards_html,
+        ads_bottom=ads_bottom, footer=frag_footer(rel), scroll_btns=frag_scroll_btns(),
+        rel=rel, js_ver=JS_VER,
+    )
+
+
+
+
+# 【步骤 13】load_cards：602 行全量读入
+def load_cards():
+    _, rows = read_xlsx(CARDS)
+    return rows
+
+
+# 【步骤 12】load_pages：enabled 过滤 → {dir_path: row}
+def load_pages():
+    """返回 {dir_path: row}；enabled 空 / 0 = 不生成该页。"""
+    _, rows = read_xlsx(PAGES)
+    pages = {}
+    for r in rows:
+        dp = str(r.get("dir_path") or "").strip()
+        if dp and is_true(r, "enabled"):
+            pages[dp] = r
+    return pages
+
+
 def main():
     print("=" * 50)
-    print("miniworld build_homeplus（片段化拼装）")
+    print("zhengxie.info build_homeplus（片段化拼装）")
     pages = load_pages()
     cards = load_cards()
     print(f"页面配置: {list(pages.keys())} | 卡片: {len(cards)}")
