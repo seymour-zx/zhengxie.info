@@ -114,20 +114,6 @@
   var themeToggle = document.getElementById('theme-toggle');
   var emptyState = document.getElementById('empty-state');
 
-  /* 百度统计兜底注入：页面未自带 snippet（window._hmt 不存在）时加载，避免重复 */
-  /* 百度统计站点 ID。同步点：.build/build_homeplus.py 的 BAIDU_ID
-     （静态 JS 无法与 Python 构建脚本共享常量，改 ID 时两处必须同时改） */
-  var ZX_BAIDU_TONGJI_ID = '70e38224e5ebd850150b00a19835a25f';
-  (function loadBaiduTongji() {
-    if (!ZX_BAIDU_TONGJI_ID || window._hmt) { return; }
-    var s = document.createElement('script');
-    s.async = true;
-    s.src = 'https://hm.baidu.com/hm.js?' + encodeURIComponent(ZX_BAIDU_TONGJI_ID);
-    var first = document.getElementsByTagName('script')[0];
-    if (first && first.parentNode) { first.parentNode.insertBefore(s, first); }
-    else { (document.head || document.documentElement).appendChild(s); }
-  })();
-
   var catBtns = Array.prototype.slice.call(document.querySelectorAll('.category-btn'));
   var cards = Array.prototype.slice.call(document.querySelectorAll('.card'));
   /* 可整行联动展开的类型1/2/3卡片（类型4 等 2×N 栅格不参与） */

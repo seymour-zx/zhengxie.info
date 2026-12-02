@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-build_homeplus.py —— miniworld 页面生成器（第 8 步，片段化拼装版）
+build_homeplus.py —— 页面生成器
 ================================================================
 读 cards.unified.xlsx + pages.unified.xlsx → 生成全部导航产品页（首页/专题页/专题导航 hub）。
 
@@ -68,11 +68,11 @@ JS_VER = asset_ver(os.path.join(BASE, "assets", "js", "main.js"))
 # ─────────────────────────────────────────────────────────────
 # 片段库（契约 05 §七：广告编号 = 片段索引；新增需 AdSense 后台建单元拿 slot）
 # ─────────────────────────────────────────────────────────────
-# 统计/广告 ID 唯一数据源（改 ID 只动这里；百度 ID 另有一份在 assets/js/main.js，
-# 两处须同步——跨静态文件无法共享常量，注释互锁以防漂移）
+# 统计/广告 ID 唯一数据源（改 ID 只动这里）
+# 2026-12-02：main.js 的百度 ID 兜底注入已删除，本处为百度 ID 唯一权威
 ADSENSE_CLIENT = "ca-pub-6434243103158481"
 GA4_ID = "G-B880S4NQVK"
-BAIDU_ID = "70e38224e5ebd850150b00a19835a25f"  # 同步点：assets/js/main.js 的 ZX_BAIDU_TONGJI_ID
+BAIDU_ID = "70e38224e5ebd850150b00a19835a25f"  # 唯一数据源；main.js 仅保留 _hmt 事件埋点，不含 ID
 
 AD_SLOTS = {
     1: ('<aside class="ad ad--top" aria-label="广告">'
@@ -974,17 +974,6 @@ def main():
     for dp, page in pages.items():
         html = build_page(dp, page, cards, pages)
         write(os.path.join(BASE, *output_path(dp).split("/")), html)
-    # 手写页 css 版本戳注入（幂等：仅当 href 无 ?v= 时替换，不碰正文）
-    old_css = 'href="../../assets/css/style.css"'
-    new_css = f'href="../../assets/css/style.css?v={CSS_VER}"'
-    for pg in sorted(os.listdir(os.path.join(BASE, "pages"))):
-        idx = os.path.join(BASE, "pages", pg, "index.html")
-        if not os.path.isfile(idx):
-            continue
-        s = open(idx, encoding="utf-8").read()
-        if old_css in s:
-            open(idx, "w", encoding="utf-8").write(s.replace(old_css, new_css))
-            print(f"  版本戳注入: pages/{pg}/index.html")
     print("=" * 50)
     print("生成完成。")
 
