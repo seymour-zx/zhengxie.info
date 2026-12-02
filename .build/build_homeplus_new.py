@@ -1,5 +1,0 @@
-
-
-
-
-# build_homeplus_old.py和build_homeplus.py现在是同样的文件内容，我计划从build_homeplus_old.py一点一点的剪切内容，直接或改写后粘贴到build_homeplus_new.py中，当build_homeplus_old.py为空时，理论上build_homeplus_new.py和build_homeplus.py的运行产物，应该是一致的。你明白我的想法吗，需要你逐步指导我剪切粘贴的顺序

@@ -16,7 +16,7 @@ build_homeplus.py —— 页面生成器
 真理值：xlsx 布尔列统一由 is_true 判定（大小写不敏感，接受 true / 1）。
 
 用法：
-    python .build/build_homeplus.py
+    python ".build/01 task/build_homeplus.py"
 """
 
 # ===== A. 脚本加载期（import 时执行） =====
@@ -30,12 +30,12 @@ import openpyxl
 
 # 【步骤 2】路径常量：HERE/REPO/BASE/XLSX/CARDS/PAGES
 # ─────────────────────────────────────────────────────────────
-# 路径（仓库根 .build/ → 仓库根 → docs 发布源 / xlsx 源数据）
+# 路径（脚本目录 .build/01 task/ → 上溯两级到仓库根 → docs 发布源 / xlsx 源数据同目录）
 # ─────────────────────────────────────────────────────────────
-HERE = os.path.dirname(os.path.abspath(__file__))   # 仓库根/.build/
-REPO = os.path.dirname(HERE)                         # 仓库根（不随 GitHub Pages 发布）
-BASE = os.path.join(REPO, "docs")                    # docs/（发布源）
-XLSX = os.path.join(REPO, "xlsx")                    # xlsx/（源数据，已移出 docs/，不发布）
+HERE = os.path.dirname(os.path.abspath(__file__))            # 脚本所在目录 .build/01 task/（xlsx 源数据同目录）
+REPO = os.path.dirname(os.path.dirname(HERE))                # 仓库根（不随 GitHub Pages 发布）
+BASE = os.path.join(REPO, "docs")                            # docs/（发布源）
+XLSX = HERE                                                  # xlsx/ 已随脚本移入同目录
 CARDS = os.path.join(XLSX, "cards.unified.xlsx")
 PAGES = os.path.join(XLSX, "pages.unified.xlsx")
 
@@ -402,17 +402,9 @@ def load_pages():
     return pages
 
 
-# 【步骤 13】load_cards：602 行全量读入（数据源改为 cards-pages/ 下各 xlsx 逐份读取累加）
+# 【步骤 13】load_cards：602 行全量读入
 def load_cards():
-    # 每个拆分 xlsx 等价于一份 cards.unified.xlsx；按文件名排序后逐份 read_xlsx 并累加，
-    # 保持与旧统一表逐行同序（含 row_seq 重复项的相对顺序）。首页.xlsx 只读第一个 tab。
-    rows = []
-    cards_dir = os.path.join(XLSX, "cards-pages")
-    for name in sorted(os.listdir(cards_dir)):
-        if not name.lower().endswith(".xlsx"):
-            continue
-        _, part = read_xlsx(os.path.join(cards_dir, name))
-        rows.extend(part)
+    _, rows = read_xlsx(CARDS)
     return rows
 
 
