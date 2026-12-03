@@ -34,24 +34,15 @@ XLSX = HERE                                                  # xlsx/ 已随脚�
 CARDS = os.path.join(XLSX, "cards.unified.xlsx")
 PAGES = os.path.join(XLSX, "pages.unified.xlsx")
 
-
-
-
-
-
-
-
-
-# 【步骤 3】站点常量：SITE_DOMAIN/BRAND/SLOGAN/TRUE_FLAGS
-# ─────────────────────────────────────────────────────────────
-# 站点常量
-# ─────────────────────────────────────────────────────────────
 SITE_DOMAIN = "https://zhengxie.info"
 BRAND = "正协导航"
 SLOGAN = "让每一次寻找，都不止于找到"
 
-# 真理值集合：xlsx 布尔列统一小写口径后匹配（兼容 True / TRUE / 1）
+# 真理值集合：xlsx 布尔列判真：统一小写后匹配 true/1（兼容 True / TRUE / 1，口径唯一）。
 TRUE_FLAGS = ("true", "1")
+
+
+
 
 
 # 【步骤 4】版本戳：asset_ver() + CSS_VER/JS_VER（DEC 拍板，保留）
@@ -352,9 +343,6 @@ def esc(s):
              .replace('"', "&quot;"))
 
 
-def is_true(r, k):
-    """xlsx 布尔列判真：统一小写后匹配 true/1（兼容 True / TRUE / 1，口径唯一）。"""
-    return val(r, k).lower() in TRUE_FLAGS
 
 
 def rel_prefix(dp):
@@ -935,6 +923,9 @@ def build_topics_hub(page, pages, rel):
 
 
 
+def is_true(r, k):
+    """xlsx 布尔列判真：统一小写后匹配 true/1（兼容 True / TRUE / 1，口径唯一）。"""
+    return val(r, k).lower() in TRUE_FLAGS
 
 
 
