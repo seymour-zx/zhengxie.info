@@ -244,64 +244,9 @@ PAGE_TEMPLATE = """<!DOCTYPE html>
 </html>
 """
 
-HUB_PAGE_TEMPLATE = """<!DOCTYPE html>
-<html lang="zh-CN">
-<head>
-{head}</head>
-<body>
-  {sprite}
-  <a href="#main-content" class="skip-link">跳到主内容</a>
-
-  <header class="hero">
-    <h1 class="hero__logo">{brand}</h1>
-    <p class="hero__slogan">{slogan}</p>
-  </header>
-
-  <main class="wrap" id="main-content" style="padding: 48px 16px 60px; max-width: 960px;">
-    <section style="text-align:center; margin-bottom: 40px;">
-      <h2 style="font-family: var(--serif); font-size: 32px; color: var(--red); margin: 0 0 12px;">专题导航</h2>
-      <p style="font-size: 15px; color: var(--text-sub); line-height: 1.8; max-width: 640px; margin: 0 auto;">
-        正协导航按主题划分独立专题，每个专题汇集一类权威官方入口。以下为当前已上线的专题：
-      </p>
-    </section>
-
-    <div class="channel-grid">
-{cards}
-    </div>
-
-    <p style="font-size: 13px; color: var(--text-sub); text-align:center; margin-top: 36px; line-height: 1.8;">
-      本站为独立第三方导航站，与任何官方机构无隶属关系。收录链接仅作索引聚合，不代表本站立场或担保。
-    </p>
-  </main>
-
-{footer}
-{theme_script}
-</body>
-</html>
-"""
-
 # 首次访问声明条 JS 已收敛到 assets/js/main.js（单一真源，2026-08-31 造物主决议）。
 # 不再内联进 HTML：消除与 main.js 的重复维护，并去除内联脚本的 CSP 隐患。
 # 收敛后声明条逻辑仅由 main.js 顶部 IIFE 负责（详见 assets/js/main.js 第 13 节）。
-
-# 【步骤 7】TOPIC_CHANNELS【改写候选：外置 xlsx；顺序不可变，与 JSON-LD 共用】
-# 专题频道唯一数据源：build_jsonld（hub 的 ItemList/Breadcrumb）与 build_topics_hub（卡片网格）共用。
-# 顺序即陈列顺序；补 snh48 与 build_jsonld hub order 对齐（2026-09-30 修补：此前漏列致孤儿页）。
-TOPIC_CHANNELS = [
-    {"path": "/", "label": "政协专题", "icon": "协",
-     "desc": "政协与民主党派官方入口，按层级与组织分类陈列，链接直达官网、域名可见。"},
-    {"path": "topics/gov", "label": "政务导航", "icon": "政",
-     "desc": "全国人民代表大会及地方各级人大，与国务院、国家政务服务平台及主要组成部门的官方入口，覆盖立法监督、宏观政策、民生办事与行业监管等权威政务信息，一键直达官方平台。"},
-    {"path": "topics/search", "label": "搜索工具", "icon": "搜",
-     "desc": "聚合全网搜索工具入口：在站内一键调用 Google、必应、百度等检索，并收录购物、社区、开发、知识等各类搜索工具。"},
-    {"path": "topics/snh48", "label": "SNH48 成员索引", "icon": "S",
-     "desc": "收录 SNH48（上海）女子偶像组合现役成员，按 Team SII / NII / HII / X 及预备生分组陈列，每张卡片直达成员官方主页，方便粉丝快速查找。"},
-    {"path": "topics/bankcode", "label": "联行号查询工具", "icon": "联",
-     "desc": "聚合各大银行官网的网点查询入口与各联行号查询工具，快速查到开户行行号（CNAPS号），方便转账汇款准确填单。本站为独立第三方索引站，与任何银行或金融机构无隶属关系。"},
-    {"path": "topics/stock", "label": "股票查询", "icon": "股",
-     "desc": "股票查询"},
-]
-
 
 # 【步骤 8】外链属性预设与域名列表（README 权威，保留）
 # ─────────────────────────────────────────────────────────────
@@ -419,27 +364,6 @@ def build_jsonld(page, dp, canonical, pages=None):
                                 "target": canonical + "?q={search_term_string}",
                                 "query-input": "required name=search_term_string"},
         }, ensure_ascii=False)]
-    if dp == "topics":
-        # 对齐旧世界频道导航 hub：CollectionPage + mainEntity ItemList（专题列表）+ BreadcrumbList
-        items = []
-        pos = 1
-        for ch in TOPIC_CHANNELS:
-            if pages and ch["path"] in pages:
-                items.append({"@type": "ListItem", "position": pos, "name": ch["label"],
-                              "url": SITE_DOMAIN + ("/" if ch["path"] == "/" else "/" + ch["path"] + "/")})
-                pos += 1
-        hub_ld = json.dumps({
-            "@context": "https://schema.org", "@type": "CollectionPage",
-            "name": title, "url": canonical, "description": desc,
-            "isPartOf": {"@type": "WebSite", "name": BRAND, "url": SITE_DOMAIN + "/"},
-            "mainEntity": {"@type": "ItemList", "numberOfItems": len(items), "itemListElement": items},
-        }, ensure_ascii=False)
-        bc_hub = json.dumps({"@context": "https://schema.org", "@type": "BreadcrumbList",
-                             "itemListElement": [
-                                 {"@type": "ListItem", "position": 1, "name": "首页", "item": SITE_DOMAIN + "/"},
-                                 {"@type": "ListItem", "position": 2, "name": "专题导航", "item": canonical},
-                             ]}, ensure_ascii=False)
-        return [hub_ld, bc_hub]
     # 专题页：WebPage + BreadcrumbList（面包屑：首页 › 专题导航 › 本专题）
     webpage_ld = json.dumps({"@context": "https://schema.org", "@type": "WebPage",
                              "name": title, "url": canonical, "description": desc,
@@ -850,55 +774,8 @@ def output_path(dp):
     """dir_path → 发布目录下的文件路径（结构性特例集中于此，其余一律 <dp>/index.html）。"""
     if dp == "/":
         return "index.html"
-    if dp == "topics":
-        return "topics/index.html"
     return dp + "/index.html"
 
-
-
-# 【步骤 35】已执行：频道卡样式已移入 assets/css/style.css，hub 页不再内联 <style>
-
-
-# 【步骤 37】HUB_THEME_SCRIPT【必要冗余：hub 不加载 main.js】
-HUB_THEME_SCRIPT = """  <script>
-    (function () {
-      var themeToggle = document.getElementById('theme-toggle');
-      if (!themeToggle) return;
-      var isDark = document.documentElement.getAttribute('data-theme') === 'dark';
-      themeToggle.setAttribute('aria-pressed', isDark ? 'true' : 'false');
-      themeToggle.addEventListener('click', function () {
-        var current = document.documentElement.getAttribute('data-theme') === 'dark';
-        var next = current ? 'light' : 'dark';
-        document.documentElement.setAttribute('data-theme', next);
-        try { localStorage.setItem('zx_theme', next); } catch (e) {}
-        themeToggle.setAttribute('aria-pressed', next === 'dark' ? 'true' : 'false');
-      });
-    })();
-  </script>"""
-
-
-# 【步骤 36】build_topics_hub：6 张频道卡 + 独立模板
-def build_topics_hub(page, pages, rel):
-    """专题导航 hub：完全还原旧世界频道导航页（channel-grid/channel-card + 独立 main，不走统一模板）。
-    旧 hub 页 = hero + 标题区 + channel-grid（首字图标卡）+ 非官方声明 + footer；head 内联 channel 样式。"""
-    dp = "topics"
-    head = frag_head(page, dp, False, rel, pages)
-    cards = []
-    for ch in TOPIC_CHANNELS:
-        d = ch["path"]
-        if d in pages:
-            url = SITE_DOMAIN + ("/" if d == "/" else "/" + d + "/")   # 页面导航内链 = 完整 URL（造物主拍板 B 方案）
-            icon = ch["icon"]; label = ch["label"]; desc = ch["desc"]
-            cards.append(f"""      <a class="channel-card" href="{url}">
-        <div class="channel-card__icon" aria-hidden="true">{icon}</div>
-        <h3 class="channel-card__title">{label}</h3>
-        <p class="channel-card__desc">{desc}</p>
-        <span class="channel-card__more">进入频道 →</span>
-      </a>""")
-    return HUB_PAGE_TEMPLATE.format(
-        head=head, sprite=frag_star_sprite(), brand=BRAND, slogan=SLOGAN,
-        cards=chr(10).join(cards), footer=frag_footer(rel), theme_script=HUB_THEME_SCRIPT,
-    )
 
 
 
@@ -934,12 +811,9 @@ def write(path, content):
 
 # 【步骤 15】build_page：普通页装配；hub 特例提前返回
 def build_page(dp, page, cards, pages):
-    """生成页面：分类按钮只显示本页分类（首次出现顺序）；topics hub 页罗列专题。
-    铁律：enabled 空 = 不渲染。"""
+    """生成页面：分类按钮只显示本页分类（首次出现顺序）。
+    铁律：enabled 空 = 不渲染。hub 页由 build_hub_topics.py 单独生成，本函数不再处理。"""
     rel = rel_prefix(dp)
-    # guard：hub 页走独立模板，先返回，避免为它白算卡片/广告/分类
-    if dp == "topics":
-        return build_topics_hub(page, pages, rel)
     slot_numbers = parse_ad_slots(page)
     search_box = frag_search_box() if is_true(page, "search_box") else ""
     intro = frag_intro(page)
