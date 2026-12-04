@@ -995,7 +995,7 @@ def main():
     print("zhengxie.info build_homeplus（片段化拼装）")
     pages = load_pages()
     cards = load_cards()
-    print(f"页面配置: {list(pages.keys())} | 卡片: {len(cards)}")
+    print(f"卡片: {len(cards)} | 页面配置: {list(pages.keys())}")
     # 生成各页面（输出路径由 output_path 统一分派）
     for dp, page in pages.items():
         html = build_page(dp, page, cards, pages)
