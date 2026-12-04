@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>网址导航HTML模板的代码详解 - 正协导航</title>
+  <meta name="description" content="逐模块拆解 build_homeplus.py：从路径常量、资源版本戳、7 个 HTML 模板常量，到 head/JSON-LD、卡片渲染、页面组装与 main 入口，讲清一份 xlsx 如何变成一整个网址导航站。">
+  <meta name="keywords" content="build_homeplus.py,HTML模板,网址导航,代码详解,Python,静态站点生成,xlsx">
+  <meta name="author" content="正协导航">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://zhengxie.info/articles/网址导航HTML模板的代码详解/">
+  <meta property="og:title" content="网址导航HTML模板的代码详解 - 正协导航">
+  <meta property="og:description" content="逐模块拆解 build_homeplus.py：从路径常量、资源版本戳、7 个 HTML 模板常量，到 head/JSON-LD、卡片渲染、页面组装与 main 入口。">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://zhengxie.info/articles/网址导航HTML模板的代码详解/">
+  <meta property="og:image" content="https://zhengxie.info/assets/images/logo.svg">
+  <meta property="og:site_name" content="正协导航">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="网址导航HTML模板的代码详解 - 正协导航">
+  <meta name="twitter:description" content="逐模块拆解 build_homeplus.py：路径常量、7 个 HTML 模板常量、head/JSON-LD、卡片渲染与页面组装。">
+  <meta name="theme-color" content="#9E1B22" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#1E1B1F" media="(prefers-color-scheme: dark)">
+  <link rel="stylesheet" href="../../assets/css/style.css?v=09e899e7">
+  <link rel="icon" type="image/svg+xml" href="../../assets/images/logo.svg">
+  <link rel="apple-touch-icon" href="../../assets/images/logo.svg">
+  <script>(function(){try{var t=localStorage.getItem('zx_theme');if(t==='dark'){document.documentElement.setAttribute('data-theme','dark');}}catch(e){}})();</script>
+  <link rel="preconnect" href="https://www.googletagmanager.com"><link rel="preconnect" href="https://hm.baidu.com">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-B880S4NQVK"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-B880S4NQVK');</script>
+  <script>var _hmt=_hmt||[];(function(){var hm=document.createElement('script');hm.src='https://hm.baidu.com/hm.js?70e38224e5ebd850150b00a19835a25f';var s=document.getElementsByTagName('script')[0];s.parentNode.insertBefore(hm,s);})();</script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": "网址导航HTML模板的代码详解 - 正协导航",
+  "url": "https://zhengxie.info/articles/网址导航HTML模板的代码详解/",
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "正协导航",
+    "url": "https://zhengxie.info/"
+  }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"@type": "ListItem", "position": 1, "name": "首页", "item": "https://zhengxie.info/"},
+    {"@type": "ListItem", "position": 2, "name": "文章", "item": "https://zhengxie.info/articles/"},
+    {"@type": "ListItem", "position": 3, "name": "网址导航HTML模板的代码详解", "item": "https://zhengxie.info/articles/网址导航HTML模板的代码详解/"}
+  ]
+}
+  </script>
+  <style>
+    .article__title{font-family:var(--serif);font-size:30px;color:var(--red);line-height:1.35;margin:0 0 16px;}
+    .article__lead{font-size:16px;line-height:1.9;color:var(--text);background:var(--bg-warm);border-left:4px solid var(--gold);border-radius:8px;padding:16px 20px;margin:0 0 32px;}
+    .article h2{font-family:var(--serif);font-size:22px;color:var(--red);margin:36px 0 14px;padding-bottom:8px;border-bottom:1px solid var(--gold);}
+    .article h3{font-family:var(--serif);font-size:17px;color:var(--red-deep);margin:22px 0 10px;}
+    .article p{font-size:15px;line-height:1.9;color:var(--text-sub);margin:0 0 14px;}
+    .article ul,.article ol{font-size:15px;line-height:1.9;color:var(--text-sub);padding-left:22px;margin:0 0 16px;}
+    .article li{margin-bottom:6px;}
+    .article strong{color:var(--gold-deep);}
+    .article code{background:var(--bg-warm);padding:2px 6px;border-radius:4px;font-size:13px;color:var(--red-deep);}
+    .article pre{background:var(--bg-warm);border:1px solid var(--gold);border-radius:8px;padding:16px 18px;overflow-x:auto;font-size:13px;line-height:1.7;color:var(--text);margin:0 0 18px;}
+    .article pre code{background:none;padding:0;color:inherit;}
+    .article figure{margin:24px 0;text-align:center;}
+    .article figcaption{font-size:13px;color:var(--text-sub);margin-top:8px;}
+    .faq__item{margin-bottom:18px;}
+    .faq__q{font-weight:600;color:var(--red);font-size:15px;margin-bottom:6px;}
+    .faq__a{font-size:15px;line-height:1.9;color:var(--text-sub);}
+    .article__foot{margin-top:36px;padding-top:20px;border-top:1px solid var(--gold);font-size:13px;color:var(--text-sub);line-height:1.8;}
+  </style>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">跳到主内容</a>
+
+  <header class="hero">
+    <h1 class="hero__logo">正协导航</h1>
+    <p class="hero__slogan">让每一次寻找，都不止于找到</p>
+  </header>
+
+  <main class="wrap" id="main-content" style="padding: 40px 16px 60px; max-width: 760px;">
+    <article class="article">
+      <h1 class="article__title">网址导航 HTML 模板的代码详解：build_homeplus.py 逐模块拆解</h1>
+
+      <p class="article__lead">
+        正协导航的全部导航页都由一份 874 行的 Python 脚本 <code>build_homeplus.py</code> 生成。它不连数据库、不依赖框架，只做一件事：读两份 xlsx，把「模板常量 + 片段函数」拼成 HTML，写入 <code>docs/</code>。本文按代码顺序逐模块拆解——从路径常量、资源版本戳，到 7 个 HTML 模板、head/JSON-LD、卡片渲染、页面组装与 <code>main()</code> 入口，说明每一段在解决什么问题。
+      </p>
+
+      <h2>一、脚本定位与整体数据流</h2>
+      <p>脚本位于 <code>.build/01 task/</code>，与两份数据源同目录：<code>cards.unified.xlsx</code>（每行一张卡片）与 <code>pages.unified.xlsx</code>（每行一个页面配置）。输出目录是仓库根的 <code>docs/</code>，也就是 GitHub Pages 的发布源。整个流程是单向的：数据进、HTML 出，不回写 xlsx。</p>
+
+      <figure>
+        <svg viewBox="0 0 640 230" width="100%" role="img" aria-label="数据流示意图：两份 xlsx 经读取、筛选排序、片段渲染、模板拼装，最终写入 docs 目录">
+          <defs>
+            <marker id="flow-ar" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L8,3 L0,6 Z" fill="#9E1B22"/></marker>
+          </defs>
+          <rect x="16" y="20" width="150" height="40" rx="8" fill="#fff" stroke="#C5A572" stroke-width="1.5"/>
+          <text x="91" y="45" text-anchor="middle" fill="#9E1B22" font-size="13">cards.unified.xlsx</text>
+          <rect x="16" y="80" width="150" height="40" rx="8" fill="#fff" stroke="#C5A572" stroke-width="1.5"/>
+          <text x="91" y="105" text-anchor="middle" fill="#9E1B22" font-size="13">pages.unified.xlsx</text>
+          <rect x="238" y="48" width="140" height="44" rx="8" fill="#FAF6F0" stroke="#C5A572" stroke-width="1.5"/>
+          <text x="308" y="75" text-anchor="middle" fill="#5C5C5C" font-size="13">筛选 · enabled 过滤</text>
+          <rect x="238" y="108" width="140" height="44" rx="8" fill="#FAF6F0" stroke="#C5A572" stroke-width="1.5"/>
+          <text x="308" y="135" text-anchor="middle" fill="#5C5C5C" font-size="13">片段函数渲染</text>
+          <rect x="438" y="48" width="170" height="44" rx="8" fill="#9E1B22"/>
+          <text x="523" y="75" text-anchor="middle" fill="#fff" font-size="13">模板常量拼装</text>
+          <rect x="438" y="108" width="170" height="44" rx="8" fill="#9E1B22"/>
+          <text x="523" y="135" text-anchor="middle" fill="#fff" font-size="13">write() → docs/</text>
+          <line x1="166" y1="40" x2="238" y2="68" stroke="#9E1B22" stroke-width="1.5" marker-end="url(#flow-ar)"/>
+          <line x1="166" y1="100" x2="238" y2="70" stroke="#9E1B22" stroke-width="1.5" marker-end="url(#flow-ar)"/>
+          <line x1="308" y1="92" x2="308" y2="108" stroke="#C5A572" stroke-width="1.5" marker-end="url(#flow-ar)"/>
+          <line x1="378" y1="70" x2="438" y2="70" stroke="#9E1B22" stroke-width="1.5" marker-end="url(#flow-ar)"/>
+          <line x1="523" y1="92" x2="523" y2="108" stroke="#9E1B22" stroke-width="1.5" marker-end="url(#flow-ar)"/>
+          <text x="320" y="196" text-anchor="middle" fill="#5C5C5C" font-size="12">单向生成：数据 → 片段 → 模板 → 落盘，不回写源数据</text>
+        </svg>
+        <figcaption>图：build_homeplus.py 的单向数据流。</figcaption>
+      </figure>
+
+      <h2>二、路径与全局常量（L21–42）</h2>
+      <p>脚本先用 <code>os.path</code> 三级定位，把「脚本在哪、数据在哪、产物去哪」写死成常量：</p>
+      <pre><code>HERE = os.path.dirname(os.path.abspath(__file__))   # .build/01 task/
+REPO = os.path.dirname(os.path.dirname(HERE))       # 仓库根
+BASE = os.path.join(REPO, "docs")                   # 发布源
+CARDS = os.path.join(HERE, "cards.unified.xlsx")
+PAGES = os.path.join(HERE, "pages.unified.xlsx")</code></pre>
+      <p>这样从任意目录用 <code>python ".build/01 task/build_homeplus.py"</code> 启动都能正确定位。随后是站点常量 <code>SITE_DOMAIN</code>、<code>BRAND</code>、<code>SLOGAN</code>，以及布尔列唯一判真集合 <code>TRUE_FLAGS = ("true", "1")</code>——所有 xlsx 里的 <code>enabled</code>、<code>stat_ga4</code>、<code>search_box</code> 等开关，最终都由 <code>is_true()</code> 收敛到这一个口径。</p>
+
+      <h2>三、资源版本戳：asset_ver()（L48–61）</h2>
+      <p>这是一个短小但很容易踩坑的函数：</p>
+      <pre><code>def asset_ver(abs_path):
+    """取文件内容 md5 前 8 位作版本号；文件不可读返回 '0'。"""
+    try:
+        return hashlib.md5(open(abs_path, "rb").read()).hexdigest()[:8]
+    except OSError:
+        return "0"</code></pre>
+      <p>它把 <code>style.css</code> 和 <code>main.js</code> 的内容 hash 前 8 位写进 HTML 的 <code>?v=</code> 参数，资源一变 URL 就变，浏览器缓存自动失效。<strong>注意那个 <code>"0"</code> 兜底</strong>：若生成时找不到资源文件（例如在缺 <code>assets/</code> 的隔离目录里跑），产物会写成 <code>?v=0</code>——它仍是合法 HTML，却与真实环境产物不一致。做产物比对时必须保证两侧资源文件齐备，否则会遇到「内容明明一样、md5 却不同」的假差异。</p>
+
+      <h2>四、统计、广告 ID 与脚本片段（L64–96）</h2>
+      <p>这一段是「唯一数据源」原则的样板：<code>ADSENSE_CLIENT</code>、<code>GA4_ID</code>、<code>BAIDU_ID</code> 各只定义一次，所有脚本片段用 f-string 引用它们。改 ID 只动这三行。</p>
+      <ul>
+        <li><strong>AD_SLOTS</strong>：按编号存两段广告 HTML，1 号带 <code>ad--top</code>、2 号带 <code>ad--bottom</code>，编号即槽位号。</li>
+        <li><strong>AD_LOADER / GA4_SCRIPT / BAIDU_SCRIPT</strong>：可整体插入 head 的脚本串。</li>
+        <li><strong>FOUC</strong>：一段极短的 IIFE，在首屏绘制前从 <code>localStorage</code> 恢复暗色主题，避免「白屏闪一下」。</li>
+      </ul>
+      <p>是否插入由页面配置决定：<code>frag_head()</code> 读 <code>stat_ga4</code> / <code>stat_baidu</code> 开关，<code>build_page()</code> 读 <code>ad_slots</code> 字段——没开的页面不会加载对应脚本。</p>
+
+      <h2>五、7 个 HTML 模板常量（L98–245）</h2>
+      <p>这是整个脚本的骨架层。七个常量都是带 <code>{占位符}</code> 的字符串，函数只负责填数据，不在字符串里做页面判断。源码注释写明一条铁律：<strong>这些字符串里的 HTML 必须逐字保持旧世界产物，改动需 md5 复核</strong>。</p>
+      <ul>
+        <li><code>HEAD_TEMPLATE</code>：meta / OG / Twitter / canonical / manifest / CSS 版本戳 / 预连接 / 统计脚本的插入位，末尾是 <code>&lt;title&gt;</code>。</li>
+        <li><code>CATEGORY_NAV_TEMPLATE</code>：分类滑道，含 <code>id="category-bar"</code> 与收藏按钮，main.js 依赖这些类名与 id。</li>
+        <li><code>SCROLL_BTNS_HTML</code>：四枚滚动按钮（up / top / down / bottom），纯静态 SVG。</li>
+        <li><code>CONSENT_BAR_HTML</code>：第三方声明条，「与任何官方机构无隶属关系」。</li>
+        <li><code>THEME_TOGGLE_HTML</code>：页脚的明暗切换按钮，日月两个 SVG。</li>
+        <li><code>FOOTER_TEMPLATE</code>：页脚导航 12 个链接，域名与站点文案由常量填入。</li>
+        <li><code>PAGE_TEMPLATE</code>：整页骨架，从 <code>&lt;!DOCTYPE html&gt;</code> 到 <code>&lt;/html&gt;</code>，把上述片段按固定位置排好。</li>
+      </ul>
+      <p>以 <code>PAGE_TEMPLATE</code> 为例，它的槽位顺序就是最终页面的 DOM 顺序：</p>
+      <pre><code>&lt;body&gt;
+  {sprite}                      &lt;!-- 收藏星形 symbol --&gt;
+  &lt;a href="#cards-container"&gt;跳到主内容&lt;/a&gt;
+  {consent}                     &lt;!-- 第三方声明条 --&gt;
+  &lt;header class="hero"&gt;…{search}{intro}&lt;/header&gt;
+  {ads_top}
+  &lt;div class="sticky-top"&gt;{nav} …筛选区… &lt;/div&gt;
+  &lt;main id="cards-container"&gt;{cards}&lt;/main&gt;
+  {ads_bottom}{footer}{scroll_btns}
+  &lt;script src="…main.js?v={js_ver}"&gt;&lt;/script&gt;
+&lt;/body&gt;</code></pre>
+      <p>这种「骨架 + 槽位」写法的好处是：改样式只动 CSS 与模板常量，改内容只动 xlsx，两者互不干扰。</p>
+
+      <h2>六、外链属性预设（L251–264）</h2>
+      <p>导航站最敏感的是外链的 <code>rel</code> / <code>target</code> 组合。脚本把它收敛成六档，按优先级逐一匹配：</p>
+      <ul>
+        <li><strong>同主域</strong> → <code>target="_self"</code>，站内页面原地打开。</li>
+        <li><strong>同族 / 营销 / 评论 / 公开</strong> → 四组预设域名列表，分别对应 <code>noopener</code>、<code>sponsored nofollow</code>、<code>ugc</code>、<code>referrerpolicy="origin"</code>。</li>
+        <li><strong>兜底</strong> → <code>DEFAULT_LINK_ATTR</code>，即 <code>nofollow noopener noreferrer</code>。</li>
+      </ul>
+      <p>目前的预设列表里，<code>EXPOSED</code> 含 <code>beian.miit.gov.cn</code> 与 <code>gov.cn</code>（覆盖各级政务站），其余三组为空。这套分档让「政务官方入口传递权重、普通外链一律 nofollow」成为可审计的规则，而不是每张卡片手填。</p>
+
+      <h2>七、通用工具与 xlsx 读取（L267–318）</h2>
+      <p>四个小工具撑起全脚本的数据口径：<code>val()</code> 取单元格并去空白、空值回退默认值；<code>int_val()</code> 安全转整数；<code>esc()</code> 转义 <code>&amp; &lt; &gt; "</code> 四个字符；<code>is_true()</code> 统一判布尔。</p>
+      <p><code>read_xlsx()</code> 有几个刻意设计的容错：</p>
+      <ul>
+        <li>只读第一个 tab，不关心其他 sheet。</li>
+        <li>自动识别表头行——扫描到含 <code>row_seq</code> 或 <code>dir_path</code> 的行才当表头，之前的行跳过。</li>
+        <li>列乱序安全：按表头名建立 dict，不依赖列位置。</li>
+        <li>行短于表头时右侧补空串，长于表头时多余列忽略。</li>
+      </ul>
+      <p>这意味着人在 xlsx 里调整列顺序、插入说明行，不会让构建崩掉。</p>
+
+      <h2>八、head 与 JSON-LD（L324–379）</h2>
+      <p><code>frag_head()</code> 负责把页面配置翻译成 head：先算 <code>canonical</code>（根页是域名加斜杠，其余是域名加 <code>dir_path</code>），再调 <code>build_jsonld()</code> 取结构化数据块，最后按统计开关拼预连接与脚本。</p>
+      <p><code>build_jsonld()</code> 是当前三态分派的核心：</p>
+      <ul>
+        <li><strong>首页（<code>dp == "/"</code>）</strong>→ <code>WebSite</code> + <code>SearchAction</code>，声明站内搜索能力。</li>
+        <li><strong>普通专题页</strong> → <code>WebPage</code> + <code>BreadcrumbList</code>（首页 › 专题导航 › 本专题）。</li>
+        <li><strong>专题导航 hub</strong> → 已从本脚本移出，由 <code>build_hub_topics.py</code> 单独生成。</li>
+      </ul>
+      <p>title、description、keywords、canonical、OG 与 JSON-LD 都从同一个 <code>page</code> 字典取值，从源头避免了「title 改了、OG 没改」的不一致。</p>
+
+      <h2>九、头部与导航片段（L382–486）</h2>
+      <p>这一组函数负责 hero 区与页面控制条：</p>
+      <ul>
+        <li><code>frag_search_box()</code>：集合搜索框，3 个主引擎（百度 / Google / 必应）+ 18 个更多引擎，类名与 <code>data-engine</code> 属性由 main.js 绑定。</li>
+        <li><code>frag_intro()</code>：仅当 <code>channel_intro_enabled</code> 为真且内容非空时输出专题导语。</li>
+        <li><code>frag_ads()</code>：按 CSS 类判断把广告放顶部还是底部——含 <code>ad--bottom</code> 的进底部，其余进顶部。</li>
+        <li><code>frag_category_nav()</code>：分类按钮滑道，<code>data-cat</code> 供前端筛选。</li>
+        <li><code>frag_scroll_btns()</code> 与 <code>frag_star_sprite()</code>：分别返回滚动按钮组与收藏星形的 SVG symbol。</li>
+      </ul>
+
+      <h2>十、卡片零件与校验工具（L489–675）</h2>
+      <p>一张卡片由四个零件拼成：图区、标签行、外链行、收藏按钮。相关函数逐个看：</p>
+      <ul>
+        <li><code>parse_tags()</code>：英文逗号分隔、去空去重、保持顺序。</li>
+        <li><code>collect_links()</code>：按 <code>link_1</code> 到 <code>link_10</code> 顺序读链接组，URL 非空才计入；第一组优先作收藏 key。</li>
+        <li><code>is_url()</code>：校验 http/https + 合法域名 / IP / localhost，不合法就当文字占位。</li>
+        <li><code>is_color()</code>：识别 <code>#hex</code>、<code>rgb()</code>、<code>hsl()</code>、<code>transparent</code> 与常见颜色名，并校验参数范围。</li>
+        <li><code>link_attr()</code>：第六节那套六档外链属性的实际判定函数。</li>
+        <li><code>build_media()</code>：五种图区形态——纯 URL 图、URL + 色衬底、纯色块、字符 + 色、标题首字兜底。</li>
+        <li><code>build_tags()</code>：<strong>分类名固定第一个标签</strong>，其余标签随后去重；标签是可点击筛选按钮。</li>
+        <li><code>build_links()</code>：套用 <code>link_attr()</code> 并加箭头；无链接时输出空 div 占位，不加提示文字。</li>
+      </ul>
+      <p>这里有个容易被忽略的安全点：所有来自 xlsx 的字段在写入 HTML 前都经过 <code>esc()</code> 转义，因此源数据表里即使是 <code>&lt;script&gt;</code> 这样的文本，也只会显示为文字，不会变成可执行脚本。</p>
+
+      <h2>十一、单卡渲染：frag_card()（L678–705）</h2>
+      <p><code>frag_card()</code> 把零件装成一张 <code>&lt;article class="card"&gt;</code>：</p>
+      <ul>
+        <li>按 <code>card_layout</code> 映射 <code>card--t1</code> / <code>card--t2</code> / <code>card--t3</code> 三种版式；</li>
+        <li><code>is_ad</code> 为真时加 <code>card--ad</code> 类与「广告」角标；</li>
+        <li>收藏 key 优先用第一个链接 URL，无链接时回退「标题#row_seq」；</li>
+        <li>整个标签带 <code>data-cat</code>，供前端按分类筛选。</li>
+      </ul>
+      <p>紧接着的 <code>frag_consent_bar()</code> 与 <code>frag_footer()</code> 只是把两个静态常量吐出来，后者顺带把主题按钮插进页脚。</p>
+
+      <h2>十二、页面组装层（L720–807）</h2>
+      <p>这一层决定「哪些卡片上这一页、按什么顺序、写去哪里」：</p>
+      <ul>
+        <li><code>parse_ad_slots()</code>：把 <code>"1,3"</code> 这样的逗号串转成整数列表。</li>
+        <li><code>select_page_cards()</code>：按 <code>dir_path</code> 选本页卡片，过滤 <code>enabled</code>，<strong>仅按 <code>row_seq</code> 排序</strong>——type 不参与排序。</li>
+        <li><code>ordered_categories()</code>：分类按钮按分类名在本页卡片中<strong>首次出现的顺序</strong>排列。</li>
+        <li><code>render_cards()</code>：遍历卡片，相邻 <code>card_layout</code> 变化时插入 <code>&lt;div class="grid-break"&gt;</code> 强制换行，保证不同类型不共行。</li>
+        <li><code>output_path()</code>：根页输出 <code>index.html</code>，其余输出 <code>&lt;dir_path&gt;/index.html</code>。</li>
+        <li><code>rel_prefix()</code>：按路径深度补 <code>../</code>，让本地 <code>file://</code> 与 GitHub Pages 都能正确加载资源。</li>
+        <li><code>write()</code>：建目录、写 UTF-8 文件、打印日志。</li>
+      </ul>
+      <p>「enabled 空 = 不渲染」「仅 row_seq 排序」「type 变化插 grid-break」是三条写进注释的铁律，改动任何一条都会改变产物。</p>
+
+      <h2>十三、装配与入口（L812–875）</h2>
+      <p><code>build_page()</code> 是总装配：先算相对路径与广告槽位，再依次取搜索框、导语、广告、卡片、分类导航，最后一次性填进 <code>PAGE_TEMPLATE</code> 的十几个槽位。它不再处理专题导航 hub——那个职责已交给 <code>build_hub_topics.py</code>。</p>
+      <p><code>load_pages()</code> 读页面表并按 <code>enabled</code> 过滤，返回 <code>{dir_path: row}</code>；<code>load_cards()</code> 读全量卡片。<code>main()</code> 只是把三者串起来：</p>
+      <pre><code>pages = load_pages()
+cards = load_cards()
+for dp, page in pages.items():
+    html = build_page(dp, page, cards, pages)
+    write(os.path.join(BASE, *output_path(dp).split("/")), html)</code></pre>
+      <p>文件末尾的 <code>if __name__ == "__main__"</code> 先重配 stdout 编码为 UTF-8（兼容 Windows 控制台），再调 <code>main()</code>。这保证脚本既能被 import 复用工具函数，也能直接运行。</p>
+
+      <h2>十四、当前边界与维护提示</h2>
+      <p>脚本顶部的 docstring 仍写着「生成全部导航产品页（首页/专题页/专题导航 hub）」，但代码里 hub 相关分支已全部移除——这是文档滞后于代码的一处遗留，阅读时以函数实际内容为准。当前职责边界是：</p>
+      <ul>
+        <li><code>build_homeplus.py</code> 生成首页与各专题页，共 6 页；</li>
+        <li><code>build_hub_topics.py</code> 单独生成 <code>topics/index.html</code>，频道数据来自 <code>pages.unified.xlsx</code> 的 <code>hub_label</code> / <code>hub_icon</code> / <code>hub_desc</code> / <code>order</code> 四列；</li>
+        <li><code>articles/</code> 下的文章是手工静态文件，不由任何脚本生成。</li>
+      </ul>
+      <p>因此校验产物时要看两个脚本的<strong>并集</strong>，而不是单独跑主脚本后的 <code>docs/</code>。另外，<code>order</code> 列不可省略：xlsx 中 search 行排在 gov 之前，而原版频道顺序是 gov 在前，hub 脚本按 <code>order</code> 排序才能还原既有产物。</p>
+
+      <h2>常见问题（FAQ）</h2>
+      <div class="faq__item">
+        <p class="faq__q">Q：为什么模板字符串里的 HTML 一个字都不能改？</p>
+        <p class="faq__a">因为它是产物逐字一致的基线。改一个空格、一次换行都会让全部页面的 md5 变化。要改结构，先把改动当独立事项立项，改完做全量 diff 复核。</p>
+      </div>
+      <div class="faq__item">
+        <p class="faq__q">Q：在临时目录跑脚本，产物 md5 对不上原环境怎么办？</p>
+        <p class="faq__a">先查 <code>?v=</code> 参数。若两边都是 <code>v=0</code> 之外的值却不同，说明 <code>assets/css/style.css</code> 或 <code>assets/js/main.js</code> 内容不同；把资源文件一并复制到临时目录即可。</p>
+      </div>
+      <div class="faq__item">
+        <p class="faq__q">Q：想给卡片加一个新字段，要动哪些地方？</p>
+        <p class="faq__a">在 xlsx 加列后，只需在读取与渲染函数里各加一次取值：<code>read_xlsx()</code> 会自动识别新列，卡片字段在 <code>frag_card()</code> 中取值并转义即可。不要动模板常量。</p>
+      </div>
+
+      <h2>结论</h2>
+      <p>把这份脚本读下来，关键是抓住三层结构：<strong>模板常量定骨架、片段函数填内容、组装层管顺序与落盘</strong>。数据源只负责提供字段，不决定 HTML 结构；所有结构性特例都集中在 <code>build_page()</code> 与 <code>output_path()</code>，片段内部不做页面判断。理解了这三层，新增页面、调整卡片字段、排查产物差异都能落到具体某一行，而不是在几百行字符串里摸索。本文是正协导航「文章」区的站长随笔，仅记录本站实现，不代表任何机构立场；想了解站点边界可查看 <a href="https://zhengxie.info/pages/about/">关于本站</a>，或通过 <a href="https://zhengxie.info/pages/guide/">使用指南</a> 探索全站功能。</p>
+
+      <div class="article__foot">
+        本站主体为索引导航站，本文为站长随笔，不代表任何机构立场，亦不构成担保。
+      </div>
+    </article>
+  </main>
+
+  <nav class="breadcrumb" aria-label="面包屑导航">
+    <ol class="breadcrumb__list" itemscope itemtype="https://schema.org/BreadcrumbList">
+      <li class="breadcrumb__item" itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+        <a class="breadcrumb__link" href="https://zhengxie.info/" itemprop="item"><span itemprop="name">首页</span></a>
+        <meta itemprop="position" content="1">
+      </li>
+      <li class="breadcrumb__item" itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+        <a class="breadcrumb__link" href="https://zhengxie.info/articles/" itemprop="item"><span itemprop="name">文章</span></a>
+        <meta itemprop="position" content="2">
+      </li>
+      <li class="breadcrumb__item breadcrumb__item--current" itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+        <span itemprop="item" itemid="https://zhengxie.info/articles/网址导航HTML模板的代码详解/"><span itemprop="name">网址导航HTML模板的代码详解</span></span>
+        <meta itemprop="position" content="3">
+      </li>
+    </ol>
+  </nav>
+
+  <footer class="footer">
+    <div class="footer__inner wrap">
+      <p class="footer__copyright">© 2026 正协导航 · 让每一次寻找，都不止于找到</p>
+      <nav class="footer__nav" aria-label="页脚导航">
+        <a target="_self" href="https://zhengxie.info/">首页</a>
+        <a target="_self" href="https://zhengxie.info/topics/">专题导航</a>
+        <a target="_self" href="https://zhengxie.info/pages/overview/">网站全景</a>
+        <a target="_self" href="https://zhengxie.info/pages/guide/">使用指南</a>
+        <a target="_self" href="https://zhengxie.info/pages/submit/">收录申请</a>
+        <a target="_self" href="https://zhengxie.info/pages/about/">关于本站</a>
+        <a target="_self" href="https://zhengxie.info/pages/contact/">联系我们</a>
+        <a target="_self" href="https://zhengxie.info/pages/privacy/">隐私政策</a>
+        <a target="_self" href="https://zhengxie.info/pages/disclaimer/">免责声明</a>
+        <a target="_self" href="https://zhengxie.info/pages/sitemap/">站点地图</a>
+        <a target="_self" href="https://zhengxie.info/pages/changelog/">更新日志</a>
+      </nav>
+      <div class="footer__tools">
+        <button type="button" class="theme-toggle" id="theme-toggle" aria-label="切换深色/浅色模式" aria-pressed="false">
+          <svg class="theme-toggle__sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.2" y1="4.2" x2="5.6" y2="5.6"/><line x1="18.4" y1="18.4" x2="19.8" y2="19.8"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.2" y1="19.8" x2="5.6" y2="18.4"/><line x1="18.4" y1="5.6" x2="19.8" y2="4.2"/></svg>
+          <svg class="theme-toggle__moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var themeToggle = document.getElementById('theme-toggle');
+      if (!themeToggle) return;
+      var isDark = document.documentElement.getAttribute('data-theme') === 'dark';
+      themeToggle.setAttribute('aria-pressed', isDark ? 'true' : 'false');
+      themeToggle.addEventListener('click', function () {
+        var current = document.documentElement.getAttribute('data-theme') === 'dark';
+        var next = current ? 'light' : 'dark';
+        document.documentElement.setAttribute('data-theme', next);
+        try { localStorage.setItem('zx_theme', next); } catch (e) {}
+        themeToggle.setAttribute('aria-pressed', next === 'dark' ? 'true' : 'false');
+      });
+    })();
+  </script>
+</body>
+</html>
