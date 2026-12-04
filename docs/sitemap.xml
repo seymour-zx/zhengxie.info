@@ -80,4 +80,9 @@
     <changefreq>monthly</changefreq>
     <priority>0.30</priority>
   </url>
+  <url>
+    <loc>https://zhengxie.info/tools/个人所得税计算工具/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.50</priority>
+  </url>
 </urlset>
