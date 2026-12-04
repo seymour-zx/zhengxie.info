@@ -344,14 +344,6 @@ def esc(s):
 
 
 
-
-def rel_prefix(dp):
-    """相对路径前缀：根目录(''/ '/')→''，其余按层级深度补 '../'。
-    本地 file:// 与 GitHub Pages 根/子路径均兼容，对齐旧世界相对路径规范。"""
-    depth = 0 if dp in ("/", "") else len(dp.split("/"))
-    return ("../" * depth) if depth else ""
-
-
 # 【步骤 14】read_xlsx：首 tab / 自动表头 / 列乱序容错
 # ─────────────────────────────────────────────────────────────
 # xlsx 读取（第一个 tab / 自动表头 / 列乱序 / 额外列安全）
@@ -918,19 +910,16 @@ def build_topics_hub(page, pages, rel):
 
 
 
-
-
-
+def rel_prefix(dp):
+    """相对路径前缀：根目录(''/ '/')→''，其余按层级深度补 '../'。
+    本地 file:// 与 GitHub Pages 根/子路径均兼容，对齐旧世界相对路径规范。"""
+    depth = 0 if dp in ("/", "") else len(dp.split("/"))
+    return ("../" * depth) if depth else ""
 
 
 def is_true(r, k):
     """xlsx 布尔列判真：统一小写后匹配 true/1（兼容 True / TRUE / 1，口径唯一）。"""
     return val(r, k).lower() in TRUE_FLAGS
-
-
-
-
-
 
 
 # 【步骤 38a】write：makedirs + 落盘 + 日志
