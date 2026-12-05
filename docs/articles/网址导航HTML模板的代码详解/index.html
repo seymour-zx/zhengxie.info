@@ -100,7 +100,7 @@
           <rect x="16" y="80" width="150" height="40" rx="8" fill="#fff" stroke="#C5A572" stroke-width="1.5"/>
           <text x="91" y="105" text-anchor="middle" fill="#9E1B22" font-size="13">pages.unified.xlsx</text>
           <rect x="238" y="48" width="140" height="44" rx="8" fill="#FAF6F0" stroke="#C5A572" stroke-width="1.5"/>
-          <text x="308" y="75" text-anchor="middle" fill="#5C5C5C" font-size="13">筛选 · enabled 过滤</text>
+          <text x="308" y="75" text-anchor="middle" fill="#5C5C5C" font-size="13">筛选 · 卡片渲染=展示 过滤</text>
           <rect x="238" y="108" width="140" height="44" rx="8" fill="#FAF6F0" stroke="#C5A572" stroke-width="1.5"/>
           <text x="308" y="135" text-anchor="middle" fill="#5C5C5C" font-size="13">片段函数渲染</text>
           <rect x="438" y="48" width="170" height="44" rx="8" fill="#9E1B22"/>
@@ -124,7 +124,7 @@ REPO = os.path.dirname(os.path.dirname(HERE))       # 仓库根
 BASE = os.path.join(REPO, "docs")                   # 发布源
 CARDS = os.path.join(HERE, "cards.unified.xlsx")
 PAGES = os.path.join(HERE, "pages.unified.xlsx")</code></pre>
-      <p>这样从任意目录用 <code>python ".build/01 task/build_homeplus.py"</code> 启动都能正确定位。随后是站点常量 <code>SITE_DOMAIN</code>、<code>BRAND</code>、<code>SLOGAN</code>，以及布尔列唯一判真集合 <code>TRUE_FLAGS = ("true", "1")</code>——所有 xlsx 里的 <code>enabled</code>、<code>stat_ga4</code>、<code>search_box</code> 等开关，最终都由 <code>is_true()</code> 收敛到这一个口径。</p>
+      <p>这样从任意目录用 <code>python ".build/01 task/build_homeplus.py"</code> 启动都能正确定位。随后是站点常量 <code>SITE_DOMAIN</code>、<code>BRAND</code>、<code>SLOGAN</code>，以及布尔列判真集合 <code>TRUE_FLAGS = ("true", "1")</code>——pages 的 <code>页面渲染</code>、<code>搜索框</code>、<code>导语模块</code> 与 cards 的 <code>卡片渲染</code> 只有值等于 <code>展示</code> 才生效；<code>GA4统计</code> / <code>百度统计</code> 只有值等于 <code>加载</code> 才生效。<code>is_true()</code> 与 <code>TRUE_FLAGS</code> 仍保留，但当前已无调用点。</p>
 
       <h2>三、资源版本戳：asset_ver()（L48–61）</h2>
       <p>这是一个短小但很容易踩坑的函数：</p>
@@ -143,7 +143,7 @@ PAGES = os.path.join(HERE, "pages.unified.xlsx")</code></pre>
         <li><strong>AD_LOADER / GA4_SCRIPT / BAIDU_SCRIPT</strong>：可整体插入 head 的脚本串。</li>
         <li><strong>FOUC</strong>：一段极短的 IIFE，在首屏绘制前从 <code>localStorage</code> 恢复暗色主题，避免「白屏闪一下」。</li>
       </ul>
-      <p>是否插入由页面配置决定：<code>frag_head()</code> 读 <code>stat_ga4</code> / <code>stat_baidu</code> 开关，<code>build_page()</code> 读 <code>ad_slots</code> 字段——没开的页面不会加载对应脚本。</p>
+      <p>是否插入由页面配置决定：<code>frag_head()</code> 读 <code>GA4统计</code> / <code>百度统计</code>（值为 <code>加载</code> 时插入），<code>build_page()</code> 读 <code>广告位</code> 字段——没开的页面不会加载对应脚本。</p>
 
       <h2>五、7 个 HTML 模板常量（L98–245）</h2>
       <p>这是整个脚本的骨架层。七个常量都是带 <code>{占位符}</code> 的字符串，函数只负责填数据，不在字符串里做页面判断。源码注释写明一条铁律：<strong>这些字符串里的 HTML 必须逐字保持旧世界产物，改动需 md5 复核</strong>。</p>
@@ -184,14 +184,14 @@ PAGES = os.path.join(HERE, "pages.unified.xlsx")</code></pre>
       <p><code>read_xlsx()</code> 有几个刻意设计的容错：</p>
       <ul>
         <li>只读第一个 tab，不关心其他 sheet。</li>
-        <li>自动识别表头行——扫描到含 <code>row_seq</code> 或 <code>dir_path</code> 的行才当表头，之前的行跳过。</li>
+        <li>自动识别表头行——扫描到含 <code>卡片排序</code> 或 <code>页面路径</code> 的行才当表头，之前的行跳过。</li>
         <li>列乱序安全：按表头名建立 dict，不依赖列位置。</li>
         <li>行短于表头时右侧补空串，长于表头时多余列忽略。</li>
       </ul>
       <p>这意味着人在 xlsx 里调整列顺序、插入说明行，不会让构建崩掉。</p>
 
       <h2>八、head 与 JSON-LD（L324–379）</h2>
-      <p><code>frag_head()</code> 负责把页面配置翻译成 head：先算 <code>canonical</code>（根页是域名加斜杠，其余是域名加 <code>dir_path</code>），再调 <code>build_jsonld()</code> 取结构化数据块，最后按统计开关拼预连接与脚本。</p>
+      <p><code>frag_head()</code> 负责把页面配置翻译成 head：先算 <code>canonical</code>（根页是域名加斜杠，其余是域名加 <code>页面路径</code>），再调 <code>build_jsonld()</code> 取结构化数据块，最后按统计开关拼预连接与脚本。</p>
       <p><code>build_jsonld()</code> 是当前三态分派的核心：</p>
       <ul>
         <li><strong>首页（<code>dp == "/"</code>）</strong>→ <code>WebSite</code> + <code>SearchAction</code>，声明站内搜索能力。</li>
@@ -204,7 +204,7 @@ PAGES = os.path.join(HERE, "pages.unified.xlsx")</code></pre>
       <p>这一组函数负责 hero 区与页面控制条：</p>
       <ul>
         <li><code>frag_search_box()</code>：集合搜索框，3 个主引擎（百度 / Google / 必应）+ 18 个更多引擎，类名与 <code>data-engine</code> 属性由 main.js 绑定。</li>
-        <li><code>frag_intro()</code>：仅当 <code>channel_intro_enabled</code> 为真且内容非空时输出专题导语。</li>
+        <li><code>frag_intro()</code>：仅当 <code>导语模块</code> 等于 <code>展示</code> 且内容非空时输出专题导语。</li>
         <li><code>frag_ads()</code>：按 CSS 类判断把广告放顶部还是底部——含 <code>ad--bottom</code> 的进底部，其余进顶部。</li>
         <li><code>frag_category_nav()</code>：分类按钮滑道，<code>data-cat</code> 供前端筛选。</li>
         <li><code>frag_scroll_btns()</code> 与 <code>frag_star_sprite()</code>：分别返回滚动按钮组与收藏星形的 SVG symbol。</li>
@@ -214,12 +214,12 @@ PAGES = os.path.join(HERE, "pages.unified.xlsx")</code></pre>
       <p>一张卡片由四个零件拼成：图区、标签行、外链行、收藏按钮。相关函数逐个看：</p>
       <ul>
         <li><code>parse_tags()</code>：英文逗号分隔、去空去重、保持顺序。</li>
-        <li><code>collect_links()</code>：按 <code>link_1</code> 到 <code>link_10</code> 顺序读链接组，URL 非空才计入；第一组优先作收藏 key。</li>
+        <li><code>collect_links()</code>：按 <code>链符01/链接01</code> 到 <code>链符10/链接10</code> 顺序读链接组，URL 非空才计入；第一组优先作收藏 key。</li>
         <li><code>is_url()</code>：校验 http/https + 合法域名 / IP / localhost，不合法就当文字占位。</li>
         <li><code>is_color()</code>：识别 <code>#hex</code>、<code>rgb()</code>、<code>hsl()</code>、<code>transparent</code> 与常见颜色名，并校验参数范围。</li>
         <li><code>link_attr()</code>：第六节那套六档外链属性的实际判定函数。</li>
         <li><code>build_media()</code>：五种图区形态——纯 URL 图、URL + 色衬底、纯色块、字符 + 色、标题首字兜底。</li>
-        <li><code>build_tags()</code>：<strong>分类名固定第一个标签</strong>，其余标签随后去重；标签是可点击筛选按钮。</li>
+        <li><code>build_tags()</code>：其余标签在前去重，<strong>分类名固定放末尾</strong>；标签是可点击筛选按钮。</li>
         <li><code>build_links()</code>：套用 <code>link_attr()</code> 并加箭头；无链接时输出空 div 占位，不加提示文字。</li>
       </ul>
       <p>这里有个容易被忽略的安全点：所有来自 xlsx 的字段在写入 HTML 前都经过 <code>esc()</code> 转义，因此源数据表里即使是 <code>&lt;script&gt;</code> 这样的文本，也只会显示为文字，不会变成可执行脚本。</p>
@@ -227,8 +227,8 @@ PAGES = os.path.join(HERE, "pages.unified.xlsx")</code></pre>
       <h2>十一、单卡渲染：frag_card()（L678–705）</h2>
       <p><code>frag_card()</code> 把零件装成一张 <code>&lt;article class="card"&gt;</code>：</p>
       <ul>
-        <li>按 <code>card_layout</code> 映射 <code>card--t1</code> / <code>card--t2</code> / <code>card--t3</code> 三种版式；</li>
-        <li>收藏 key 优先用第一个链接 URL，无链接时回退「标题#row_seq」；</li>
+        <li>按 <code>卡片版式</code> 映射 <code>card--t1</code> / <code>card--t2</code> / <code>card--t3</code> 三种版式；</li>
+        <li>收藏 key 优先用第一个链接 URL，无链接时回退「标题#卡片排序」；</li>
         <li>整个标签带 <code>data-cat</code>，供前端按分类筛选。</li>
       </ul>
       <p>紧接着的 <code>frag_consent_bar()</code> 与 <code>frag_footer()</code> 只是把两个静态常量吐出来，后者顺带把主题按钮插进页脚。</p>
@@ -237,18 +237,18 @@ PAGES = os.path.join(HERE, "pages.unified.xlsx")</code></pre>
       <p>这一层决定「哪些卡片上这一页、按什么顺序、写去哪里」：</p>
       <ul>
         <li><code>parse_ad_slots()</code>：把 <code>"1,3"</code> 这样的逗号串转成整数列表。</li>
-        <li><code>select_page_cards()</code>：按 <code>dir_path</code> 选本页卡片，过滤 <code>enabled</code>，<strong>仅按 <code>row_seq</code> 排序</strong>——type 不参与排序。</li>
+        <li><code>select_page_cards()</code>：按 <code>页面路径</code> 选本页卡片，过滤 <code>卡片渲染=展示</code>，<strong>仅按 <code>卡片排序</code> 排序</strong>——type 不参与排序。</li>
         <li><code>ordered_categories()</code>：分类按钮按分类名在本页卡片中<strong>首次出现的顺序</strong>排列。</li>
-        <li><code>render_cards()</code>：遍历卡片，相邻 <code>card_layout</code> 变化时插入 <code>&lt;div class="grid-break"&gt;</code> 强制换行，保证不同类型不共行。</li>
-        <li><code>output_path()</code>：根页输出 <code>index.html</code>，其余输出 <code>&lt;dir_path&gt;/index.html</code>。</li>
+        <li><code>render_cards()</code>：遍历卡片，相邻 <code>卡片版式</code> 变化时插入 <code>&lt;div class="grid-break"&gt;</code> 强制换行，保证不同类型不共行。</li>
+        <li><code>output_path()</code>：根页输出 <code>index.html</code>，其余输出 <code>&lt;页面路径&gt;/index.html</code>。</li>
         <li><code>rel_prefix()</code>：按路径深度补 <code>../</code>，让本地 <code>file://</code> 与 GitHub Pages 都能正确加载资源。</li>
         <li><code>write()</code>：建目录、写 UTF-8 文件、打印日志。</li>
       </ul>
-      <p>「enabled 空 = 不渲染」「仅 row_seq 排序」「type 变化插 grid-break」是三条写进注释的铁律，改动任何一条都会改变产物。</p>
+      <p>「卡片渲染 ≠ 展示 = 不渲染」「仅 卡片排序 排序」「type 变化插 grid-break」是三条写进注释的铁律，改动任何一条都会改变产物。</p>
 
       <h2>十三、装配与入口（L812–875）</h2>
       <p><code>build_page()</code> 是总装配：先算相对路径与广告槽位，再依次取搜索框、导语、广告、卡片、分类导航，最后一次性填进 <code>PAGE_TEMPLATE</code> 的十几个槽位。它不再处理专题导航 hub——那个职责已交给 <code>build_hub_topics.py</code>。</p>
-      <p><code>load_pages()</code> 读页面表并按 <code>enabled</code> 过滤，返回 <code>{dir_path: row}</code>；<code>load_cards()</code> 读全量卡片。<code>main()</code> 只是把三者串起来：</p>
+      <p><code>load_pages()</code> 读页面表并按 <code>页面渲染=展示</code> 过滤，返回 <code>{页面路径: row}</code>；<code>load_cards()</code> 读全量卡片。<code>main()</code> 只是把三者串起来：</p>
       <pre><code>pages = load_pages()
 cards = load_cards()
 for dp, page in pages.items():

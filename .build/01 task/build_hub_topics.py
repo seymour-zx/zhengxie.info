@@ -8,8 +8,8 @@ build_hub_topics.py —— 专题导航 hub 生成器
 主脚本 build_homeplus.py 不再生成 hub 页；两脚本产物并集 = 拆分前全量产物。
 
 数据源：
-- hub 频道卡（label/icon/desc/order/enabled）：pages.unified.xlsx 元信息表 hub_* 四列 + 既有列
-- hub 页自身元数据（title/description/keywords/stat_ga4/stat_baidu）：本文件 HUB_META 常量
+- hub 频道卡（导航名称/导航图标/导航描述/页面排序/页面渲染）：pages.unified.xlsx 元信息表 hub_* 四列 + 既有列
+- hub 页自身元数据（页面标题/页面描述/关键词/GA4统计/百度统计）：本文件 HUB_META 常量
   （原存于 topics 行，该行已从 xlsx 删除，故固化于此）
 
 复用主脚本公共资产（单一权威）：模板常量 / 工具函数 / 片段函数均 from build_homeplus import，
@@ -28,6 +28,7 @@ from build_homeplus import (
     BASE, PAGES, SITE_DOMAIN, BRAND, SLOGAN,
     HEAD_TEMPLATE, FOUC, GA4_SCRIPT, BAIDU_SCRIPT, AD_LOADER, CSS_VER,
     val, is_true, int_val, esc, rel_prefix, read_xlsx, write, output_path,
+    require_columns, REQUIRED_PAGES,
     frag_star_sprite, frag_footer,
 )
 
@@ -88,29 +89,30 @@ HUB_THEME_SCRIPT = """  <script>
 
 # hub 页自身元数据（原 topics 行，逐字固化；该行已从 xlsx 删除）
 HUB_META = {
-    "title": "专题导航 - 正协导航",
-    "description": "正协导航全部专题导航：政务导航、搜索工具、政协专题等，一站直达各类导航。",
-    "keywords": "专题导航,正协导航,政务导航,搜索工具,政协",
-    "stat_ga4": "True",
-    "stat_baidu": "True",
+    "页面标题": "专题导航 - 正协导航",
+    "页面描述": "正协导航全部专题导航：政务导航、搜索工具、政协专题等，一站直达各类导航。",
+    "关键词": "专题导航,正协导航,政务导航,搜索工具,政协",
+    "GA4统计": "加载",
+    "百度统计": "加载",
 }
 
 
 def load_hub_channels():
-    """从 pages.unified.xlsx 读 hub 频道：hub_label 非空 + enabled 为真，按 order 升序。
-    order 列不可省——xlsx 行序与原 TOPIC_CHANNELS 顺序不同（search/gov 倒置）。"""
-    _, rows = read_xlsx(PAGES)
+    """从 pages.unified.xlsx 读 hub 频道：导航名称 非空 + 页面渲染=展示，按 页面排序 升序。
+    页面排序列不可省——xlsx 行序与原 TOPIC_CHANNELS 顺序不同（search/gov 倒置）。"""
+    header, rows = read_xlsx(PAGES)
+    require_columns(header, REQUIRED_PAGES, PAGES)
     channels = []
     for r in rows:
-        label = val(r, "hub_label")
-        if not label or not is_true(r, "enabled"):
+        label = val(r, "导航名称")
+        if not label or val(r, "页面渲染") != "展示":
             continue
         channels.append({
-            "path": val(r, "dir_path"),
+            "path": val(r, "页面路径"),
             "label": label,
-            "icon": val(r, "hub_icon"),
-            "desc": val(r, "hub_desc"),
-            "order": int_val(r, "order", 999),
+            "icon": val(r, "导航图标"),
+            "desc": val(r, "导航描述"),
+            "order": int_val(r, "页面排序", 999),
         })
     channels.sort(key=lambda c: c["order"])
     return channels
@@ -119,8 +121,8 @@ def load_hub_channels():
 def build_hub_jsonld(canonical, channels):
     """hub 的 JSON-LD：CollectionPage + mainEntity ItemList + BreadcrumbList。
     从 build_homeplus.build_jsonld 的 topics 分支逐字搬入，ItemList 改由 channels 驱动。"""
-    title = val(HUB_META, "title") or BRAND
-    desc = val(HUB_META, "description")
+    title = val(HUB_META, "页面标题") or BRAND
+    desc = val(HUB_META, "页面描述")
     items = []
     pos = 1
     for ch in channels:
@@ -144,13 +146,13 @@ def build_hub_jsonld(canonical, channels):
 def build_hub_head(dp, rel, channels):
     """hub 的 head：复刻 build_homeplus.frag_head，仅 JSON-LD 源换成 build_hub_jsonld。
     hub 页无广告位 → has_ad=False，AD_LOADER 与 pagead preconnect 均不输出。"""
-    title = val(HUB_META, "title") or f"{BRAND} - {SLOGAN}"
-    desc = val(HUB_META, "description")
-    kws = val(HUB_META, "keywords")
+    title = val(HUB_META, "页面标题") or f"{BRAND} - {SLOGAN}"
+    desc = val(HUB_META, "页面描述")
+    kws = val(HUB_META, "关键词")
     canonical = SITE_DOMAIN + ("/" if dp == "/" else "/" + dp + "/")
     jsonld = build_hub_jsonld(canonical, channels)
-    ga4_on = is_true(HUB_META, "stat_ga4")
-    baidu_on = is_true(HUB_META, "stat_baidu")
+    ga4_on = val(HUB_META, "GA4统计") == "加载"
+    baidu_on = val(HUB_META, "百度统计") == "加载"
     pre = []
     if ga4_on:
         pre.append('<link rel="preconnect" href="https://www.googletagmanager.com">')

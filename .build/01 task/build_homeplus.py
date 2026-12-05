@@ -8,10 +8,10 @@ build_homeplus.py —— 页面生成器
 - 页面 = 骨架 + 片段，绝大多数由 pages.unified.xlsx 字段驱动。
   结构性特例仅两处：首页（WebSite JSON-LD）与 topics hub（独立频道模板）；
   分派集中在 build_page / output_path，片段内部不做页面判断。
-- 片段：head 元信息（自动）/ GA4（stat_ga4）/ 百度统计（stat_baidu）/ 广告位（ad_slots）/ 搜索框（search_box）/ 导语（channel_intro_enabled+channel_intro）/ 卡片区（dir_path）/ footer / 首次访问声明条
+- 片段：head 元信息（自动）/ GA4（GA4统计=加载）/ 百度统计（百度统计=加载）/ 广告位（广告位）/ 搜索框（搜索框=展示）/ 导语（导语模块=展示+频道导语）/ 卡片区（页面路径）/ footer / 首次访问声明条
 
 排序（2026-09-30 修订）：
-- 分类按钮 = 分类名首次出现顺序；卡片 = 仅按 row_seq（type 不参与排序），渲染时相邻 type 变化处插 grid-break 分行；py 不自动编号
+- 分类按钮 = 分类名首次出现顺序；卡片 = 仅按 卡片排序（type 不参与排序），渲染时相邻 type 变化处插 grid-break 分行；py 不自动编号
 
 真理值：xlsx 布尔列统一由 is_true 判定（大小写不敏感，接受 true / 1）。
 
@@ -41,6 +41,19 @@ SLOGAN = "让每一次寻找，都不止于找到"
 
 # 真理值集合：xlsx 布尔列判真
 TRUE_FLAGS = ("true", "1", "True", "TRUE")
+
+# 必需列：脚本实际读取的列。缺任一列 → 构建终止；列存在但无值按原逻辑继续。
+REQUIRED_CARDS = frozenset(
+    ["卡片排序", "页面路径", "分类名称", "卡片版式", "卡片标题", "卡片描述",
+     "卡片媒体", "卡片标签", "卡片渲染"]
+    + [f"链符{n:02d}" for n in range(1, 11)]
+    + [f"链接{n:02d}" for n in range(1, 11)]
+)
+REQUIRED_PAGES = frozenset(
+    ["页面路径", "页面标题", "页面描述", "关键词", "频道导语", "页面渲染",
+     "导语模块", "广告位", "GA4统计", "百度统计", "搜索框",
+     "导航名称", "导航图标", "导航描述", "页面排序"]
+)
 
 
 
@@ -310,7 +323,7 @@ def read_xlsx(path):
         # 自动识别表头行：含关键列名
         keys = [str(v).strip().lower() for v in vals if v != ""]
         if header is None:
-            if any(k in ("row_seq", "dir_path") for k in keys):
+            if any(k in ("卡片排序", "页面路径") for k in keys):
                 header = [str(v).strip() for v in vals]
                 continue
             continue
@@ -318,7 +331,26 @@ def read_xlsx(path):
             vals = vals + [""] * (len(header) - len(vals))
         rows.append({header[i]: vals[i] for i in range(len(header)) if header[i]})
     wb.close()
+    if header is None:
+        sys.stderr.write(
+            f"\n[致命] 未能在 {path} 中识别表头，构建已终止。\n"
+            "  表头行须含「卡片排序」或「页面路径」。\n"
+        )
+        sys.exit(1)
     return header, rows
+
+
+def require_columns(header, required, path):
+    """校验表头必需列：缺任一列即刻终止（打印缺失清单）。有列无值不检查。"""
+    missing = [c for c in required if c not in header]
+    if missing:
+        sys.stderr.write(
+            "\n[致命] xlsx 缺少必需列，构建已终止。\n"
+            f"  文件: {path}\n"
+            f"  缺失 {len(missing)} 列: {', '.join(sorted(missing))}\n"
+            "  请补齐表头；列顺序可任意，值可为空。\n"
+        )
+        sys.exit(1)
 
 
 
@@ -330,13 +362,13 @@ def read_xlsx(path):
 # ─────────────────────────────────────────────────────────────
 def frag_head(page, dp, has_ad, rel="", pages=None):
     """head 元信息（自动生成：title/meta/OG/Twitter/JSON-LD/canonical 同源联动）"""
-    title = val(page, "title") or f"{BRAND} - {SLOGAN}"
-    desc = val(page, "description")
-    kws = val(page, "keywords")
+    title = val(page, "页面标题") or f"{BRAND} - {SLOGAN}"
+    desc = val(page, "页面描述")
+    kws = val(page, "关键词")
     canonical = SITE_DOMAIN + ("/" if dp == "/" else "/" + dp + "/")
     jsonld = build_jsonld(page, dp, canonical, pages)
-    ga4_on = is_true(page, "stat_ga4")
-    baidu_on = is_true(page, "stat_baidu")
+    ga4_on = val(page, "GA4统计") == "加载"
+    baidu_on = val(page, "百度统计") == "加载"
     pre = []
     if ga4_on:
         pre.append('<link rel="preconnect" href="https://www.googletagmanager.com">')
@@ -357,8 +389,8 @@ def frag_head(page, dp, has_ad, rel="", pages=None):
 
 def build_jsonld(page, dp, canonical, pages=None):
     """返回 JSON-LD 块列表（每块一个 <script>）。"""
-    title = val(page, "title") or BRAND
-    desc = val(page, "description")
+    title = val(page, "页面标题") or BRAND
+    desc = val(page, "页面描述")
     if dp == "/":
         return [json.dumps({
             "@context": "https://schema.org", "@type": "WebSite",
@@ -435,10 +467,10 @@ def frag_search_box():
 """
 
 
-# 【步骤 18】frag_intro：channel_intro 开关
+# 【步骤 18】frag_intro：频道导语 开关
 def frag_intro(page):
-    enabled = is_true(page, "channel_intro_enabled")
-    content = val(page, "channel_intro")
+    enabled = val(page, "导语模块") == "展示"
+    content = val(page, "频道导语")
     if enabled and content:
         return f'    <section class="channel-intro" aria-label="专题介绍">\n      <p class="channel-intro__desc">{esc(content)}</p>\n    </section>\n'
     return ""
@@ -649,14 +681,15 @@ def build_media(media, title):
 
 # 【步骤 31】build_tags：分类名固定第 1 个标签（铁律）
 def build_tags(category, tags):
-    """标签行：分类名自动放第 1 位，其余标签随后（去重）——按钮可点击筛选"""
-    parts = [f'<button type="button" class="card__tag card__tag--cat" '
-             f'data-tag="{esc(category)}">{esc(category)}</button>']
+    """标签行：其余标签在前，分类名固定放末尾（去重）——按钮可点击筛选"""
+    parts = []
     for t in tags:
         if t == category:
             continue
         parts.append(f'<button type="button" class="card__tag" '
                      f'data-tag="{esc(t)}">{esc(t)}</button>')
+    parts.append(f'<button type="button" class="card__tag card__tag--cat" '
+                 f'data-tag="{esc(category)}">{esc(category)}</button>')
     return '<div class="card__tags">' + "".join(parts) + "</div>"
 
 
@@ -682,20 +715,20 @@ FAV_SVG = '<svg aria-hidden="true" focusable="false"><use href="#zx-fav-star"></
 def frag_card(c):
     """卡片渲染：对齐旧世界 build_card（type 类 / media 5 形态 / tags 按钮 / links 属性+箭头 / fav key 规则）
     无链接卡 = 空行占位（与旧世界一致，不加提示文字，造物主拍板）。"""
-    t = val(c, "card_title")
-    d = val(c, "card_desc")
-    cat = val(c, "cat_name")
-    layout = val(c, "card_layout", "1")
+    t = val(c, "卡片标题")
+    d = val(c, "卡片描述")
+    cat = val(c, "分类名称")
+    layout = val(c, "卡片版式", "1")
     cls = {"1": "card--t1", "2": "card--t2", "3": "card--t3"}.get(layout, "card--t2")
-    media_html = build_media(val(c, "card_media"), t)
-    tags_html = build_tags(cat, parse_tags(val(c, "card_tags")))
+    media_html = build_media(val(c, "卡片媒体"), t)
+    tags_html = build_tags(cat, parse_tags(val(c, "卡片标签")))
     links = collect_links(c)
     links_html = build_links(links)
-    # 收藏 key：有链接用首个 URL（最稳）；无链接回退 标题#row_seq
+    # 收藏 key：有链接用首个 URL（最稳）；无链接回退 标题#卡片排序
     if links:
         fav_key = links[0][1]
     else:
-        fav_key = f"{(t or cat or 'card')}#{val(c, 'row_seq')}"
+        fav_key = f"{(t or cat or 'card')}#{val(c, '卡片排序')}"
     return (f'    <article class="card {cls}" data-cat="{esc(cat)}">'
             f'{media_html}'
             f'<h3 class="card__title">{esc(t)}</h3>'
@@ -724,8 +757,8 @@ def frag_footer(rel=""):
 # ─────────────────────────────────────────────────────────────
 # 【步骤 16】parse_ad_slots：逗号串 → 插槽号列表
 def parse_ad_slots(page):
-    """解析 ad_slots 字段（"1,3" 式逗号分隔），返回插槽号列表；空/缺失返回 []。"""
-    raw = page.get("ad_slots")
+    """解析 广告位 字段（"1,3" 式逗号分隔），返回插槽号列表；空/缺失返回 []。"""
+    raw = page.get("广告位")
     if not raw:
         return []
     slots = []
@@ -736,20 +769,20 @@ def parse_ad_slots(page):
     return slots
 
 
-# 【步骤 20】select_page_cards【铁律：仅 row_seq 排序 + enabled 过滤】
+# 【步骤 20】select_page_cards【铁律：仅 卡片排序 排序 + 卡片渲染=展示 过滤】
 def select_page_cards(cards, dp):
-    """本页卡片：dir_path 匹配且 enabled，仅按 row_seq 排序（type 不参与排序，2026-09-30 拍板）。"""
-    selected = [c for c in cards if val(c, "dir_path") == dp and is_true(c, "enabled")]
-    selected.sort(key=lambda c: int_val(c, "row_seq", 0))
+    """本页卡片：页面路径 匹配且 卡片渲染=展示，仅按 卡片排序 排序（type 不参与排序，2026-09-30 拍板）。"""
+    selected = [c for c in cards if val(c, "页面路径") == dp and val(c, "卡片渲染") == "展示"]
+    selected.sort(key=lambda c: int_val(c, "卡片排序", 0))
     return selected
 
 
 # 【步骤 21】ordered_categories【铁律：首次出现顺序】
 def ordered_categories(cards):
-    """分类按钮顺序 = 本页卡片 cat_name 首次出现顺序。"""
+    """分类按钮顺序 = 本页卡片 分类名称 首次出现顺序。"""
     cats = []
     for c in cards:
-        cat = val(c, "cat_name")
+        cat = val(c, "分类名称")
         if cat and cat not in cats:
             cats.append(cat)
     return cats
@@ -757,12 +790,12 @@ def ordered_categories(cards):
 
 # 【步骤 22】render_cards【铁律：type 变化插 grid-break】
 def render_cards(cards):
-    """卡片区渲染：相邻 type（card_layout）变化处插入 grid-break 强制换行（不同类型不共行）。
+    """卡片区渲染：相邻 type（卡片版式）变化处插入 grid-break 强制换行（不同类型不共行）。
     type 不参与排序（2026-09-30 拍板修订，有意偏离旧世界"先 type 分组"模式）。"""
     parts = []
     prev_type = None
     for c in cards:
-        t = val(c, "card_layout", "1")
+        t = val(c, "卡片版式", "1")
         if prev_type is not None and t != prev_type:
             parts.append('<div class="grid-break" aria-hidden="true"></div>')
         prev_type = t
@@ -772,7 +805,7 @@ def render_cards(cards):
 
 # 【步骤 38a】output_path：/ → index.html；topics → topics/index.html
 def output_path(dp):
-    """dir_path → 发布目录下的文件路径（结构性特例集中于此，其余一律 <dp>/index.html）。"""
+    """页面路径 → 发布目录下的文件路径（结构性特例集中于此，其余一律 <dp>/index.html）。"""
     if dp == "/":
         return "index.html"
     return dp + "/index.html"
@@ -816,7 +849,7 @@ def build_page(dp, page, cards, pages):
     铁律：enabled 空 = 不渲染。hub 页由 build_hub_topics.py 单独生成，本函数不再处理。"""
     rel = rel_prefix(dp)
     slot_numbers = parse_ad_slots(page)
-    search_box = frag_search_box() if is_true(page, "search_box") else ""
+    search_box = frag_search_box() if val(page, "搜索框") == "展示" else ""
     intro = frag_intro(page)
     ads_top, ads_bottom = frag_ads(slot_numbers)
     page_cards = select_page_cards(cards, dp)
@@ -838,18 +871,20 @@ def build_page(dp, page, cards, pages):
 
 # 【步骤 13】load_cards：602 行全量读入
 def load_cards():
-    _, rows = read_xlsx(CARDS)
+    header, rows = read_xlsx(CARDS)
+    require_columns(header, REQUIRED_CARDS, CARDS)
     return rows
 
 
-# 【步骤 12】load_pages：enabled 过滤 → {dir_path: row}
+# 【步骤 12】load_pages：页面渲染=展示 过滤 → {页面路径: row}
 def load_pages():
-    """返回 {dir_path: row}；enabled 空 / 0 = 不生成该页。"""
-    _, rows = read_xlsx(PAGES)
+    """返回 {页面路径: row}；页面渲染 ≠ 展示 = 不生成该页。"""
+    header, rows = read_xlsx(PAGES)
+    require_columns(header, REQUIRED_PAGES, PAGES)
     pages = {}
     for r in rows:
-        dp = str(r.get("dir_path") or "").strip()
-        if dp and is_true(r, "enabled"):
+        dp = str(r.get("页面路径") or "").strip()
+        if dp and val(r, "页面渲染") == "展示":
             pages[dp] = r
     return pages
 

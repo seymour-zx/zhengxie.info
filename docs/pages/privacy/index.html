@@ -139,7 +139,7 @@
           上述第三方统计 / 广告在你访问本站时即可能开始收集。你可通过浏览器清除 Cookie、启用防跟踪功能来管理统计数据的收集。
         </p>
         <p style="font-size: 15px; line-height: 1.8; color: var(--text-sub);">
-          本站<strong style="color: var(--gold-deep);">不设置全局 Referer 禁用</strong>；仅在卡片图片上以 <code style="background: var(--bg-warm); padding: 2px 6px; border-radius: 4px; font-size: 13px;">referrerpolicy="no-referrer"</code> 单独压制图片防盗链。卡片外链 / 搜索引擎跳转默认发送来源信息，以便统计来源归因——这与第三方统计的正常工作方式一致。
+          本站<strong style="color: var(--gold-deep);">不设置全局 Referer 禁用</strong>，但按链接类型分别处理来源信息：卡片图片以 <code style="background: var(--bg-warm); padding: 2px 6px; border-radius: 4px; font-size: 13px;">referrerpolicy="no-referrer"</code> 单独压制，防止对方防盗链拦截；普通第三方外链带 <code style="background: var(--bg-warm); padding: 2px 6px; border-radius: 4px; font-size: 13px;">noreferrer</code>，<strong>不向对方站点发送来源</strong>；政务 / 备案类站点附加 <code style="background: var(--bg-warm); padding: 2px 6px; border-radius: 4px; font-size: 13px;">referrerpolicy="origin"</code>，对方只能看到本站域名 <code style="background: var(--bg-warm); padding: 2px 6px; border-radius: 4px; font-size: 13px;">https://zhengxie.info</code>，看不到具体页面路径。集合搜索跳转在新窗口打开，来源由浏览器按默认策略发送。
         </p>
       </section>
 
@@ -150,7 +150,7 @@
         </p>
         <ul style="font-size: 15px; line-height: 2; color: var(--text-sub); padding-left: 20px; margin-bottom: 12px;">
           <li><strong>本站内链</strong>（如首页、关于、收录申请）：当前页打开（<code style="background: var(--bg-warm); padding: 2px 6px; border-radius: 4px; font-size: 13px;">target="_self"</code>）。</li>
-          <li><strong>第三方外链</strong>：新窗口打开，并按本站链接策略标注属性（如同族站点仅隔离 opener；部分需暴露来源的站点附加 <code style="background: var(--bg-warm); padding: 2px 6px; border-radius: 4px; font-size: 13px;">referrerpolicy="origin"</code>）。</li>
+          <li><strong>第三方外链</strong>：新窗口打开。普通站点带 <code style="background: var(--bg-warm); padding: 2px 6px; border-radius: 4px; font-size: 13px;">nofollow noopener noreferrer</code>（不传递权重、不发送来源）；政务 / 备案类站点带 <code style="background: var(--bg-warm); padding: 2px 6px; border-radius: 4px; font-size: 13px;">noopener</code> 与 <code style="background: var(--bg-warm); padding: 2px 6px; border-radius: 4px; font-size: 13px;">referrerpolicy="origin"</code>，仅公开本站域名。</li>
           <li><strong>集合搜索跳转</strong>：在新窗口以 <code style="background: var(--bg-warm); padding: 2px 6px; border-radius: 4px; font-size: 13px;">noopener</code> 打开搜索引擎结果页。</li>
         </ul>
       </section>
