@@ -38,8 +38,11 @@ SITE_DOMAIN = "https://zhengxie.info"
 BRAND = "正协导航"
 SLOGAN = "让每一次寻找，都不止于找到"
 
-# 真理值集合：xlsx 布尔列判真：统一小写后匹配 true/1（兼容 True / TRUE / 1，口径唯一）。
-TRUE_FLAGS = ("true", "1")
+
+# 真理值集合：xlsx 布尔列判真
+TRUE_FLAGS = ("true", "1", "True", "TRUE")
+
+
 
 
 
