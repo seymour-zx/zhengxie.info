@@ -2,9 +2,63 @@
 <html lang="zh-CN">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="tools 目录测试：零依赖单文件离线智能助手演示，使用虚构示例数据。">
-<title>离线智能助手 · 单文件演示</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>智能助手（测试版） - 正协导航</title>
+<meta name="description" content="正协导航智能助手（测试版）：离线按热门、分类、区域、标签或关键词查找示例条目，零依赖、无需后端，数据仅在本页处理。">
+<meta name="keywords" content="智能助手,离线助手,工具导航,示例条目,正协导航">
+<meta name="robots" content="noindex, follow">
+<link rel="canonical" href="https://zhengxie.info/tools/智能助手/">
+<link rel="icon" type="image/svg+xml" href="../../assets/images/logo.svg">
+<link rel="stylesheet" href="../../assets/css/style.css">
+<meta name="theme-color" content="#9E1B22">
+<meta property="og:title" content="智能助手（测试版） - 正协导航">
+<meta property="og:description" content="正协导航智能助手（测试版）：离线按热门、分类、区域、标签或关键词查找示例条目，无需后端。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://zhengxie.info/tools/智能助手/">
+<meta property="og:image" content="https://zhengxie.info/assets/images/logo.svg">
+<meta property="og:site_name" content="正协导航">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="智能助手（测试版） - 正协导航">
+<meta name="twitter:description" content="正协导航智能助手（测试版）：离线查找示例条目，无需后端。">
+<link rel="apple-touch-icon" href="../../assets/images/logo.svg">
+<!-- 默认明亮；仅当用户本地曾选暗色(localStorage='dark')才启用暗色，不跟随系统偏好 -->
+<script>
+  (function(){try{var t=localStorage.getItem('zx_theme');if(t==='dark'){document.documentElement.setAttribute('data-theme','dark');}}catch(e){}})();
+</script>
+<!-- JSON-LD 结构化数据 -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "智能助手（测试版） - 正协导航",
+  "url": "https://zhengxie.info/tools/智能助手/",
+  "applicationCategory": "UtilityApplication",
+  "operatingSystem": "Any",
+  "description": "离线演示助手：按热门、分类、区域、标签或关键词查找示例条目，零依赖、无需后端。",
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "正协导航",
+    "url": "https://zhengxie.info/"
+  }
+}
+</script>
+<!-- 统计：GA4 + 百度统计双 id（与其他手工页一致） -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-B880S4NQVK"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-B880S4NQVK');
+</script>
+<script>
+var _hmt = _hmt || [];
+(function() {
+  var hm = document.createElement("script");
+  hm.src = "https://hm.baidu.com/hm.js?70e38224e5ebd850150b00a19835a25f";
+  var s = document.getElementsByTagName("script")[0];
+  s.parentNode.insertBefore(hm, s);
+})();
+</script>
 <style>
 :root {
   color-scheme: light dark;
@@ -264,6 +318,31 @@ h1 { font-size: 1.5rem; font-weight: 600; margin: 0 0 8px; }
   </form>
 </section>
 
+<footer class="footer">
+  <div class="footer__inner wrap">
+    <p class="footer__copyright">© 2026 正协导航 · 让每一次寻找，都不止于找到</p>
+    <nav class="footer__nav" aria-label="页脚导航">
+      <a target="_self" href="https://zhengxie.info/">首页</a>
+      <a target="_self" href="https://zhengxie.info/topics/">专题导航</a>
+      <a target="_self" href="https://zhengxie.info/pages/overview/">网站全景</a>
+      <a target="_self" href="https://zhengxie.info/pages/guide/">使用指南</a>
+      <a target="_self" href="https://zhengxie.info/pages/submit/">收录申请</a>
+      <a target="_self" href="https://zhengxie.info/pages/about/">关于本站</a>
+      <a target="_self" href="https://zhengxie.info/pages/contact/">联系我们</a>
+      <a target="_self" href="https://zhengxie.info/pages/privacy/">隐私政策</a>
+      <a target="_self" href="https://zhengxie.info/pages/disclaimer/">免责声明</a>
+      <a target="_self" href="https://zhengxie.info/pages/sitemap/">站点地图</a>
+      <a target="_self" href="https://zhengxie.info/pages/changelog/">更新日志</a>
+    </nav>
+    <div class="footer__tools">
+      <button type="button" class="theme-toggle" id="theme-toggle" aria-label="切换深色/浅色模式" aria-pressed="false">
+        <svg class="theme-toggle__sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.2" y1="4.2" x2="5.6" y2="5.6"/><line x1="18.4" y1="18.4" x2="19.8" y2="19.8"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.2" y1="19.8" x2="5.6" y2="18.4"/><line x1="18.4" y1="5.6" x2="19.8" y2="4.2"/></svg>
+        <svg class="theme-toggle__moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+      </button>
+    </div>
+  </div>
+</footer>
+
 <script>
 (function () {
   'use strict';
@@ -453,6 +532,22 @@ h1 { font-size: 1.5rem; font-weight: 600; margin: 0 0 8px; }
 
   addMessage('bot', '您好，这是离线演示助手。我可以按分类、区域或标签查找示例条目，例如：分类政府、区域北京、标签人工智能。');
 })();
+</script>
+
+<script>
+  (function () {
+    var themeToggle = document.getElementById('theme-toggle');
+    if (!themeToggle) return;
+    var isDark = document.documentElement.getAttribute('data-theme') === 'dark';
+    themeToggle.setAttribute('aria-pressed', isDark ? 'true' : 'false');
+    themeToggle.addEventListener('click', function () {
+      var current = document.documentElement.getAttribute('data-theme') === 'dark';
+      var next = current ? 'light' : 'dark';
+      document.documentElement.setAttribute('data-theme', next);
+      try { localStorage.setItem('zx_theme', next); } catch (e) {}
+      themeToggle.setAttribute('aria-pressed', next === 'dark' ? 'true' : 'false');
+    });
+  })();
 </script>
 </body>
 </html>
