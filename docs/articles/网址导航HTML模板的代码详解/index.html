@@ -228,7 +228,6 @@ PAGES = os.path.join(HERE, "pages.unified.xlsx")</code></pre>
       <p><code>frag_card()</code> 把零件装成一张 <code>&lt;article class="card"&gt;</code>：</p>
       <ul>
         <li>按 <code>card_layout</code> 映射 <code>card--t1</code> / <code>card--t2</code> / <code>card--t3</code> 三种版式；</li>
-        <li><code>is_ad</code> 为真时加 <code>card--ad</code> 类与「广告」角标；</li>
         <li>收藏 key 优先用第一个链接 URL，无链接时回退「标题#row_seq」；</li>
         <li>整个标签带 <code>data-cat</code>，供前端按分类筛选。</li>
       </ul>

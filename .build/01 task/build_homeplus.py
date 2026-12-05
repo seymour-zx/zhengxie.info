@@ -502,12 +502,12 @@ def parse_tags(raw):
 
 # 【步骤 32】collect_links【改写候选：循环 10 组，实际仅 link1~4 非空】
 def collect_links(c):
-    """从 linkN_name/linkN_url 组读取链接（url 非空才计入；name 缺省回退 url）。
-    按 link1→linkN 顺序，保证第 1 组优先作收藏 key / JSON-LD 首项。"""
+    """从 链符NN/链接NN 组读取链接（url 非空才计入；name 缺省回退 url）。
+    按 01→10 顺序，保证第 1 组优先作收藏 key / JSON-LD 首项。"""
     items = []
     for n in range(1, 11):
-        name = val(c, f"link_{n}_name")
-        url = val(c, f"link_{n}_url")
+        name = val(c, f"链符{n:02d}")
+        url = val(c, f"链接{n:02d}")
         if url:
             items.append((name or url, url))
     return items
@@ -678,16 +678,15 @@ def build_links(links):
 FAV_SVG = '<svg aria-hidden="true" focusable="false"><use href="#zx-fav-star"></use></svg>'
 
 
-# 【步骤 29】frag_card：单卡渲染（type 类/ad 标识/fav key）
+# 【步骤 29】frag_card：单卡渲染（type 类/fav key）
 def frag_card(c):
     """卡片渲染：对齐旧世界 build_card（type 类 / media 5 形态 / tags 按钮 / links 属性+箭头 / fav key 规则）
-    + 新世界新增：is_ad 广告标识（True=广告卡）。无链接卡 = 空行占位（与旧世界一致，不加提示文字，造物主拍板）。"""
+    无链接卡 = 空行占位（与旧世界一致，不加提示文字，造物主拍板）。"""
     t = val(c, "card_title")
     d = val(c, "card_desc")
     cat = val(c, "cat_name")
     layout = val(c, "card_layout", "1")
     cls = {"1": "card--t1", "2": "card--t2", "3": "card--t3"}.get(layout, "card--t2")
-    is_ad = is_true(c, "is_ad")
     media_html = build_media(val(c, "card_media"), t)
     tags_html = build_tags(cat, parse_tags(val(c, "card_tags")))
     links = collect_links(c)
@@ -697,9 +696,8 @@ def frag_card(c):
         fav_key = links[0][1]
     else:
         fav_key = f"{(t or cat or 'card')}#{val(c, 'row_seq')}"
-    ad_label = '<span class="card__ad-label">广告</span>' if is_ad else ""
-    return (f'    <article class="card {cls}{" card--ad" if is_ad else ""}" data-cat="{esc(cat)}">'
-            f'{ad_label}{media_html}'
+    return (f'    <article class="card {cls}" data-cat="{esc(cat)}">'
+            f'{media_html}'
             f'<h3 class="card__title">{esc(t)}</h3>'
             f'<button type="button" class="card__fav" data-key="{esc(fav_key)}" '
             f'aria-label="收藏/取消收藏" aria-pressed="false">{FAV_SVG}</button>'

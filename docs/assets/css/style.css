@@ -937,14 +937,6 @@ body.has-notice .scroll-btns { bottom: calc(var(--taskbar-inset, 0px) + 76px); }
 
 /* ═══ miniworld 新增（第 8 步）═══ */
 
-/* 广告卡标识（is_ad，D-15） */
-.card--ad { position: relative; }
-.card__ad-label {
-  position: absolute; top: 4px; right: 4px; z-index: 2;
-  background: var(--gold, #d9b978); color: var(--white); font-size: 10px;
-  padding: 1px 6px; border-radius: 3px; letter-spacing: .05em;
-}
-
 /* 无链接卡空行占位（与旧世界一致，不加提示文字——造物主拍板 2026-08-30） */
 
 /* T6 修复（2026-08-31 v2）：横向滑道只声明 pan-x，让浏览器独占横手势，
