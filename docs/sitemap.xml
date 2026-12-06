@@ -41,6 +41,26 @@
     <priority>0.65</priority>
   </url>
   <url>
+    <loc>https://zhengxie.info/topics/query/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <url>
+    <loc>https://zhengxie.info/topics/hospital/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <url>
+    <loc>https://zhengxie.info/topics/university/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <url>
+    <loc>https://zhengxie.info/topics/surname/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <url>
     <loc>https://zhengxie.info/topics/stock/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.65</priority>
