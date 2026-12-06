@@ -207,6 +207,7 @@ FOOTER_TEMPLATE = """  <footer class="footer">
       <nav class="footer__nav" aria-label="页脚导航">
         <a target="_self" href="{domain}/">首页</a>
         <a target="_self" href="{domain}/topics/">专题导航</a>
+        <a target="_self" href="{domain}/articles/">文章随笔</a>
         <a target="_self" href="{domain}/tools/">实用工具</a>
         <a target="_self" href="{domain}/pages/overview/">网站全景</a>
         <a target="_self" href="{domain}/pages/guide/">使用指南</a>

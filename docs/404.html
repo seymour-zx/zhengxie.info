@@ -63,6 +63,9 @@
       padding: 26px 16px 30px; color: var(--text-sub); font-size: 13px;
     }
     .footer__copyright { letter-spacing: .06em; }
+    .footer__nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 18px; margin-top: 14px; }
+    .footer__nav a { color: var(--text-sub); text-decoration: none; font-size: 13px; letter-spacing: .04em; }
+    .footer__nav a:hover { color: var(--red); }
     .error-page { min-height: 70vh; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 40px 20px; }
     .error-page__code { font-family: var(--serif); font-size: clamp(80px, 18vw, 160px); font-weight: 900; background: linear-gradient(135deg, var(--red), var(--red-deep) 60%, var(--gold) 125%); -webkit-background-clip: text; background-clip: text; color: transparent; line-height: 1; }
     .error-page__msg { font-family: var(--serif); font-size: clamp(18px, 3vw, 24px); color: var(--red); margin-top: 16px; letter-spacing: .1em; }
@@ -107,6 +110,21 @@
   </main>
   <footer class="footer">
     <p class="footer__copyright">© 2026 正协导航 · 让每一次寻找，都不止于找到</p>
+    <nav class="footer__nav" aria-label="页脚导航">
+      <a target="_self" href="https://zhengxie.info/">首页</a>
+      <a target="_self" href="https://zhengxie.info/topics/">专题导航</a>
+      <a target="_self" href="https://zhengxie.info/articles/">文章随笔</a>
+      <a target="_self" href="https://zhengxie.info/tools/">实用工具</a>
+      <a target="_self" href="https://zhengxie.info/pages/overview/">网站全景</a>
+      <a target="_self" href="https://zhengxie.info/pages/guide/">使用指南</a>
+      <a target="_self" href="https://zhengxie.info/pages/submit/">收录申请</a>
+      <a target="_self" href="https://zhengxie.info/pages/about/">关于本站</a>
+      <a target="_self" href="https://zhengxie.info/pages/contact/">联系我们</a>
+      <a target="_self" href="https://zhengxie.info/pages/privacy/">隐私政策</a>
+      <a target="_self" href="https://zhengxie.info/pages/disclaimer/">免责声明</a>
+      <a target="_self" href="https://zhengxie.info/pages/sitemap/">站点地图</a>
+      <a target="_self" href="https://zhengxie.info/pages/changelog/">更新日志</a>
+    </nav>
   </footer>
   <!-- 按来源动态生成返回按钮 -->
   <script>
