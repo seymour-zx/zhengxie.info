@@ -154,7 +154,8 @@ https://zhengxie.info/
 | media | 否 | 媒体区，手写格式：`URL`（仅图片）/ `URL,颜色`（图片衬底色）/ `颜色值`（纯色块占位）/ `字符,颜色`（文字占位+底色）。颜色支持 `#rgb`/`rgb()`/`rgba()`/`hsl()`/`transparent`/颜色名。图片**统一用 WebP 且保留透明通道（RGBA）**，否则透明 logo 被填黑 |
 | tags | 否 | 标签，英文逗号 `,` 分隔（如 `政协,官方`）。分类名会自动作为标签行第 1 个标签 |
 | link1_name … link10_name | 否 | 相关链接名称（共 10 组，每组 2 列 `linkN_name` + `linkN_url`） |
-| link1_url … link10_url | 否 | 相关链接 URL；**空 URL 的组自动跳过**，组序即展示顺序（如 `link1_name=官网`、`link1_url=https://x.com`）。外链属性按域名优先级自动匹配（见第七节） |
+| link1_url … link10_url | 否 | 相关链接 URL；**空 URL 的组自动跳过**，组序即展示顺序（如 `link1_name=官网`、`link1_url=https://x.com`）。外链属性默认按域名优先级自动匹配；如需手动指定，填 `跳转属性` 列（见第七节） |
+| 跳转属性 | 否 | 整卡统一的外链 `target/rel/referrerpolicy`：可填 `同主域`/`同族`/`营销`/`评论`/`公开`/`默认`（有下拉）。**有值→覆盖域名判定；空值→按域名自动匹配** |
 
 > ⚠️ 分隔符一律用英文半角逗号 `,` 与分号 `;`；媒体图片用 WebP 且保留透明通道。
 
@@ -176,7 +177,7 @@ https://zhengxie.info/
 - **滚动按钮**：4 状态按钮用 `safeScrollTo` 平滑滚动（smooth → 老内核降级两参数 → 120ms 未动再降级），任何「先锁后滚」都必须保证滚失败也能解锁。
 - **暗色切换**：页脚 `theme-toggle`（sun/moon 双图标），切换存 `localStorage('zx_theme')`。
 - **声明条**：首次访问（无有效 `zx_notice_closed` 时间戳）底部显示第三方声明，点「×」记录关闭时间，30 天内不再显示、超期重新显示；未关闭离开不记录，下次继续显示。
-- **外链属性规则（优先级从高到低）**：同主域原地打开（`_self`）> 同族站新窗隔离 opener > 营销 `sponsored` > 评论 `ugc` > 政务官方公开来源（`noopener` + `referrerpolicy="origin"`，传递权重）> 默认 `nofollow noopener noreferrer`。
+- **外链属性规则（优先级从高到低）**：**卡片 `跳转属性` 列有值（同主域/同族/营销/评论/公开/默认）→ 整卡统一采用该档** > 列空时按域名自动判定：同主域原地打开（`_self`）> 同族站新窗隔离 opener > 营销 `sponsored` > 评论 `ugc` > 政务官方公开来源（`noopener` + `referrerpolicy="origin"`，传递权重）> 默认 `nofollow noopener noreferrer`。列值只影响该卡所有链接，不改变 URL 本身。
 
 ## 八、SEO 要点
 

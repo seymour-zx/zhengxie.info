@@ -44,8 +44,8 @@ TRUE_FLAGS = ("true", "1", "True", "TRUE")
 
 # 必需列：脚本实际读取的列。缺任一列 → 构建终止；列存在但无值按原逻辑继续。
 REQUIRED_CARDS = frozenset(
-    ["卡片排序", "页面路径", "分类名称", "卡片版式", "卡片标题", "卡片描述",
-     "卡片媒体", "卡片标签", "卡片渲染"]
+     ["卡片排序", "页面路径", "分类名称", "卡片版式", "卡片标题", "卡片描述",
+      "卡片媒体", "卡片标签", "卡片渲染", "跳转属性"]
     + [f"链符{n:02d}" for n in range(1, 11)]
     + [f"链接{n:02d}" for n in range(1, 11)]
 )
@@ -280,6 +280,16 @@ SAME_FAMILY = ["zhengxie.info"]
 MARKETING = []
 UGCCOMMENT = []
 EXPOSED = ["beian.miit.gov.cn", "gov.cn"]  # .gov.cn 全覆盖（含 www/cppcc/各省市）
+
+# 【DEC-003 · 2026-12-09】xlsx「跳转属性」列：中文档名 → 6 档属性；空值回退域名自动判定
+LINK_ATTR_BY_NAME = {
+    "同主域": SAME_DOMAIN_ATTR,
+    "同族": SAME_FAMILY_ATTR,
+    "营销": MARKETING_ATTR,
+    "评论": UGCCOMMENT_ATTR,
+    "公开": EXPOSED_ATTR,
+    "默认": DEFAULT_LINK_ATTR,
+}
 
 
 # 【步骤 9】通用工具函数（val/int_val/esc/is_true/rel_prefix）
@@ -624,8 +634,13 @@ def is_color(s):
 
 
 # 【步骤 33】link_attr：6 档外链属性优先级（README 权威）
-def link_attr(url):
-    """同主域 → 原地打开；命中预设域名 → 对应属性；均未命中 → DEFAULT（nofollow）。"""
+# 【DEC-003 · 2026-12-09】新增 override 参数：xlsx「跳转属性」列有值且合法 → 直接采用；
+#   空值或非法值 → 回退原域名自动判定（存量卡片行为零变化）。
+def link_attr(url, override=""):
+    """列值优先（中文档名）；无列值/非法值 → 同主域/预设域名/DEFAULT 自动判定。"""
+    forced = LINK_ATTR_BY_NAME.get((override or "").strip())
+    if forced:
+        return forced
     try:
         host = (url or "").split("://", 1)[-1].split("/", 1)[0]
         host = host.rsplit("@", 1)[-1].split(":")[0].strip("[]").lower()
@@ -696,14 +711,15 @@ def build_tags(category, tags):
 
 
 # 【步骤 32】build_links：外链属性 + 箭头；无链接空占位
-def build_links(links):
-    """卡片外链：按域名匹配属性（link_attr）+ 箭头；无链接 → 空 div 占位（与旧世界一致）。
+def build_links(links, override=""):
+    """卡片外链：属性 = xlsx「跳转属性」列优先，空值按域名匹配（link_attr）+ 箭头；
+    无链接 → 空 div 占位（与旧世界一致）。
     造物主拍板：无链接卡「空行占位就行」，不加任何提示文字（如暂无网址），备注列由造物主在 xlsx 自加。"""
     if not links:
         return '<div class="card__links"></div>'
     parts = []
     for name, url in links:
-        attr = link_attr(url)
+        attr = link_attr(url, override)
         parts.append(f'<a class="card__link" href="{esc(url)}" '
                      f'{attr}>{esc(name)}<span class="card__link-arrow" aria-hidden="true">↗</span></a>')
     return '<div class="card__links">' + "".join(parts) + "</div>"
@@ -725,7 +741,7 @@ def frag_card(c):
     media_html = build_media(val(c, "卡片媒体"), t)
     tags_html = build_tags(cat, parse_tags(val(c, "卡片标签")))
     links = collect_links(c)
-    links_html = build_links(links)
+    links_html = build_links(links, val(c, "跳转属性"))
     # 收藏 key：有链接用首个 URL（最稳）；无链接回退 标题#卡片排序
     if links:
         fav_key = links[0][1]
