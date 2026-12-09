@@ -121,14 +121,14 @@ def load_hub_channels():
 
 def build_hub_jsonld(canonical, channels):
     """hub 的 JSON-LD：CollectionPage + mainEntity ItemList + BreadcrumbList。
-    从 build_homeplus.build_jsonld 的 topics 分支逐字搬入，ItemList 改由 channels 驱动。"""
+    ItemList 由 channels 驱动（hub 专属结构，不复用 build_homeplus.build_jsonld）。"""
     title = val(HUB_META, "页面标题") or BRAND
     desc = val(HUB_META, "页面描述")
     items = []
     pos = 1
     for ch in channels:
         items.append({"@type": "ListItem", "position": pos, "name": ch["label"],
-                      "url": SITE_DOMAIN + ("/" if ch["path"] == "/" else "/" + ch["path"] + "/")})
+                      "url": canonical_url(ch["path"])})
         pos += 1
     hub_ld = json.dumps({
         "@context": "https://schema.org", "@type": "CollectionPage",

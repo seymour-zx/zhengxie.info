@@ -54,11 +54,6 @@ REQUIRED_PAGES = frozenset(
 )
 
 
-
-
-
-
-
 # 【步骤 4】版本戳：asset_ver() + CSS_VER/JS_VER（DEC 拍板，保留）
 # ─────────────────────────────────────────────────────────────
 # 资源版本戳（内容 hash，防浏览器缓存不同步——2026-08-30 造物主拍板方案 A）
@@ -110,7 +105,7 @@ BAIDU_SCRIPT = ('<script>var _hmt=_hmt||[];(function(){var hm=document.createEle
 FOUC = ('<script>(function(){try{var t=localStorage.getItem("zx_theme");'
         'if(t==="dark"){document.documentElement.setAttribute("data-theme","dark");}}catch(e){}})();</script>')
 
-# 【步骤 6】10 个 HTML 模板常量【改写候选：外置为 .html 片段文件】
+# 【步骤 6】HTML 模板常量【改写候选：外置为 .html 片段文件】
 # ── 页面模板常量（结构固定，函数只负责装配数据）──────────────────
 HEAD_TEMPLATE = """  <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -314,10 +309,6 @@ def esc(s):
              .replace('"', "&quot;").replace("'", "&#x27;"))
 
 
-
-
-
-
 def require_columns(header, required, path):
     """校验表头必需列：缺任一列即刻终止（打印缺失清单）。有列无值不检查。"""
     missing = [c for c in required if c not in header]
@@ -331,10 +322,7 @@ def require_columns(header, required, path):
         sys.exit(1)
 
 
-
-
-
-# 【步骤 24-26】frag_head + build_jsonld：head 元信息与三态 JSON-LD
+# 【步骤 24-26】head 元信息与三态 JSON-LD（canonical_url/jsonld_script/render_head 为两脚本共用）
 # ─────────────────────────────────────────────────────────────
 # 片段生成
 # ─────────────────────────────────────────────────────────────
@@ -374,20 +362,20 @@ def render_head(title, desc, kws, canonical, rel, has_ad, ga4_on, baidu_on, json
     return head + jsonld_script(jsonld)
 
 
-def frag_head(page, dp, has_ad, rel="", pages=None):
+def frag_head(page, dp, has_ad, rel=""):
     """head 元信息（自动生成：title/meta/OG/Twitter/JSON-LD/canonical 同源联动）"""
     title = val(page, "页面标题") or f"{BRAND} - {SLOGAN}"
     desc = val(page, "页面描述")
     kws = val(page, "关键词")
     canonical = canonical_url(dp)
-    jsonld = build_jsonld(page, dp, canonical, pages)
+    jsonld = build_jsonld(page, dp, canonical)
     return render_head(
         title, desc, kws, canonical, rel, has_ad,
         val(page, "GA4统计") == "加载", val(page, "百度统计") == "加载", jsonld,
     )
 
 
-def build_jsonld(page, dp, canonical, pages=None):
+def build_jsonld(page, dp, canonical):
     """返回 JSON-LD 块列表（每块一个 <script>）。"""
     title = val(page, "页面标题") or BRAND
     desc = val(page, "页面描述")
@@ -491,8 +479,8 @@ def frag_ads(slot_numbers):
             "\n".join(bottom) + "\n" if bottom else "")
 
 
-# 【步骤 23】frag_category_nav【改写候选：删除未使用的 active 参数】
-def frag_category_nav(categories, active="all"):
+# 【步骤 23】frag_category_nav：分类按钮滑道
+def frag_category_nav(categories):
     """分类导航：还原旧世界结构——category-nav__inner + logo 双文字 + ul.category-nav__list.track 滑道（id=category-bar，main.js 依赖）+ 文本星标 fav。
     结构与旧世界 index.html 一致，main.js / style.css 继承自旧世界，类名必须匹配。"""
     btns = []
@@ -799,25 +787,20 @@ def parse_ad_slots(page):
     return slots
 
 
-# 【步骤 20】select_page_cards【铁律：仅 卡片排序 排序 + 卡片渲染=展示 过滤】
+# 【步骤 20】卡片过滤 + 排序【铁律：仅 卡片排序 排序 + 卡片渲染=展示 过滤】
 def _sorted_page_cards(cards):
-    """过滤 + 排序（与旧 select_page_cards 同口径），供单次分组复用。"""
+    """过滤 + 排序：卡片渲染=展示，仅按 卡片排序（type 不参与排序，2026-09-30 拍板）。"""
     selected = [c for c in cards if val(c, "卡片渲染") == "展示"]
     selected.sort(key=lambda c: int_val(c, "卡片排序", 0))
     return selected
 
 
 def group_cards_by_page(cards):
-    """P2-R3：一次遍历按 页面路径 分组，替代每页 O(页×卡) 全量扫描；组内口径不变。"""
+    """一次遍历按 页面路径 分组，替代每页 O(页×卡) 全量扫描；组内口径不变（P2-R3）。"""
     groups = {}
     for c in _sorted_page_cards(cards):
         groups.setdefault(val(c, "页面路径"), []).append(c)
     return groups
-
-
-def select_page_cards(cards, dp):
-    """本页卡片：页面路径 匹配且 卡片渲染=展示，仅按 卡片排序 排序（type 不参与排序，2026-09-30 拍板）。"""
-    return [c for c in _sorted_page_cards(cards) if val(c, "页面路径") == dp]
 
 
 # 【步骤 21】ordered_categories【铁律：首次出现顺序】
@@ -859,16 +842,6 @@ def output_path(dp):
     return dp + "/index.html"
 
 
-
-
-
-
-
-
-
-
-
-
 def rel_prefix(dp):
     """相对路径前缀：根目录(''/ '/')→''，其余按层级深度补 '../'。
     本地 file:// 与 GitHub Pages 根/子路径均兼容，对齐旧世界相对路径规范。"""
@@ -889,13 +862,11 @@ def write(path, content):
     print(f"  生成 {os.path.relpath(abs_path, BASE)} ({len(content)} 字节)")
 
 
-
-
 # 【步骤 15】build_page：普通页装配；hub 特例提前返回
-def build_page(dp, page, page_cards, pages):
+def build_page(dp, page, page_cards):
     """生成页面：分类按钮只显示本页分类（首次出现顺序）。
     铁律：enabled 空 = 不渲染。hub 页由 build_hub_topics.py 单独生成，本函数不再处理。
-    page_cards 由 main 预分组传入（P2-R3），口径与旧 select_page_cards 完全一致。"""
+    page_cards 由 main 预分组传入（P2-R3），口径与 _sorted_page_cards 一致。"""
     rel = rel_prefix(dp)
     slot_numbers = parse_ad_slots(page)
     search_box = frag_search_box() if val(page, "搜索框") == "展示" else ""
@@ -905,7 +876,7 @@ def build_page(dp, page, page_cards, pages):
     cards_html = render_cards(page_cards)
     nav = frag_category_nav(page_cats)
     return PAGE_TEMPLATE.format(
-        head=frag_head(page, dp, bool(slot_numbers), rel, pages),
+        head=frag_head(page, dp, bool(slot_numbers), rel),
         sprite=frag_star_sprite(), consent=frag_consent_bar(),
         brand=BRAND, slogan=SLOGAN,
         search=search_box, intro=intro,
@@ -915,9 +886,7 @@ def build_page(dp, page, page_cards, pages):
     )
 
 
-
-
-# 【步骤 13】load_cards：602 行全量读入
+# 【步骤 13】load_cards：卡片全量读入
 def load_cards():
     header, rows = read_xlsx(CARDS)
     require_columns(header, REQUIRED_CARDS, CARDS)
@@ -961,8 +930,6 @@ def read_xlsx(path):
     return header, rows
 
 
-
-
 # 【步骤 12】load_pages：页面渲染=展示 过滤 → {页面路径: row}
 def load_pages():
     """返回 {页面路径: row}；页面渲染 ≠ 展示 = 不生成该页。"""
@@ -985,7 +952,7 @@ def main():
     grouped = group_cards_by_page(cards)  # P2-R3：一次分组，替代每页全量扫描
     # 生成各页面（输出路径由 output_path 统一分派）
     for dp, page in pages.items():
-        html = build_page(dp, page, grouped.get(dp, []), pages)
+        html = build_page(dp, page, grouped.get(dp, []))
         write(os.path.join(BASE, *output_path(dp).split("/")), html)
     print("=" * 50)
     print("生成完成。")
