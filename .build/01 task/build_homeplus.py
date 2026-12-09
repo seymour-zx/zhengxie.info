@@ -13,7 +13,7 @@ build_homeplus.py —— 页面生成器
 排序（2026-09-30 修订）：
 - 分类按钮 = 分类名首次出现顺序；卡片 = 仅按 卡片排序（type 不参与排序），渲染时相邻 type 变化处插 grid-break 分行；py 不自动编号
 
-真理值：xlsx 布尔列统一由 is_true 判定（大小写不敏感，接受 true / 1）。
+真理值：xlsx 布尔列按字面值判定（如 卡片渲染/页面渲染/搜索框 == "展示"，GA4统计/百度统计 == "加载"）。
 
 用法：
     python ".build/01 task/build_homeplus.py"
@@ -22,6 +22,7 @@ import os
 import re
 import sys
 import json
+import ipaddress
 import hashlib
 import openpyxl
 
@@ -38,9 +39,6 @@ SITE_DOMAIN = "https://zhengxie.info"
 BRAND = "正协导航"
 SLOGAN = "让每一次寻找，都不止于找到"
 
-
-# 真理值集合：xlsx 布尔列判真
-TRUE_FLAGS = ("true", "1", "True", "TRUE")
 
 # 必需列：脚本实际读取的列。缺任一列 → 构建终止；列存在但无值按原逻辑继续。
 REQUIRED_CARDS = frozenset(
@@ -68,7 +66,8 @@ REQUIRED_PAGES = frozenset(
 def asset_ver(abs_path):
     """取文件内容 md5 前 8 位作版本号；文件不可读返回 '0'。"""
     try:
-        return hashlib.md5(open(abs_path, "rb").read()).hexdigest()[:8]
+        with open(abs_path, "rb") as f:
+            return hashlib.md5(f.read()).hexdigest()[:8]
     except OSError:
         return "0"
 
@@ -309,10 +308,10 @@ def int_val(r, k, default=0):
 
 
 def esc(s):
-    """HTML 转义：& < > " 四字符。"""
+    """HTML 转义：& < > " ' 五字符（P3 加固：补齐单引号，覆盖单引号属性场景）。"""
     s = str(s)
     return (s.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
-             .replace('"', "&quot;"))
+             .replace('"', "&quot;").replace("'", "&#x27;"))
 
 
 
@@ -339,15 +338,24 @@ def require_columns(header, required, path):
 # ─────────────────────────────────────────────────────────────
 # 片段生成
 # ─────────────────────────────────────────────────────────────
-def frag_head(page, dp, has_ad, rel="", pages=None):
-    """head 元信息（自动生成：title/meta/OG/Twitter/JSON-LD/canonical 同源联动）"""
-    title = val(page, "页面标题") or f"{BRAND} - {SLOGAN}"
-    desc = val(page, "页面描述")
-    kws = val(page, "关键词")
-    canonical = SITE_DOMAIN + ("/" if dp == "/" else "/" + dp + "/")
-    jsonld = build_jsonld(page, dp, canonical, pages)
-    ga4_on = val(page, "GA4统计") == "加载"
-    baidu_on = val(page, "百度统计") == "加载"
+def canonical_url(dp):
+    """页面路径 → canonical URL（单一权威：主脚本与 hub 脚本共用）。"""
+    return SITE_DOMAIN + ("/" if dp == "/" else "/" + dp + "/")
+
+
+def jsonld_script(blocks):
+    """JSON-LD 块统一渲染（安全：转义 `<` 防 `</script>` 闭合注入，JSON 语义不变）。
+
+    单一权威：build_homeplus 与 build_hub_topics 均调用本函数，消除 head 拼装复刻。
+    """
+    return "".join(
+        f'  <script type="application/ld+json">{b.replace("<", "\\u003c")}</script>\n'
+        for b in blocks
+    )
+
+
+def render_head(title, desc, kws, canonical, rel, has_ad, ga4_on, baidu_on, jsonld):
+    """head 拼装唯一实现（两脚本共用）：模板 + 预连接 + 统计/广告 loader + 安全 JSON-LD。"""
     pre = []
     if ga4_on:
         pre.append('<link rel="preconnect" href="https://www.googletagmanager.com">')
@@ -356,14 +364,27 @@ def frag_head(page, dp, has_ad, rel="", pages=None):
     if has_ad:
         pre.append('<link rel="preconnect" href="https://pagead2.googlesyndication.com">')
     head = HEAD_TEMPLATE.format(
-        desc=esc(desc), kws=esc(kws), brand=BRAND, canonical=canonical,
+        desc=esc(desc), kws=esc(kws), brand=BRAND, canonical=esc(canonical),
         title=esc(title), domain=SITE_DOMAIN, rel=rel, css_ver=CSS_VER,
         fouc=FOUC, pre=''.join(pre),
         ga4=GA4_SCRIPT if ga4_on else '',
         baidu=BAIDU_SCRIPT if baidu_on else '',
         ad_loader=AD_LOADER if has_ad else '',
     )
-    return head + "".join(f'  <script type="application/ld+json">{b}</script>\n' for b in jsonld)
+    return head + jsonld_script(jsonld)
+
+
+def frag_head(page, dp, has_ad, rel="", pages=None):
+    """head 元信息（自动生成：title/meta/OG/Twitter/JSON-LD/canonical 同源联动）"""
+    title = val(page, "页面标题") or f"{BRAND} - {SLOGAN}"
+    desc = val(page, "页面描述")
+    kws = val(page, "关键词")
+    canonical = canonical_url(dp)
+    jsonld = build_jsonld(page, dp, canonical, pages)
+    return render_head(
+        title, desc, kws, canonical, rel, has_ad,
+        val(page, "GA4统计") == "加载", val(page, "百度统计") == "加载", jsonld,
+    )
 
 
 def build_jsonld(page, dp, canonical, pages=None):
@@ -512,21 +533,43 @@ def parse_tags(raw):
 
 
 # 【步骤 32】collect_links【改写候选：循环 10 组，实际仅 link1~4 非空】
+# 外链协议白名单（P0-02 安全）：仅放行 http/https/mailto/tel（存量 19 条业务链接），
+# 拒绝 javascript:/data:/vbscript: 等可执行协议，防止 href 属性注入 XSS。
+SAFE_LINK_SCHEMES = ("http", "https", "mailto", "tel")
+
+
+def is_safe_link(url):
+    """协议白名单判定：有 scheme 时必须在白名单内；无 scheme（相对路径）放行。"""
+    s = (url or "").strip()
+    m = re.match(r"^([A-Za-z][A-Za-z0-9+.-]*):", s)
+    if not m:
+        return True  # 相对路径，无协议头
+    return m.group(1).lower() in SAFE_LINK_SCHEMES
+
+
 def collect_links(c):
-    """从 链符NN/链接NN 组读取链接（url 非空才计入；name 缺省回退 url）。
+    """从 链符NN/链接NN 组读取链接（url 非空且协议安全才计入；name 缺省回退 url）。
     按 01→10 顺序，保证第 1 组优先作收藏 key / JSON-LD 首项。"""
     items = []
     for n in range(1, 11):
         name = val(c, f"链符{n:02d}")
         url = val(c, f"链接{n:02d}")
-        if url:
+        if url and is_safe_link(url):
             items.append((name or url, url))
     return items
 
 
 # 【步骤 30】is_url / first_char / is_color：media 与链接的校验工具
 _DOMAIN_RE = re.compile(r"^(?:[a-zA-Z0-9](?:[a-zA-Z0-9-]{0,61}[a-zA-Z0-9])?\.)+[a-zA-Z]{2,}$")
-_IP_RE = re.compile(r"^\d{1,3}(?:\.\d{1,3}){3}$")
+
+
+def _valid_ip(host):
+    """严格 IP 校验（P3-R6）：拒绝 999.999.999.999 这类伪 IPv4。"""
+    try:
+        ipaddress.ip_address(host)
+        return True
+    except ValueError:
+        return False
 
 
 def is_url(s):
@@ -536,7 +579,7 @@ def is_url(s):
         return False
     rest = s.split("://", 1)[1].split("/", 1)[0].split("?", 1)[0].split("#", 1)[0]
     host = rest.rsplit("@", 1)[-1].split(":")[0].strip("[]").lower()
-    if host == "localhost" or _IP_RE.match(host):
+    if host == "localhost" or _valid_ip(host):
         return True
     return bool(_DOMAIN_RE.match(host))
 
@@ -611,7 +654,7 @@ def link_attr(url, override=""):
     try:
         host = (url or "").split("://", 1)[-1].split("/", 1)[0]
         host = host.rsplit("@", 1)[-1].split(":")[0].strip("[]").lower()
-    except Exception:
+    except (AttributeError, TypeError):
         return DEFAULT_LINK_ATTR
     if not host:
         return DEFAULT_LINK_ATTR
@@ -631,7 +674,16 @@ def link_attr(url, override=""):
     return DEFAULT_LINK_ATTR
 
 
-# 【步骤 30】build_media【改写候选：L722 第三分支忽略 tail】
+# 【步骤 30】build_media（P2-R2：抽取公共图片片段，消除三处重复）
+def _img_media(src, bg=""):
+    """图片形态唯一实现：bg 非空时输出色衬底，否则纯图（字节输出与原模板一致）。"""
+    style = f' style="background:{esc(bg)}"' if bg else ""
+    return (f'<div class="card__media"{style}>'
+            '<img class="card__media-img" src="{src}" alt="" '
+            'loading="lazy" decoding="async" referrerpolicy="no-referrer" '
+            'onerror="this.remove()"></div>').format(src=esc(src))
+
+
 def build_media(media, title):
     """卡片图区：5 形态（与旧世界一致）——纯URL图 / URL+色衬底 / 纯色块 / 字符+色 / 标题首字兜底 fallback"""
     raw = (media or "").strip()
@@ -640,19 +692,12 @@ def build_media(media, title):
         head, tail = head.strip(), tail.strip()
     else:
         head, tail = raw, ""
-    img_tpl = ('<div class="card__media">'
-               '<img class="card__media-img" src="{src}" alt="" '
-               'loading="lazy" decoding="async" referrerpolicy="no-referrer" '
-               'onerror="this.remove()"></div>')
     if is_url(head) and not tail:
-        return img_tpl.format(src=esc(head))
+        return _img_media(head)
     if is_url(head) and tail and is_color(tail):
-        return ('<div class="card__media" style="background:{bg}">'
-                '<img class="card__media-img" src="{src}" alt="" '
-                'loading="lazy" decoding="async" referrerpolicy="no-referrer" '
-                'onerror="this.remove()"></div>').format(bg=esc(tail), src=esc(head))
+        return _img_media(head, tail)
     if is_url(head):
-        return img_tpl.format(src=esc(head))
+        return _img_media(head)  # 非法 tail 明确忽略（存量数据此分支不可触发）
     if is_color(head):
         return ('<div class="card__media card__media--color" '
                 'style="background:{bg}"></div>').format(bg=esc(head))
@@ -755,11 +800,24 @@ def parse_ad_slots(page):
 
 
 # 【步骤 20】select_page_cards【铁律：仅 卡片排序 排序 + 卡片渲染=展示 过滤】
-def select_page_cards(cards, dp):
-    """本页卡片：页面路径 匹配且 卡片渲染=展示，仅按 卡片排序 排序（type 不参与排序，2026-09-30 拍板）。"""
-    selected = [c for c in cards if val(c, "页面路径") == dp and val(c, "卡片渲染") == "展示"]
+def _sorted_page_cards(cards):
+    """过滤 + 排序（与旧 select_page_cards 同口径），供单次分组复用。"""
+    selected = [c for c in cards if val(c, "卡片渲染") == "展示"]
     selected.sort(key=lambda c: int_val(c, "卡片排序", 0))
     return selected
+
+
+def group_cards_by_page(cards):
+    """P2-R3：一次遍历按 页面路径 分组，替代每页 O(页×卡) 全量扫描；组内口径不变。"""
+    groups = {}
+    for c in _sorted_page_cards(cards):
+        groups.setdefault(val(c, "页面路径"), []).append(c)
+    return groups
+
+
+def select_page_cards(cards, dp):
+    """本页卡片：页面路径 匹配且 卡片渲染=展示，仅按 卡片排序 排序（type 不参与排序，2026-09-30 拍板）。"""
+    return [c for c in _sorted_page_cards(cards) if val(c, "页面路径") == dp]
 
 
 # 【步骤 21】ordered_categories【铁律：首次出现顺序】
@@ -790,9 +848,14 @@ def render_cards(cards):
 
 # 【步骤 38a】output_path：/ → index.html；topics → topics/index.html
 def output_path(dp):
-    """页面路径 → 发布目录下的文件路径（结构性特例集中于此，其余一律 <dp>/index.html）。"""
+    """页面路径 → 发布目录下的文件路径（结构性特例集中于此，其余一律 <dp>/index.html）。
+
+    安全（P1-04）：拒绝绝对路径、`..` 穿越、反斜杠与空字节，防 xlsx 路径字段越权写入。
+    """
     if dp == "/":
         return "index.html"
+    if not dp or dp.startswith("/") or ".." in dp or "\\" in dp or "\x00" in dp:
+        raise ValueError(f"[致命] 非法页面路径（拒绝构建）: {dp!r}")
     return dp + "/index.html"
 
 
@@ -813,31 +876,31 @@ def rel_prefix(dp):
     return ("../" * depth) if depth else ""
 
 
-def is_true(r, k):
-    """xlsx 布尔列判真：统一小写后匹配 true/1（兼容 True / TRUE / 1，口径唯一）。"""
-    return val(r, k).lower() in TRUE_FLAGS
-
-
 # 【步骤 38a】write：makedirs + 落盘 + 日志
 def write(path, content):
-    os.makedirs(os.path.dirname(path), exist_ok=True)
-    with open(path, "w", encoding="utf-8") as f:
+    """落盘到 BASE 内（P1-04 纵深防御：realpath 必须位于 BASE 之下）。"""
+    abs_path = os.path.abspath(path)
+    base_abs = os.path.abspath(BASE)
+    if os.path.commonpath([base_abs, abs_path]) != base_abs:
+        raise ValueError(f"[致命] 写入路径越出发布目录（拒绝构建）: {abs_path!r}")
+    os.makedirs(os.path.dirname(abs_path), exist_ok=True)
+    with open(abs_path, "w", encoding="utf-8") as f:
         f.write(content)
-    print(f"  生成 {os.path.relpath(path, BASE)} ({len(content)} 字节)")
+    print(f"  生成 {os.path.relpath(abs_path, BASE)} ({len(content)} 字节)")
 
 
 
 
 # 【步骤 15】build_page：普通页装配；hub 特例提前返回
-def build_page(dp, page, cards, pages):
+def build_page(dp, page, page_cards, pages):
     """生成页面：分类按钮只显示本页分类（首次出现顺序）。
-    铁律：enabled 空 = 不渲染。hub 页由 build_hub_topics.py 单独生成，本函数不再处理。"""
+    铁律：enabled 空 = 不渲染。hub 页由 build_hub_topics.py 单独生成，本函数不再处理。
+    page_cards 由 main 预分组传入（P2-R3），口径与旧 select_page_cards 完全一致。"""
     rel = rel_prefix(dp)
     slot_numbers = parse_ad_slots(page)
     search_box = frag_search_box() if val(page, "搜索框") == "展示" else ""
     intro = frag_intro(page)
     ads_top, ads_bottom = frag_ads(slot_numbers)
-    page_cards = select_page_cards(cards, dp)
     page_cats = ordered_categories(page_cards)
     cards_html = render_cards(page_cards)
     nav = frag_category_nav(page_cats)
@@ -868,25 +931,27 @@ def load_cards():
 def read_xlsx(path):
     """读 xlsx 第一个 tab，自动识别表头行，返回 (header, rows)，rows 为 dict 列表。"""
     wb = openpyxl.load_workbook(path, read_only=True, data_only=True)
-    ws = wb.worksheets[0]
-    it = ws.iter_rows(values_only=True)
-    header = None
-    rows = []
-    for r in it:
-        if not r or all(c is None for c in r):
-            continue
-        vals = ["" if v is None else v for v in r]
-        # 自动识别表头行：含关键列名
-        keys = [str(v).strip().lower() for v in vals if v != ""]
-        if header is None:
-            if any(k in ("卡片排序", "页面路径") for k in keys):
-                header = [str(v).strip() for v in vals]
+    try:
+        ws = wb.worksheets[0]
+        it = ws.iter_rows(values_only=True)
+        header = None
+        rows = []
+        for r in it:
+            if not r or all(c is None for c in r):
                 continue
-            continue
-        if len(vals) < len(header):
-            vals = vals + [""] * (len(header) - len(vals))
-        rows.append({header[i]: vals[i] for i in range(len(header)) if header[i]})
-    wb.close()
+            vals = ["" if v is None else v for v in r]
+            # 自动识别表头行：含关键列名
+            keys = [str(v).strip().lower() for v in vals if v != ""]
+            if header is None:
+                if any(k in ("卡片排序", "页面路径") for k in keys):
+                    header = [str(v).strip() for v in vals]
+                    continue
+                continue
+            if len(vals) < len(header):
+                vals = vals + [""] * (len(header) - len(vals))
+            rows.append({header[i]: vals[i] for i in range(len(header)) if header[i]})
+    finally:
+        wb.close()
     if header is None:
         sys.stderr.write(
             f"\n[致命] 未能在 {path} 中识别表头，构建已终止。\n"
@@ -917,9 +982,10 @@ def main():
     pages = load_pages()
     cards = load_cards()
     print(f"卡片: {len(cards)} | 页面配置: {list(pages.keys())}")
+    grouped = group_cards_by_page(cards)  # P2-R3：一次分组，替代每页全量扫描
     # 生成各页面（输出路径由 output_path 统一分派）
     for dp, page in pages.items():
-        html = build_page(dp, page, cards, pages)
+        html = build_page(dp, page, grouped.get(dp, []), pages)
         write(os.path.join(BASE, *output_path(dp).split("/")), html)
     print("=" * 50)
     print("生成完成。")

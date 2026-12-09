@@ -27,9 +27,10 @@ import json
 from build_homeplus import (
     BASE, PAGES, SITE_DOMAIN, BRAND, SLOGAN,
     HEAD_TEMPLATE, FOUC, GA4_SCRIPT, BAIDU_SCRIPT, AD_LOADER, CSS_VER,
-    val, is_true, int_val, esc, rel_prefix, read_xlsx, write, output_path,
+    val, int_val, esc, rel_prefix, read_xlsx, write, output_path,
     require_columns, REQUIRED_PAGES,
     frag_star_sprite, frag_footer,
+    canonical_url, jsonld_script, render_head,
 )
 
 
@@ -144,29 +145,17 @@ def build_hub_jsonld(canonical, channels):
 
 
 def build_hub_head(dp, rel, channels):
-    """hub 的 head：复刻 build_homeplus.frag_head，仅 JSON-LD 源换成 build_hub_jsonld。
+    """hub 的 head：复用 build_homeplus.render_head 单一实现，仅 JSON-LD 源换成 build_hub_jsonld。
     hub 页无广告位 → has_ad=False，AD_LOADER 与 pagead preconnect 均不输出。"""
     title = val(HUB_META, "页面标题") or f"{BRAND} - {SLOGAN}"
     desc = val(HUB_META, "页面描述")
     kws = val(HUB_META, "关键词")
-    canonical = SITE_DOMAIN + ("/" if dp == "/" else "/" + dp + "/")
+    canonical = canonical_url(dp)
     jsonld = build_hub_jsonld(canonical, channels)
-    ga4_on = val(HUB_META, "GA4统计") == "加载"
-    baidu_on = val(HUB_META, "百度统计") == "加载"
-    pre = []
-    if ga4_on:
-        pre.append('<link rel="preconnect" href="https://www.googletagmanager.com">')
-    if baidu_on:
-        pre.append('<link rel="preconnect" href="https://hm.baidu.com">')
-    head = HEAD_TEMPLATE.format(
-        desc=esc(desc), kws=esc(kws), brand=BRAND, canonical=canonical,
-        title=esc(title), domain=SITE_DOMAIN, rel=rel, css_ver=CSS_VER,
-        fouc=FOUC, pre=''.join(pre),
-        ga4=GA4_SCRIPT if ga4_on else '',
-        baidu=BAIDU_SCRIPT if baidu_on else '',
-        ad_loader='',
+    return render_head(
+        title, desc, kws, canonical, rel, False,
+        val(HUB_META, "GA4统计") == "加载", val(HUB_META, "百度统计") == "加载", jsonld,
     )
-    return head + "".join(f'  <script type="application/ld+json">{b}</script>\n' for b in jsonld)
 
 
 def build_topics_hub(rel, channels):
@@ -176,9 +165,10 @@ def build_topics_hub(rel, channels):
     cards = []
     for ch in channels:
         d = ch["path"]
-        url = SITE_DOMAIN + ("/" if d == "/" else "/" + d + "/")   # 页面导航内链 = 完整 URL（造物主拍板 B 方案）
-        icon = ch["icon"]; label = ch["label"]; desc = ch["desc"]
-        cards.append(f"""      <a class="channel-card" href="{url}">
+        url = canonical_url(d)   # 页面导航内链 = 完整 URL（造物主拍板 B 方案）
+        # 安全：hub 字段来自 xlsx，统一 HTML 转义，防属性/文本节点注入。
+        icon = esc(ch["icon"]); label = esc(ch["label"]); desc = esc(ch["desc"])
+        cards.append(f"""      <a class="channel-card" href="{esc(url)}">
         <div class="channel-card__icon" aria-hidden="true">{icon}</div>
         <h3 class="channel-card__title">{label}</h3>
         <p class="channel-card__desc">{desc}</p>

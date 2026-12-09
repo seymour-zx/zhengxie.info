@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>智能助手（测试版） - 正协导航</title>
+<meta name="description" content="正协导航智能助手（测试版）：离线按热门、分类、区域、标签或关键词查找示例条目，零依赖、无需后端，数据仅在本页处理。">
+<meta name="keywords" content="智能助手,离线助手,工具导航,示例条目,正协导航">
+<meta name="robots" content="noindex, follow">
+<link rel="canonical" href="https://zhengxie.info/tools/智能助手/">
+<link rel="icon" type="image/svg+xml" href="../../assets/images/logo.svg">
+<link rel="stylesheet" href="../../assets/css/style.css">
+<meta name="theme-color" content="#9E1B22">
+<meta property="og:title" content="智能助手（测试版） - 正协导航">
+<meta property="og:description" content="正协导航智能助手（测试版）：离线按热门、分类、区域、标签或关键词查找示例条目，无需后端。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://zhengxie.info/tools/智能助手/">
+<meta property="og:image" content="https://zhengxie.info/assets/images/logo.svg">
+<meta property="og:site_name" content="正协导航">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="智能助手（测试版） - 正协导航">
+<meta name="twitter:description" content="正协导航智能助手（测试版）：离线查找示例条目，无需后端。">
+<link rel="apple-touch-icon" href="../../assets/images/logo.svg">
+<!-- 默认明亮；仅当用户本地曾选暗色(localStorage='dark')才启用暗色，不跟随系统偏好 -->
+<script>
+  (function(){try{var t=localStorage.getItem('zx_theme');if(t==='dark'){document.documentElement.setAttribute('data-theme','dark');}}catch(e){}})();
+</script>
+<!-- JSON-LD 结构化数据 -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "智能助手（测试版） - 正协导航",
+  "url": "https://zhengxie.info/tools/智能助手/",
+  "applicationCategory": "UtilityApplication",
+  "operatingSystem": "Any",
+  "description": "离线演示助手：按热门、分类、区域、标签或关键词查找示例条目，零依赖、无需后端。",
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "正协导航",
+    "url": "https://zhengxie.info/"
+  }
+}
+</script>
+<!-- 统计：GA4 + 百度统计双 id（与其他手工页一致） -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-B880S4NQVK"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-B880S4NQVK');
+</script>
+<script>
+var _hmt = _hmt || [];
+(function() {
+  var hm = document.createElement("script");
+  hm.src = "https://hm.baidu.com/hm.js?70e38224e5ebd850150b00a19835a25f";
+  var s = document.getElementsByTagName("script")[0];
+  s.parentNode.insertBefore(hm, s);
+})();
+</script>
+<style>
+:root {
+  color-scheme: light dark;
+  --page: #f5f6f8;
+  --surface: #ffffff;
+  --text: #1f2329;
+  --muted: #646a73;
+  --line: #d9dce1;
+  --accent: #2f54eb;
+  --accent-soft: #eef2ff;
+  --user-bubble: #2f54eb;
+  --user-text: #ffffff;
+  --shadow: 0 8px 28px rgba(31, 35, 41, .14);
+  --radius: 14px;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --page: #17191d;
+    --surface: #23262c;
+    --text: #e5e6eb;
+    --muted: #a6abb4;
+    --line: #3a3f47;
+    --accent: #8fa9ff;
+    --accent-soft: #2b3350;
+    --user-bubble: #4a63c7;
+    --user-text: #ffffff;
+    --shadow: 0 8px 28px rgba(0, 0, 0, .45);
+  }
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", "Microsoft YaHei", sans-serif;
+  background: var(--page);
+  color: var(--text);
+  line-height: 1.6;
+  min-height: 100vh;
+}
+.page { max-width: 720px; margin: 0 auto; padding: 48px 20px 120px; }
+h1 { font-size: 1.5rem; font-weight: 600; margin: 0 0 8px; }
+.lead { color: var(--muted); margin: 0 0 24px; font-size: .95rem; }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; padding: 0; margin: 0; list-style: none; }
+.chip {
+  min-height: 44px;
+  padding: 8px 14px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--text);
+  font: inherit;
+  font-size: .9rem;
+  cursor: pointer;
+}
+.chip:hover { border-color: var(--accent); color: var(--accent); }
+.note { margin-top: 24px; font-size: .82rem; color: var(--muted); }
+
+.chat-toggle {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  width: 56px;
+  height: 56px;
+  border: 0;
+  border-radius: 50%;
+  background: var(--accent);
+  color: #fff;
+  cursor: pointer;
+  display: grid;
+  place-items: center;
+  box-shadow: var(--shadow);
+  z-index: 20;
+}
+.chat-toggle svg { width: 26px; height: 26px; }
+.badge {
+  position: absolute;
+  top: -2px;
+  right: -2px;
+  min-width: 20px;
+  height: 20px;
+  padding: 0 5px;
+  border-radius: 10px;
+  background: #d92d20;
+  color: #fff;
+  font-size: 11px;
+  line-height: 20px;
+  text-align: center;
+}
+.badge[hidden] { display: none; }
+
+.chat-window {
+  position: fixed;
+  right: 20px;
+  bottom: 88px;
+  z-index: 19;
+  width: min(360px, calc(100vw - 32px));
+  height: min(520px, calc(100vh - 120px));
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(12px) scale(.98);
+  transform-origin: bottom right;
+  transition: opacity .18s ease, transform .18s ease, visibility .18s;
+}
+.chat-window.is-open { opacity: 1; visibility: visible; transform: none; }
+.chat-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 12px 10px 16px;
+  border-bottom: 1px solid var(--line);
+}
+.chat-head h2 { font-size: 1rem; font-weight: 600; margin: 0; display: flex; align-items: center; gap: 8px; }
+.chat-head h2 svg { width: 18px; height: 18px; }
+.icon-btn {
+  min-width: 44px;
+  min-height: 44px;
+  border: 0;
+  background: transparent;
+  color: var(--muted);
+  font-size: 1.4rem;
+  line-height: 1;
+  cursor: pointer;
+  border-radius: 8px;
+}
+.icon-btn:hover { background: var(--accent-soft); color: var(--accent); }
+.messages {
+  flex: 1;
+  overflow-y: auto;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  scrollbar-width: thin;
+}
+.msg { max-width: 88%; display: flex; flex-direction: column; gap: 6px; }
+.msg.user { align-self: flex-end; align-items: flex-end; }
+.msg.bot { align-self: flex-start; align-items: flex-start; }
+.bubble {
+  padding: 10px 13px;
+  border-radius: 12px;
+  background: var(--accent-soft);
+  color: var(--text);
+  font-size: .9rem;
+  overflow-wrap: anywhere;
+}
+.msg.user .bubble { background: var(--user-bubble); color: var(--user-text); border-bottom-right-radius: 4px; }
+.msg.bot .bubble { border-bottom-left-radius: 4px; }
+.results { width: 100%; display: flex; flex-direction: column; gap: 6px; }
+.result {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 44px;
+  padding: 8px 10px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--surface);
+  color: var(--text);
+  text-decoration: none;
+  font-size: .86rem;
+}
+.result:hover, .result:focus-visible { border-color: var(--accent); color: var(--accent); }
+.result small { color: var(--muted); font-size: .76rem; }
+.typing { display: none; align-items: center; gap: 6px; padding: 0 16px 8px; color: var(--muted); font-size: .8rem; }
+.typing.is-on { display: flex; }
+.dot { width: 5px; height: 5px; border-radius: 50%; background: var(--muted); animation: blink 1s infinite ease-in-out; }
+.dot:nth-child(3) { animation-delay: .15s; }
+.dot:nth-child(4) { animation-delay: .3s; }
+@keyframes blink { 0%, 80%, 100% { opacity: .25; } 40% { opacity: 1; } }
+.composer { display: flex; gap: 8px; padding: 12px; border-top: 1px solid var(--line); }
+.composer input {
+  flex: 1;
+  min-width: 0;
+  min-height: 44px;
+  padding: 9px 12px;
+  font: inherit;
+  font-size: .9rem;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--page);
+  color: var(--text);
+}
+.composer button {
+  min-width: 56px;
+  min-height: 44px;
+  border: 0;
+  border-radius: 10px;
+  background: var(--accent);
+  color: #fff;
+  font: inherit;
+  font-size: .9rem;
+  cursor: pointer;
+}
+.composer button:disabled { opacity: .6; cursor: not-allowed; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+@media (prefers-reduced-motion: reduce) {
+  .chat-window { transition: none; }
+  .dot { animation: none; opacity: 1; }
+}
+@media (min-width: 600px) { .page { padding-top: 72px; } }
+</style>
+</head>
+<body>
+<main class="page">
+  <h1>离线智能助手 · 单文件演示</h1>
+  <p class="lead">tools 目录测试：零依赖、无接口、无后端。点下面任一问法，或点右下角机器人自己输入。</p>
+  <ul class="chips" id="chips">
+    <li><button class="chip" type="button">推荐热门网站</button></li>
+    <li><button class="chip" type="button">分类政府</button></li>
+    <li><button class="chip" type="button">区域北京</button></li>
+    <li><button class="chip" type="button">标签人工智能</button></li>
+    <li><button class="chip" type="button">查找统计</button></li>
+  </ul>
+  <p class="note">全部条目为虚构示例，链接指向 example.com，仅用于验证交互与规则匹配。</p>
+</main>
+
+<button class="chat-toggle" id="chatToggle" type="button" aria-expanded="false" aria-controls="chatWindow" aria-label="打开智能助手">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <rect x="4" y="8" width="16" height="12" rx="4"/><path d="M12 4v4"/><circle cx="12" cy="3" r="1.4" fill="currentColor" stroke="none"/>
+    <circle cx="9" cy="14" r="1"/><circle cx="15" cy="14" r="1"/><path d="M9 17h6"/>
+  </svg>
+  <span class="badge" id="chatBadge" aria-hidden="true">1</span>
+</button>
+
+<section class="chat-window" id="chatWindow" role="dialog" aria-label="智能助手" aria-modal="false">
+  <div class="chat-head">
+    <h2>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><rect x="4" y="8" width="16" height="12" rx="4"/><path d="M12 4v4"/><circle cx="9" cy="14" r="1"/><circle cx="15" cy="14" r="1"/></svg>
+      智能助手（离线演示）
+    </h2>
+    <button class="icon-btn" id="chatClose" type="button" aria-label="关闭智能助手">&times;</button>
+  </div>
+  <div class="messages" id="chatMessages" role="log" aria-live="polite" aria-relevant="additions"></div>
+  <div class="typing" id="chatTyping" aria-hidden="true"><span>正在查找</span><span class="dot"></span><span class="dot"></span><span class="dot"></span></div>
+  <form class="composer" id="chatForm">
+    <label class="sr-only" for="chatInput">输入您的问题</label>
+    <input id="chatInput" type="text" placeholder="试试：分类政府 / 区域北京 / 标签人工智能" autocomplete="off">
+    <button id="chatSend" type="submit">发送</button>
+  </form>
+</section>
+
+<footer class="footer">
+  <div class="footer__inner wrap">
+    <p class="footer__copyright">© 2026 正协导航 · 让每一次寻找，都不止于找到</p>
+    <nav class="footer__nav" aria-label="页脚导航">
+        <a target="_self" href="https://zhengxie.info/">首页</a>
+        <a target="_self" href="https://zhengxie.info/topics/">专题导航</a>
+        <a target="_self" href="https://zhengxie.info/articles/">文章随笔</a>
+        <a target="_self" href="https://zhengxie.info/tools/">实用工具</a>
+        <a target="_self" href="https://zhengxie.info/pages/overview/">网站全景</a>
+        <a target="_self" href="https://zhengxie.info/pages/guide/">使用指南</a>
+        <a target="_self" href="https://zhengxie.info/pages/submit/">收录申请</a>
+        <a target="_self" href="https://zhengxie.info/pages/about/">关于本站</a>
+        <a target="_self" href="https://zhengxie.info/pages/contact/">联系我们</a>
+        <a target="_self" href="https://zhengxie.info/pages/privacy/">隐私政策</a>
+        <a target="_self" href="https://zhengxie.info/pages/disclaimer/">免责声明</a>
+        <a target="_self" href="https://zhengxie.info/pages/sitemap/">站点地图</a>
+        <a target="_self" href="https://zhengxie.info/pages/changelog/">更新日志</a>
+      </nav>
+    <div class="footer__tools">
+      <button type="button" class="theme-toggle" id="theme-toggle" aria-label="切换深色/浅色模式" aria-pressed="false">
+        <svg class="theme-toggle__sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.2" y1="4.2" x2="5.6" y2="5.6"/><line x1="18.4" y1="18.4" x2="19.8" y2="19.8"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.2" y1="19.8" x2="5.6" y2="18.4"/><line x1="18.4" y1="5.6" x2="19.8" y2="4.2"/></svg>
+        <svg class="theme-toggle__moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+      </button>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function () {
+  'use strict';
+
+  /* 虚构示例数据：替换为真实卡片 JSON 时保持字段结构即可 */
+  var CARDS = [
+    { name: '示例政府门户', category: '政府', region: '北京', tags: ['政务', '索引'], desc: '政务公开与办事入口索引', url: 'https://example.com/gov', hot: 96 },
+    { name: '示例人大信息索引', category: '政府', region: '北京', tags: ['政务', '索引'], desc: '人大信息公开索引示例', url: 'https://example.com/npc', hot: 74 },
+    { name: '示例统计年鉴', category: '政府', region: '北京', tags: ['政务', '统计'], desc: '年度统计数据查询示例', url: 'https://example.com/stats', hot: 88 },
+    { name: '示例市政服务入口', category: '政府', region: '上海', tags: ['政务', '办事'], desc: '市政服务统一入口示例', url: 'https://example.com/sh-city', hot: 69 },
+    { name: '示例公共服务导航', category: '政府', region: '广东', tags: ['政务', '导航'], desc: '公共服务站点导航示例', url: 'https://example.com/gd-service', hot: 63 },
+    { name: '示例搜索工具集', category: '搜索工具', region: '北京', tags: ['导航', '检索'], desc: '多引擎检索入口示例', url: 'https://example.com/search', hot: 91 },
+    { name: '示例百科索引', category: '百科', region: '上海', tags: ['索引', '知识'], desc: '百科词条索引示例', url: 'https://example.com/wiki', hot: 85 },
+    { name: '示例姓氏查询', category: '百科', region: '浙江', tags: ['索引', '文化'], desc: '百家姓查询入口示例', url: 'https://example.com/surnames', hot: 58 },
+    { name: '示例人工智能词条', category: 'AI工具', region: '广东', tags: ['人工智能', '知识'], desc: '人工智能概念索引示例', url: 'https://example.com/ai', hot: 82 },
+    { name: '示例智能写作工具', category: 'AI工具', region: '浙江', tags: ['人工智能', '写作'], desc: '文本辅助生成工具示例', url: 'https://example.com/ai-write', hot: 77 },
+    { name: '示例图像识别工具', category: 'AI工具', region: '北京', tags: ['人工智能', '图像'], desc: '图像识别演示工具示例', url: 'https://example.com/ai-image', hot: 72 },
+    { name: '示例区域索引', category: '导航', region: '广东', tags: ['导航', '索引'], desc: '按区域浏览的索引示例', url: 'https://example.com/regions', hot: 66 }
+  ];
+
+  var CATEGORIES = ['政府', '搜索工具', '百科', 'AI工具', '导航'];
+  var REGIONS = ['北京', '上海', '广东', '浙江'];
+  var TAGS = ['政务', '索引', '统计', '办事', '导航', '检索', '知识', '文化', '人工智能', '写作', '图像'];
+
+  var toggleBtn = document.getElementById('chatToggle');
+  var closeBtn = document.getElementById('chatClose');
+  var windowEl = document.getElementById('chatWindow');
+  var messagesEl = document.getElementById('chatMessages');
+  var typingEl = document.getElementById('chatTyping');
+  var badgeEl = document.getElementById('chatBadge');
+  var form = document.getElementById('chatForm');
+  var inputEl = document.getElementById('chatInput');
+  var sendBtn = document.getElementById('chatSend');
+  var chips = document.getElementById('chips');
+
+  var isOpen = false;
+  var pending = false;
+  var replyToken = 0;
+
+  function setOpen(open) {
+    isOpen = open;
+    windowEl.classList.toggle('is-open', open);
+    toggleBtn.setAttribute('aria-expanded', String(open));
+    toggleBtn.setAttribute('aria-label', open ? '关闭智能助手' : '打开智能助手');
+    if (open) {
+      badgeEl.hidden = true;
+      inputEl.focus();
+    } else {
+      toggleBtn.focus();
+    }
+  }
+
+  toggleBtn.addEventListener('click', function () { setOpen(!isOpen); });
+  closeBtn.addEventListener('click', function () { setOpen(false); });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && isOpen) setOpen(false);
+  });
+
+  function addMessage(role, text) {
+    var wrap = document.createElement('div');
+    wrap.className = 'msg ' + role;
+    var bubble = document.createElement('div');
+    bubble.className = 'bubble';
+    bubble.textContent = text;
+    wrap.appendChild(bubble);
+    messagesEl.appendChild(wrap);
+    messagesEl.scrollTop = messagesEl.scrollHeight;
+    return bubble;
+  }
+
+  function safeUrl(raw) {
+    try {
+      var u = new URL(raw, window.location.href);
+      return (u.protocol === 'http:' || u.protocol === 'https:') ? u.href : '#';
+    } catch (err) {
+      return '#';
+    }
+  }
+
+  function includesAny(text, words) {
+    return words.filter(function (w) { return text.indexOf(w) !== -1; });
+  }
+
+  function answer(query) {
+    var q = query.trim();
+    var cats = includesAny(q, CATEGORIES);
+    var regs = includesAny(q, REGIONS);
+    var tags = includesAny(q, TAGS);
+    var intent;
+
+    if (/热门|推荐|排行/.test(q)) intent = 'hot';
+    else if (/分类|类别/.test(q)) intent = 'category';
+    else if (/区域|地区/.test(q)) intent = 'region';
+    else if (/标签/.test(q)) intent = 'tag';
+    else if (/查找|搜索|找/.test(q)) intent = 'search';
+    else if (cats.length || regs.length || tags.length) intent = 'search';
+    else intent = 'help';
+
+    var hits = [];
+    var reply = '';
+
+    if (intent === 'hot') {
+      hits = CARDS.slice().sort(function (a, b) { return b.hot - a.hot; }).slice(0, 5);
+      reply = '热度最高的 5 个示例条目：';
+    } else if (intent === 'category') {
+      hits = CARDS.filter(function (c) { return cats.indexOf(c.category) !== -1; });
+      reply = '按分类「' + cats.join('、') + '」找到 ' + hits.length + ' 个示例条目：';
+    } else if (intent === 'region') {
+      hits = CARDS.filter(function (c) { return regs.indexOf(c.region) !== -1; });
+      reply = '按区域「' + regs.join('、') + '」找到 ' + hits.length + ' 个示例条目：';
+    } else if (intent === 'tag') {
+      hits = CARDS.filter(function (c) {
+        return c.tags.some(function (t) { return tags.indexOf(t) !== -1; });
+      });
+      reply = '按标签「' + tags.join('、') + '」找到 ' + hits.length + ' 个示例条目：';
+    } else if (intent === 'search') {
+      var kw = q.replace(/查找|搜索|找|网站|条目/g, '').trim();
+      hits = kw ? CARDS.filter(function (c) {
+        return (c.name + c.desc + c.category + c.region + c.tags.join('')).indexOf(kw) !== -1;
+      }) : [];
+      reply = hits.length ? '包含「' + kw + '」的示例条目：' : '没有找到匹配「' + kw + '」的示例条目。';
+    } else {
+      reply = '这是离线演示，我认识几种问法：推荐热门网站、分类政府、区域北京、标签人工智能、查找统计。';
+    }
+
+    if (hits.length > 8) {
+      hits = hits.slice(0, 8);
+      reply += '（仅显示前 8 条）';
+    }
+    if (!hits.length && reply.indexOf('找到') !== -1) {
+      reply += '换个分类、区域或标签再试试。';
+    }
+    return { reply: reply, items: hits };
+  }
+
+  function ask(q) {
+    if (!q || !q.trim() || pending) return;
+    var text = q.trim();
+    addMessage('user', text);
+    inputEl.value = '';
+    pending = true;
+    sendBtn.disabled = true;
+    typingEl.classList.add('is-on');
+    messagesEl.scrollTop = messagesEl.scrollHeight;
+
+    var token = ++replyToken;
+    window.setTimeout(function () {
+      var result = answer(text);
+      if (token !== replyToken) return;
+      typingEl.classList.remove('is-on');
+      pending = false;
+      sendBtn.disabled = false;
+
+      var bubble = addMessage('bot', result.reply);
+      if (result.items.length) {
+        var list = document.createElement('div');
+        list.className = 'results';
+        result.items.forEach(function (item) {
+          var a = document.createElement('a');
+          a.className = 'result';
+          a.href = safeUrl(item.url);
+          a.target = '_blank';
+          a.rel = 'noopener noreferrer';
+          a.textContent = item.name;
+          var small = document.createElement('small');
+          small.textContent = item.category + ' · ' + item.region + ' · ' + item.desc;
+          a.appendChild(small);
+          list.appendChild(a);
+        });
+        bubble.appendChild(list);
+      }
+      messagesEl.scrollTop = messagesEl.scrollHeight;
+    }, 420);
+  }
+
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    ask(inputEl.value);
+  });
+
+  chips.addEventListener('click', function (e) {
+    var btn = e.target.closest('.chip');
+    if (!btn) return;
+    if (!isOpen) setOpen(true);
+    ask(btn.textContent);
+  });
+
+  addMessage('bot', '您好，这是离线演示助手。我可以按分类、区域或标签查找示例条目，例如：分类政府、区域北京、标签人工智能。');
+})();
+</script>
+
+<script>
+  (function () {
+    var themeToggle = document.getElementById('theme-toggle');
+    if (!themeToggle) return;
+    var isDark = document.documentElement.getAttribute('data-theme') === 'dark';
+    themeToggle.setAttribute('aria-pressed', isDark ? 'true' : 'false');
+    themeToggle.addEventListener('click', function () {
+      var current = document.documentElement.getAttribute('data-theme') === 'dark';
+      var next = current ? 'light' : 'dark';
+      document.documentElement.setAttribute('data-theme', next);
+      try { localStorage.setItem('zx_theme', next); } catch (e) {}
+      themeToggle.setAttribute('aria-pressed', next === 'dark' ? 'true' : 'false');
+    });
+  })();
+</script>
+</body>
+</html>
