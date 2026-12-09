@@ -113,7 +113,6 @@ FOUC = ('<script>(function(){try{var t=localStorage.getItem("zx_theme");'
 
 # 【步骤 6】10 个 HTML 模板常量【改写候选：外置为 .html 片段文件】
 # ── 页面模板常量（结构固定，函数只负责装配数据）──────────────────
-# 注意：这些字符串里的 HTML 必须逐字保持旧世界产物，改动需 md5 复核。
 HEAD_TEMPLATE = """  <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
@@ -317,39 +316,7 @@ def esc(s):
 
 
 
-# 【步骤 14】read_xlsx：首 tab / 自动表头 / 列乱序容错
-# ─────────────────────────────────────────────────────────────
-# xlsx 读取（第一个 tab / 自动表头 / 列乱序 / 额外列安全）
-# ─────────────────────────────────────────────────────────────
-def read_xlsx(path):
-    """读 xlsx 第一个 tab，自动识别表头行，返回 (header, rows)，rows 为 dict 列表。"""
-    wb = openpyxl.load_workbook(path, read_only=True, data_only=True)
-    ws = wb.worksheets[0]
-    it = ws.iter_rows(values_only=True)
-    header = None
-    rows = []
-    for r in it:
-        if not r or all(c is None for c in r):
-            continue
-        vals = ["" if v is None else v for v in r]
-        # 自动识别表头行：含关键列名
-        keys = [str(v).strip().lower() for v in vals if v != ""]
-        if header is None:
-            if any(k in ("卡片排序", "页面路径") for k in keys):
-                header = [str(v).strip() for v in vals]
-                continue
-            continue
-        if len(vals) < len(header):
-            vals = vals + [""] * (len(header) - len(vals))
-        rows.append({header[i]: vals[i] for i in range(len(header)) if header[i]})
-    wb.close()
-    if header is None:
-        sys.stderr.write(
-            f"\n[致命] 未能在 {path} 中识别表头，构建已终止。\n"
-            "  表头行须含「卡片排序」或「页面路径」。\n"
-        )
-        sys.exit(1)
-    return header, rows
+
 
 
 def require_columns(header, required, path):
@@ -894,6 +861,43 @@ def load_cards():
     return rows
 
 
+# 【步骤 14】read_xlsx：首 tab / 自动表头 / 列乱序容错
+# ─────────────────────────────────────────────────────────────
+# xlsx 读取（第一个 tab / 自动表头 / 列乱序 / 额外列安全）
+# ─────────────────────────────────────────────────────────────
+def read_xlsx(path):
+    """读 xlsx 第一个 tab，自动识别表头行，返回 (header, rows)，rows 为 dict 列表。"""
+    wb = openpyxl.load_workbook(path, read_only=True, data_only=True)
+    ws = wb.worksheets[0]
+    it = ws.iter_rows(values_only=True)
+    header = None
+    rows = []
+    for r in it:
+        if not r or all(c is None for c in r):
+            continue
+        vals = ["" if v is None else v for v in r]
+        # 自动识别表头行：含关键列名
+        keys = [str(v).strip().lower() for v in vals if v != ""]
+        if header is None:
+            if any(k in ("卡片排序", "页面路径") for k in keys):
+                header = [str(v).strip() for v in vals]
+                continue
+            continue
+        if len(vals) < len(header):
+            vals = vals + [""] * (len(header) - len(vals))
+        rows.append({header[i]: vals[i] for i in range(len(header)) if header[i]})
+    wb.close()
+    if header is None:
+        sys.stderr.write(
+            f"\n[致命] 未能在 {path} 中识别表头，构建已终止。\n"
+            "  表头行须含「卡片排序」或「页面路径」。\n"
+        )
+        sys.exit(1)
+    return header, rows
+
+
+
+
 # 【步骤 12】load_pages：页面渲染=展示 过滤 → {页面路径: row}
 def load_pages():
     """返回 {页面路径: row}；页面渲染 ≠ 展示 = 不生成该页。"""
@@ -909,7 +913,7 @@ def load_pages():
 
 def main():
     print("=" * 50)
-    print("zhengxie.info build_homeplus（片段化拼装）")
+    print("zhengxie.info 拼装片段 - 网址导航样式 build_homeplus.py")
     pages = load_pages()
     cards = load_cards()
     print(f"卡片: {len(cards)} | 页面配置: {list(pages.keys())}")
