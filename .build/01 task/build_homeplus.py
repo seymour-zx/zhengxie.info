@@ -269,12 +269,8 @@ MARKETING_ATTR = 'target="_blank" rel="sponsored noopener noreferrer nofollow"'
 UGCCOMMENT_ATTR = 'target="_blank" rel="ugc noopener noreferrer nofollow"'
 EXPOSED_ATTR = 'target="_blank" rel="noopener" referrerpolicy="origin"'  # 政务官方：公开来源、传递权重
 DEFAULT_LINK_ATTR = 'target="_blank" rel="nofollow noopener noreferrer"'
-SAME_FAMILY = ["zhengxie.info"]
-MARKETING = []
-UGCCOMMENT = []
-EXPOSED = ["beian.miit.gov.cn", "gov.cn"]  # .gov.cn 全覆盖（含 www/cppcc/各省市）
 
-# 【DEC-003 · 2026-12-09】xlsx「跳转属性」列：中文档名 → 6 档属性；空值回退域名自动判定
+# 【DEC-003 · 2026-12-09】xlsx「跳转属性」列：中文档名 → 6 档属性；空值/非法值 → DEFAULT（不做域名判定）
 LINK_ATTR_BY_NAME = {
     "同主域": SAME_DOMAIN_ATTR,
     "同族": SAME_FAMILY_ATTR,
@@ -631,35 +627,11 @@ def is_color(s):
     return True
 
 
-# 【步骤 33】link_attr：6 档外链属性优先级（README 权威）
-# 【DEC-003 · 2026-12-09】新增 override 参数：xlsx「跳转属性」列有值且合法 → 直接采用；
-#   空值或非法值 → 回退原域名自动判定（存量卡片行为零变化）。
-def link_attr(url, override=""):
-    """列值优先（中文档名）；无列值/非法值 → 同主域/预设域名/DEFAULT 自动判定。"""
-    forced = LINK_ATTR_BY_NAME.get((override or "").strip())
-    if forced:
-        return forced
-    try:
-        host = (url or "").split("://", 1)[-1].split("/", 1)[0]
-        host = host.rsplit("@", 1)[-1].split(":")[0].strip("[]").lower()
-    except (AttributeError, TypeError):
-        return DEFAULT_LINK_ATTR
-    if not host:
-        return DEFAULT_LINK_ATTR
-    site_host = SITE_DOMAIN.split("://", 1)[-1].split("/", 1)[0].split(":")[0].lower()
-    if host == site_host or host.endswith("." + site_host):
-        return SAME_DOMAIN_ATTR
-    for d in SAME_FAMILY + MARKETING + UGCCOMMENT + EXPOSED:
-        d = d.lower().strip()
-        if d and (host == d or host.endswith("." + d)):
-            if d in SAME_FAMILY:
-                return SAME_FAMILY_ATTR
-            if d in MARKETING:
-                return MARKETING_ATTR
-            if d in UGCCOMMENT:
-                return UGCCOMMENT_ATTR
-            return EXPOSED_ATTR
-    return DEFAULT_LINK_ATTR
+# 【步骤 33】link_attr：6 档外链属性（xlsx「跳转属性」列唯一权威）
+# 【DEC-003 · 2026-12-09 修订】卡片链接不做域名自动判定：列值合法 → 对应档；空值/非法值 → DEFAULT。
+def link_attr(override=""):
+    """xlsx「跳转属性」列 → 6 档属性；空值/非法值一律 DEFAULT。"""
+    return LINK_ATTR_BY_NAME.get((override or "").strip(), DEFAULT_LINK_ATTR)
 
 
 # 【步骤 30】build_media（P2-R2：抽取公共图片片段，消除三处重复）
@@ -712,14 +684,14 @@ def build_tags(category, tags):
 
 # 【步骤 32】build_links：外链属性 + 箭头；无链接空占位
 def build_links(links, override=""):
-    """卡片外链：属性 = xlsx「跳转属性」列优先，空值按域名匹配（link_attr）+ 箭头；
+    """卡片外链：属性 = xlsx「跳转属性」列唯一决定（空值/非法值 → DEFAULT）+ 箭头；
     无链接 → 空 div 占位（与旧世界一致）。
     造物主拍板：无链接卡「空行占位就行」，不加任何提示文字（如暂无网址），备注列由造物主在 xlsx 自加。"""
     if not links:
         return '<div class="card__links"></div>'
     parts = []
     for name, url in links:
-        attr = link_attr(url, override)
+        attr = link_attr(override)
         parts.append(f'<a class="card__link" href="{esc(url)}" '
                      f'{attr}>{esc(name)}<span class="card__link-arrow" aria-hidden="true">↗</span></a>')
     return '<div class="card__links">' + "".join(parts) + "</div>"
