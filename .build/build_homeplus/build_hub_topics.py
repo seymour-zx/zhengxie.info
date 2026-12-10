@@ -8,7 +8,7 @@ build_hub_topics.py —— 专题导航 hub 生成器
 主脚本 build_homeplus.py 不再生成 hub 页；两脚本产物并集 = 拆分前全量产物。
 
 数据源：
-- hub 频道卡（导航名称/导航图标/导航描述/页面排序/页面渲染）：pages.unified.xlsx 元信息表 hub_* 四列 + 既有列
+- hub 频道卡（导航名称/导航图标/导航描述/页面排序/页面渲染/频道陈列）：pages.unified.xlsx 元信息表 hub_* 四列 + 既有列
 - hub 页自身元数据（页面标题/页面描述/关键词/GA4统计/百度统计）：本文件 HUB_META 常量
   （原存于 topics 行，该行已从 xlsx 删除，故固化于此）
 
@@ -99,14 +99,15 @@ HUB_META = {
 
 
 def load_hub_channels():
-    """从 pages.unified.xlsx 读 hub 频道：导航名称 非空 + 页面渲染=展示，按 页面排序 升序。
-    页面排序列不可省——xlsx 行序与原 TOPIC_CHANNELS 顺序不同（search/gov 倒置）。"""
+    """从 pages.unified.xlsx 读 hub 频道：导航名称非空 + 页面渲染=展示 + 频道陈列=陈列，按 页面排序 升序。
+    页面排序列不可省——xlsx 行序与原 TOPIC_CHANNELS 顺序不同（search/gov 倒置）。
+    「频道陈列」是显式开关：只有值=陈列的行才进 hub，避免仅靠导航名称/页面渲染隐式推断。"""
     header, rows = read_xlsx(PAGES)
     require_columns(header, REQUIRED_PAGES, PAGES)
     channels = []
     for r in rows:
         label = val(r, "导航名称")
-        if not label or val(r, "页面渲染") != "展示":
+        if not label or val(r, "页面渲染") != "展示" or val(r, "频道陈列") != "陈列":
             continue
         channels.append({
             "path": val(r, "页面路径"),
