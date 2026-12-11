@@ -261,23 +261,23 @@ PAGE_TEMPLATE = """<!DOCTYPE html>
 
 # 【步骤 8】外链属性预设与域名列表（README 权威，保留）
 # ─────────────────────────────────────────────────────────────
-# 外链属性预设（继承旧世界：同主域/同族/营销/评论/公开/默认）
-# ─────────────────────────────────────────────────────────────
-SAME_DOMAIN_ATTR = 'target="_self"'  # 同主域站：原地打开
+SAME_DOMAIN_ATTR = 'target="_self"'  # 本站：原地打开
 SAME_FAMILY_ATTR = 'target="_blank" rel="noopener"'
 MARKETING_ATTR = 'target="_blank" rel="sponsored noopener noreferrer nofollow"'
 UGCCOMMENT_ATTR = 'target="_blank" rel="ugc noopener noreferrer nofollow"'
 EXPOSED_ATTR = 'target="_blank" rel="noopener" referrerpolicy="origin"'  # 政务官方：公开来源、传递权重
 DEFAULT_LINK_ATTR = 'target="_blank" rel="nofollow noopener noreferrer"'
+STANDARD_ATTR = 'target="_blank" rel="nofollow noopener" referrerpolicy="origin"'
 
-# 【DEC-003 · 2026-12-09】xlsx「跳转属性」列：中文档名 → 6 档属性；空值/非法值 → DEFAULT（不做域名判定）
+# 【DEC-003 · 2026-12-09】xlsx「跳转属性」列：中文档名 → 7 档属性；空值/非法值 → DEFAULT（不做域名判定）
 LINK_ATTR_BY_NAME = {
-    "同主域": SAME_DOMAIN_ATTR,
-    "同族": SAME_FAMILY_ATTR,
-    "营销": MARKETING_ATTR,
-    "评论": UGCCOMMENT_ATTR,
-    "公开": EXPOSED_ATTR,
-    "默认": DEFAULT_LINK_ATTR,
+    "本站": SAME_DOMAIN_ATTR,
+    "关联域名": SAME_FAMILY_ATTR,
+    "营销匿名": MARKETING_ATTR,
+    "评论匿名": UGCCOMMENT_ATTR,
+    "背书传权": EXPOSED_ATTR,
+    "默认匿名": DEFAULT_LINK_ATTR,
+    "给来源不传权重": STANDARD_ATTR,
 }
 
 
