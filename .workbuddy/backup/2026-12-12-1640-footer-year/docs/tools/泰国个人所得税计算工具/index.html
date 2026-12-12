@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>泰国个人所得税计算工具 - 正协导航</title>
+  <meta name="description" content="免费在线泰国个人所得税计算器，依据 2026 课税年度七级超额累进税率，涵盖社保 SSO、工资费用扣除、本人/配偶/子女/父母免税额、保险与退休投资扣除，估算应纳个税与税后到手收入。">
+  <meta name="keywords" content="泰国个人所得税,泰国个税计算器,泰国税率,THB,社保SSO,免税额,超额累进">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://zhengxie.info/tools/泰国个人所得税计算工具/">
+  <link rel="icon" type="image/svg+xml" href="../../assets/images/logo.svg">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <meta name="theme-color" content="#9E1B22">
+  <meta property="og:title" content="泰国个人所得税计算工具 - 正协导航">
+  <meta property="og:description" content="免费在线泰国个人所得税计算器，依据 2026 课税年度七级超额累进税率，涵盖社保 SSO 与各项扣除，估算应纳个税与税后到手。">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://zhengxie.info/tools/泰国个人所得税计算工具/">
+  <meta property="og:image" content="https://zhengxie.info/assets/images/logo.svg">
+  <meta property="og:site_name" content="正协导航">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="泰国个人所得税计算工具 - 正协导航">
+  <meta name="twitter:description" content="免费在线泰国个人所得税计算器，涵盖社保 SSO 与各项扣除，估算应纳个税与税后到手。">
+  <link rel="apple-touch-icon" href="../../assets/images/logo.svg">
+  <!-- 默认明亮；仅当用户本地曾选暗色(localStorage='dark')才启用暗色，不跟随系统偏好 -->
+  <script>
+    (function(){try{var t=localStorage.getItem('zx_theme');if(t==='dark'){document.documentElement.setAttribute('data-theme','dark');}}catch(e){}})();
+  </script>
+  <!-- JSON-LD 结构化数据 -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "泰国个人所得税计算工具 - 正协导航",
+  "url": "https://zhengxie.info/tools/泰国个人所得税计算工具/",
+  "applicationCategory": "FinanceApplication",
+  "operatingSystem": "Any",
+  "description": "免费在线泰国个人所得税计算器，依据 2026 课税年度七级超额累进税率，涵盖社保 SSO 与各项扣除。",
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "正协导航",
+    "url": "https://zhengxie.info/"
+  }
+}
+  </script>
+  <!-- 统计：GA4 + 百度统计双 id（无 AdSense，与 404.html / 子页同策略） -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-B880S4NQVK"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-B880S4NQVK');
+  </script>
+  <!-- 百度统计（com.cn 主站） -->
+  <script>
+  var _hmt = _hmt || [];
+  (function() {
+    var hm = document.createElement("script");
+    hm.src = "https://hm.baidu.com/hm.js?70e38224e5ebd850150b00a19835a25f";
+    var s = document.getElementsByTagName("script")[0];
+    s.parentNode.insertBefore(hm, s);
+  })();
+  </script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">跳到主内容</a>
+
+  <header class="hero">
+    <h1 class="hero__logo"><a href="https://zhengxie.info/">正协导航</a></h1>
+    <p class="hero__slogan">让每一次寻找，都不止于找到</p>
+  </header>
+
+  <main class="wrap" id="main-content">
+    <div class="page-head">
+      <span class="update-tag">口径更新 · 泰国 2026 课税年度（BE 2569）</span>
+      <h2 class="page-head__title">泰国个人所得税计算工具</h2>
+      <p class="page-head__desc">按泰国 2026 课税年度七级超额累进税率估算个税，涵盖社保 SSO、工资费用扣除、各类免税额与保险 / 退休投资扣除。所有金额单位为泰铢（THB / ฿）。</p>
+    </div>
+
+    <form id="calcForm" novalidate>
+      <!-- 1. 收入 -->
+      <section class="card">
+        <div class="card__head">
+          <span class="card__index">1</span>
+          <h3 class="card__title">收入信息</h3>
+        </div>
+        <div class="card__body">
+          <div class="field-grid">
+            <div class="field">
+              <label for="salary">每月税前工资</label>
+              <div class="input-wrap">
+                <input type="number" id="salary" value="50000" min="0" step="1000" inputmode="decimal">
+                <span class="input-wrap__unit">THB / 月</span>
+              </div>
+            </div>
+            <div class="field">
+              <label for="months">发薪月数</label>
+              <div class="input-wrap">
+                <input type="number" id="months" value="12" min="1" max="12" step="1" inputmode="numeric">
+                <span class="input-wrap__unit">月</span>
+              </div>
+            </div>
+            <div class="field">
+              <label for="bonus">奖金及其他就业收入</label>
+              <div class="input-wrap">
+                <input type="number" id="bonus" value="0" min="0" step="1000" inputmode="decimal">
+                <span class="input-wrap__unit">THB / 年</span>
+              </div>
+              <span class="field__hint">一次性奖金、补贴等，无则填 0</span>
+            </div>
+            <div class="field">
+              <label for="ssoOn" class="check-label">
+                <input type="checkbox" id="ssoOn" checked>
+                计入社保 SSO（雇员 5%）
+              </label>
+              <span class="field__hint" id="hintSso">按月工资 5% 计，封顶 ฿875/月</span>
+            </div>
+          </div>
+          <div class="notice">
+            <span aria-hidden="true">ℹ</span>
+            <span><strong>工资费用扣除</strong>按就业收入的 50% 自动扣除，上限 <strong>฿100,000 / 年</strong>，无需填写。</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. 免税额 -->
+      <section class="card">
+        <div class="card__head">
+          <span class="card__index">2</span>
+          <h3 class="card__title">个人免税额</h3>
+        </div>
+        <div class="card__body">
+          <div class="toggle-grid">
+            <label class="check-label"><input type="checkbox" id="personalOn" checked> 本人免税额 ฿60,000</label>
+            <label class="check-label"><input type="checkbox" id="spouseOn"> 配偶免税额 ฿60,000（无收入）</label>
+          </div>
+          <div class="field-grid" style="margin-top:16px;">
+            <div class="field">
+              <label for="childCount">子女数量</label>
+              <div class="input-wrap">
+                <input type="number" id="childCount" value="0" min="0" max="20" step="1" inputmode="numeric">
+                <span class="input-wrap__unit">名</span>
+              </div>
+              <span class="field__hint">每名 ฿30,000</span>
+            </div>
+            <div class="field">
+              <label for="childNew">其中 2018 年后出生</label>
+              <div class="input-wrap">
+                <input type="number" id="childNew" value="0" min="0" max="20" step="1" inputmode="numeric">
+                <span class="input-wrap__unit">名</span>
+              </div>
+              <span class="field__hint">第 2 个起每人追加 ฿30,000</span>
+            </div>
+            <div class="field">
+              <label for="parentCount">符合条件的父母</label>
+              <div class="input-wrap">
+                <input type="number" id="parentCount" value="0" min="0" max="4" step="1" inputmode="numeric">
+                <span class="input-wrap__unit">人</span>
+              </div>
+              <span class="field__hint">每名 ฿30,000，最多 4 人</span>
+            </div>
+            <div class="field">
+              <label for="disabledCount">残障被抚养人</label>
+              <div class="input-wrap">
+                <input type="number" id="disabledCount" value="0" min="0" max="20" step="1" inputmode="numeric">
+                <span class="input-wrap__unit">人</span>
+              </div>
+              <span class="field__hint">每名 ฿60,000</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. 保险与房贷 -->
+      <section class="card">
+        <div class="card__head">
+          <span class="card__index">3</span>
+          <h3 class="card__title">保险与住房贷款利息</h3>
+        </div>
+        <div class="card__body">
+          <div class="field-grid">
+            <div class="field">
+              <label for="lifeIns">人寿保险保费</label>
+              <div class="input-wrap">
+                <input type="number" id="lifeIns" value="0" min="0" step="1000" inputmode="decimal">
+                <span class="input-wrap__unit">THB / 年</span>
+              </div>
+              <span class="field__hint">上限 ฿100,000</span>
+            </div>
+            <div class="field">
+              <label for="healthIns">健康保险保费</label>
+              <div class="input-wrap">
+                <input type="number" id="healthIns" value="0" min="0" step="1000" inputmode="decimal">
+                <span class="input-wrap__unit">THB / 年</span>
+              </div>
+              <span class="field__hint">上限 ฿25,000；与人寿合计 ≤ ฿100,000</span>
+            </div>
+            <div class="field">
+              <label for="parentHealth">父母健康保险</label>
+              <div class="input-wrap">
+                <input type="number" id="parentHealth" value="0" min="0" step="1000" inputmode="decimal">
+                <span class="input-wrap__unit">THB / 年</span>
+              </div>
+              <span class="field__hint">上限 ฿15,000</span>
+            </div>
+            <div class="field">
+              <label for="mortgage">住房贷款利息</label>
+              <div class="input-wrap">
+                <input type="number" id="mortgage" value="0" min="0" step="1000" inputmode="decimal">
+                <span class="input-wrap__unit">THB / 年</span>
+              </div>
+              <span class="field__hint">上限 ฿100,000</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. 退休与投资 -->
+      <section class="card">
+        <div class="card__head">
+          <span class="card__index">4</span>
+          <h3 class="card__title">退休与投资扣除</h3>
+        </div>
+        <div class="card__body">
+          <div class="field-grid">
+            <div class="field">
+              <label for="pvd">公积金 PVD（个人缴纳）</label>
+              <div class="input-wrap">
+                <input type="number" id="pvd" value="0" min="0" step="1000" inputmode="decimal">
+                <span class="input-wrap__unit">THB / 年</span>
+              </div>
+              <span class="field__hint" id="hintPvd">上限：工资 15%</span>
+            </div>
+            <div class="field">
+              <label for="rmf">RMF 养老基金</label>
+              <div class="input-wrap">
+                <input type="number" id="rmf" value="0" min="0" step="1000" inputmode="decimal">
+                <span class="input-wrap__unit">THB / 年</span>
+              </div>
+              <span class="field__hint" id="hintRmf">上限：收入 30% 且 ≤ ฿500,000</span>
+            </div>
+            <div class="field">
+              <label for="ssf">SSF 投资</label>
+              <div class="input-wrap">
+                <input type="number" id="ssf" value="0" min="0" step="1000" inputmode="decimal">
+                <span class="input-wrap__unit">THB / 年</span>
+              </div>
+              <span class="field__hint" id="hintSsf">上限：收入 30% 且 ≤ ฿200,000</span>
+            </div>
+            <div class="field">
+              <label for="esg">泰国 ESG 基金</label>
+              <div class="input-wrap">
+                <input type="number" id="esg" value="0" min="0" step="1000" inputmode="decimal">
+                <span class="input-wrap__unit">THB / 年</span>
+              </div>
+              <span class="field__hint" id="hintEsg">上限：收入 30% 且 ≤ ฿300,000</span>
+            </div>
+            <div class="field">
+              <label for="other">其他扣除（捐赠等）</label>
+              <div class="input-wrap">
+                <input type="number" id="other" value="0" min="0" step="1000" inputmode="decimal">
+                <span class="input-wrap__unit">THB / 年</span>
+              </div>
+              <span class="field__hint">按法规符合条件部分，无则填 0</span>
+            </div>
+          </div>
+          <div class="notice">
+            <span aria-hidden="true">ℹ</span>
+            <span>公积金 PVD、RMF、SSF 合计扣除上限 <strong>฿500,000 / 年</strong>；泰国 ESG 基金单独计算。超出上限部分自动按上限计入。</span>
+          </div>
+        </div>
+      </section>
+
+      <div class="actions">
+        <button type="button" class="btn btn--primary" id="copyBtn">复制计算结果</button>
+        <button type="reset" class="btn btn--ghost" id="resetBtn">恢复默认值</button>
+      </div>
+    </form>
+
+    <!-- 计算结果 -->
+    <section class="result-card" aria-labelledby="resultHeading" aria-live="polite">
+      <p class="result-card__label" id="resultHeading">估算应纳个人所得税</p>
+      <div class="result-card__main">
+        <span class="result-card__number" id="resTax">0.00</span>
+        <span class="result-card__unit">THB / 年</span>
+      </div>
+      <p class="result-card__sub" id="resDesc">年度应纳税净所得 0.00 THB · 已按超额累进逐级计税</p>
+
+      <div class="stat-grid">
+        <div class="stat">
+          <div class="stat__label">年度总收入</div>
+          <div class="stat__value" id="statIncome">0 THB</div>
+        </div>
+        <div class="stat">
+          <div class="stat__label">应纳税净所得</div>
+          <div class="stat__value" id="statTaxable">0 THB</div>
+        </div>
+        <div class="stat">
+          <div class="stat__label">工资费用扣除</div>
+          <div class="stat__value" id="statExpense">0 THB</div>
+        </div>
+        <div class="stat">
+          <div class="stat__label">社保 SSO（年）</div>
+          <div class="stat__value" id="statSso">0 THB</div>
+        </div>
+        <div class="stat stat--highlight">
+          <div class="stat__label">税后到手（年）</div>
+          <div class="stat__value" id="statNet">0.00 THB</div>
+        </div>
+        <div class="stat">
+          <div class="stat__label">月均到手</div>
+          <div class="stat__value" id="statMonthlyNet">0.00 THB/月</div>
+        </div>
+        <div class="stat">
+          <div class="stat__label">月均税额</div>
+          <div class="stat__value" id="statMonthlyTax">0.00 THB/月</div>
+        </div>
+        <div class="stat">
+          <div class="stat__label">实际税负率</div>
+          <div class="stat__value" id="statBurden">0.00%</div>
+        </div>
+      </div>
+
+      <div class="breakdown">
+        <h4 class="breakdown__title">计算明细</h4>
+        <div id="breakdownRows"></div>
+      </div>
+    </section>
+
+    <!-- 分档税额 -->
+    <section class="card" aria-labelledby="bandHeading">
+      <div class="card__head">
+        <span class="card__index">档</span>
+        <h3 class="card__title" id="bandHeading">超额累进分档税额</h3>
+      </div>
+      <div class="table-scroll">
+        <table class="rate-table">
+          <caption style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);">泰国 2026 课税年度个人所得税超额累进分档税额明细</caption>
+          <thead>
+            <tr>
+              <th scope="col">应纳税净所得区间（THB）</th>
+              <th scope="col">税率</th>
+              <th scope="col">本档金额</th>
+              <th scope="col">本档税额（THB）</th>
+            </tr>
+          </thead>
+          <tbody id="bandBody"></tbody>
+        </table>
+      </div>
+      <p class="table-caption">仅对落入各档的部分按该档税率计税，求和即为应纳税额；绿色高亮为实际产生税额的档位。</p>
+    </section>
+
+    <!-- 税率表 -->
+    <section class="card" aria-labelledby="rateHeading">
+      <div class="card__head">
+        <span class="card__index">表</span>
+        <h3 class="card__title" id="rateHeading">泰国综合所得适用税率表（2026）</h3>
+      </div>
+      <div class="table-scroll">
+        <table class="rate-table">
+          <thead>
+            <tr>
+              <th scope="col">级数</th>
+              <th scope="col">年度应纳税净所得（THB）</th>
+              <th scope="col">税率</th>
+              <th scope="col">本档满额税额（THB）</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>1</td><td>不超过 150,000</td><td>免税 0%</td><td>0</td></tr>
+            <tr><td>2</td><td>150,001 – 300,000</td><td>5%</td><td>7,500</td></tr>
+            <tr><td>3</td><td>300,001 – 500,000</td><td>10%</td><td>20,000</td></tr>
+            <tr><td>4</td><td>500,001 – 750,000</td><td>15%</td><td>37,500</td></tr>
+            <tr><td>5</td><td>750,001 – 1,000,000</td><td>20%</td><td>50,000</td></tr>
+            <tr><td>6</td><td>1,000,001 – 2,000,000</td><td>25%</td><td>250,000</td></tr>
+            <tr><td>7</td><td>2,000,001 – 5,000,000</td><td>30%</td><td>900,000</td></tr>
+            <tr><td>8</td><td>超过 5,000,000</td><td>35%</td><td>—</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="table-caption">对应泰国 2026 课税年度（BE 2569）税率；前 ฿150,000 免税通过首档 0% 体现。</p>
+    </section>
+
+    <!-- 说明 -->
+    <section class="card" aria-labelledby="notesHeading">
+      <div class="card__head">
+        <span class="card__index">注</span>
+        <h3 class="card__title" id="notesHeading">计算说明与政策依据</h3>
+      </div>
+      <div class="notes">
+        <h3>计算公式</h3>
+        <ul>
+          <li>年度总收入 = 月税前工资 × 发薪月数 + 奖金及其他就业收入</li>
+          <li>应纳税净所得 = 年度总收入 − 工资费用扣除（50%，≤฿100,000）− 社保 SSO − 各项免税额 − 保险 / 房贷扣除 − 退休投资扣除</li>
+          <li>应纳税额 = 各档应税金额 × 该档税率之和（超额累进逐级计算）</li>
+          <li>税后到手 = 年度总收入 − 社保 SSO − 公积金 PVD − 应纳税额</li>
+        </ul>
+        <h3 style="margin-top:16px;">政策依据（2026 课税年度）</h3>
+        <ul>
+          <li>综合所得适用 0%–35% 八档超额累进税率，年度应纳税净所得前 <code>฿150,000</code> 免税。</li>
+          <li>工资费用扣除为收入的 <code>50%</code>，上限 <code>฿100,000/年</code>。</li>
+          <li>社保 SSO：雇员缴费率 <code>5%</code>，缴费基数上限 <code>฿17,500/月</code>（月封顶 <code>฿875</code>）。</li>
+          <li>免税额：本人 <code>฿60,000</code>、无收入配偶 <code>฿60,000</code>、子女 <code>฿30,000/名</code>（2018 年后出生第 2 个起 <code>฿60,000</code>）、父母 <code>฿30,000/人</code>（≤4 人）、残障被抚养人 <code>฿60,000/人</code>。</li>
+          <li>保险与房贷：人寿 ≤<code>฿100,000</code>、健康 ≤<code>฿25,000</code>（二者合计 ≤฿100,000）、父母健康 ≤<code>฿15,000</code>、房贷利息 ≤<code>฿100,000</code>。</li>
+          <li>退休投资：PVD ≤ 工资 15%、RMF ≤ 收入 30% 且 ≤฿500,000、SSF ≤ 收入 30% 且 ≤฿200,000，三者合计 ≤฿500,000；泰国 ESG 单独 ≤ 收入 30% 且 ≤฿300,000。</li>
+        </ul>
+        <h3 style="margin-top:16px;">免责声明</h3>
+        <ul>
+          <li>本工具结果为估算值，仅供参考，不构成税务或财务建议，非正式申报结果。</li>
+          <li>外籍人士税收居民身份（年内停留 ≥180 天）、境外所得汇入、双重征税抵免等特殊情形未纳入计算，请以泰国税务局（RD）最终核算或专业税务意见为准。</li>
+          <li>所有计算均在你的浏览器本地完成，输入数据不会上传服务器。</li>
+        </ul>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- 面包屑导航 -->
+  <nav class="breadcrumb wrap" aria-label="面包屑导航">
+    <ol class="breadcrumb__list" itemscope itemtype="https://schema.org/BreadcrumbList">
+      <li class="breadcrumb__item" itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+        <a class="breadcrumb__link" href="https://zhengxie.info/" itemprop="item"><span itemprop="name">首页</span></a>
+        <meta itemprop="position" content="1">
+      </li>
+      <li class="breadcrumb__item breadcrumb__item--current" itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+        <span itemprop="item" itemid="https://zhengxie.info/tools/泰国个人所得税计算工具/"><span itemprop="name">泰国个人所得税计算工具</span></span>
+        <meta itemprop="position" content="2">
+      </li>
+    </ol>
+  </nav>
+
+  <footer class="footer">
+    <div class="footer__inner wrap">
+      <p class="footer__copyright">© 2026 正协导航 · 让每一次寻找，都不止于找到</p>
+      <nav class="footer__nav" aria-label="页脚导航">
+        <a target="_self" href="https://zhengxie.info/">首页</a>
+        <a target="_self" href="https://zhengxie.info/topics/">专题导航</a>
+        <a target="_self" href="https://zhengxie.info/articles/">文章随笔</a>
+        <a target="_self" href="https://zhengxie.info/tools/">实用工具</a>
+        <a target="_self" href="https://zhengxie.info/pages/overview/">网站全景</a>
+        <a target="_self" href="https://zhengxie.info/pages/guide/">使用指南</a>
+        <a target="_self" href="https://zhengxie.info/pages/submit/">收录申请</a>
+        <a target="_self" href="https://zhengxie.info/pages/about/">关于本站</a>
+        <a target="_self" href="https://zhengxie.info/pages/contact/">联系我们</a>
+        <a target="_self" href="https://zhengxie.info/pages/privacy/">隐私政策</a>
+        <a target="_self" href="https://zhengxie.info/pages/disclaimer/">免责声明</a>
+        <a target="_self" href="https://zhengxie.info/pages/sitemap/">站点地图</a>
+        <a target="_self" href="https://zhengxie.info/pages/changelog/">更新日志</a>
+      </nav>
+      <div class="footer__tools">
+        <button type="button" class="theme-toggle" id="theme-toggle" aria-label="切换深色/浅色模式" aria-pressed="false">
+          <svg class="theme-toggle__sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.2" y1="4.2" x2="5.6" y2="5.6"/><line x1="18.4" y1="18.4" x2="19.8" y2="19.8"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.2" y1="19.8" x2="5.6" y2="18.4"/><line x1="18.4" y1="5.6" x2="19.8" y2="4.2"/></svg>
+          <svg class="theme-toggle__moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="assets/js/main.js"></script>
+
+<script>
+  (function () {
+    var themeToggle = document.getElementById('theme-toggle');
+    if (!themeToggle) return;
+    var isDark = document.documentElement.getAttribute('data-theme') === 'dark';
+    themeToggle.setAttribute('aria-pressed', isDark ? 'true' : 'false');
+    themeToggle.addEventListener('click', function () {
+      var current = document.documentElement.getAttribute('data-theme') === 'dark';
+      var next = current ? 'light' : 'dark';
+      document.documentElement.setAttribute('data-theme', next);
+      try { localStorage.setItem('zx_theme', next); } catch (e) {}
+      themeToggle.setAttribute('aria-pressed', next === 'dark' ? 'true' : 'false');
+    });
+  })();
+</script>
+</body>
+</html>
