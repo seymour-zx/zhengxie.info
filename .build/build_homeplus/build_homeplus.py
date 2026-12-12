@@ -196,7 +196,7 @@ THEME_TOGGLE_HTML = '''        <button type="button" class="theme-toggle" id="th
 
 FOOTER_TEMPLATE = """  <footer class="footer">
     <div class="footer__inner wrap">
-      <p class="footer__copyright">© 2026 {brand} · {slogan}</p>
+      <p class="footer__copyright">© 2020-2026 {brand} · {slogan}</p>
       <nav class="footer__nav" aria-label="页脚导航">
         <a target="_self" href="{domain}/">首页</a>
         <a target="_self" href="{domain}/topics/">专题导航</a>
