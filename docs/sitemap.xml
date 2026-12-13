@@ -71,7 +71,12 @@
     <priority>0.65</priority>
   </url>
   <url>
-    <loc>https://zhengxie.info/topics/female-star/</loc>
+    <loc>https://zhengxie.info/topics/star/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <url>
+    <loc>https://zhengxie.info/topics/athlete/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.65</priority>
   </url>
