@@ -1,0 +1,330 @@
+﻿id,name,cat,src,desc,url,basis
+1,AIGC导航,AI,85167+85019,集国内外优秀AI人工智能工具的导航网站，收录文心一言、AI写作/图片/语音/视频/办公/营销等工具。,https://www.aigc.cn/,少数派原文与微信导航合集均明确 AIGC导航官网为 www.aigc.cn，搜索结果亦显示该站自称 AIGC 工具导航官网
+2,AI工具集,AI,85167+85019,收录国内外数百个AI工具，涵盖写作、图像、视频、音频、编程、音乐、绘画、聊天及AI学习开发常用网站。,https://ai-bot.cn/,微信导航合集明确列出 ai-bot.cn，官网关于页声明其为 AI工具集唯一官网
+3,AI导航AI-DH,AI,85167+85019,,https://www.ai-dh.com/,微信 AI 导航合集明确列出 AI导航AI-DH 官网为 ai-dh.com，搜索结果中站点自称 AIDH
+4,云导航AI导航,AI,85167,,,仅定位到云导航主站 yundh.com，其 AI 导航未见独立官网页，无法唯一定位
+5,深度AI导航,AI,85167+85019,,https://www.deepdhai.com/,微信 AI 导航合集明确列出深度AI导航官网为 deepdhai.com，搜索结果一致
+6,飞猪ai导航,AI,85167,,https://feizhuke.com/,微信合集与 GitHub AIGC 导航列表均将飞猪/非猪 ai 导航对应 feizhuke.com
+7,AMZ123 AI导航,AI,85167+85019,,https://www.amz123.com/ai,微信导航合集明确列出 AMZ123 AI导航官网为 www.amz123.com/ai，且 amz123.com 站内设 AI导航入口
+8,2345 AI导航,AI,85167,,https://ai.2345.com/,微信导航合集明确列出 2345 AI导航官网为 ai.2345.com，搜索结果一致
+9,AIHub,AI,85167+85019,,https://www.aihub.cn/,微信导航合集明确列出 AIHub 官网为 www.aihub.cn，官网关于页声明唯一网址
+10,Futurepedia,AI,85167+85019,,https://www.futurepedia.io/,微信导航合集明确列出 Futurepedia 官网为 www.futurepedia.io，搜索结果一致
+11,优设AI导航,AI,85167,,https://hao.uisdc.com/ai/,微信导航合集明确列出优设AI导航官网为 hao.uisdc.com/ai/，属优设网旗下 AIGC 导航
+12,未来百科,AI,85167,,https://nav.6aiq.com/,微信 AI 导航合集将未来百科与 Futurepedia 分列，明确其官网为 nav.6aiq.com
+13,AIAGC导航,AI,85167+85019,,,两轮检索未找到 AIAGC 导航的明确官网，站名与已知站点无法唯一匹配
+14,AI工具箱,AI,85167+85019,,,站名属泛化词，多个站点均自称 AI 工具箱，无法唯一定位
+15,AI导航网,AI,85167+85019,,,站名属泛化词，ainav.cn 等多个站点均自称 AI 导航网，无法唯一定位
+16,AI应用导航网站,AI,85167+85019,,,站名属泛化描述词，虽在旧合集有 aigc.wtf 记录，但无法确认当前唯一官方主站
+17,AI网址导航,AI,85167+85019,,,站名属泛化描述词，无唯一官方主站可确认
+18,映技派,AI,85167,,https://www.yjpoo.com/,搜索结果显示 yjpoo.com 关于页自称映技派，成立于 2022 年专注 AI 人工智能导航
+19,AIG123,AI,85167,,https://www.aig123.com/,微信导航合集明确列出 AIG123 官网为 www.aig123.com，官网关于页亦确认
+20,AiToolHunt,AI,85167,,https://www.aitoolhunt.com/,微信 AI 导航合集明确列出 AiToolHunt 官网为 www.aitoolhunt.com，多来源一致
+21,AiNav,AI,85167,,,搜索出现 ainav.tools、aiv123.com、ainav.cn 等多个同名 AINav，无法唯一定位
+22,Hayo AI工具,AI,85167,,https://www.hayo.com/tools,微信导航合集明确列出 Hayo AI工具官网为 www.hayo.com/tools
+23,GptDemo,AI,85167,,https://www.gptdemo.net/,搜索结果显示 gptdemo.net 全站标题为 GptDemo.Net 的 AI 工具收录站
+24,EasyWithAI,AI,85167,,https://easywithai.com/,多个工具目录一致标注 Easy With AI 官网为 easywithai.com
+25,翼图科技AI导航,AI,85167,,,两轮检索未定位翼图科技 AI 导航的官网，出现的翼知图/依图等均为其他公司
+26,AI导航猫,AI,85167,,,搜索出现 ainfo.wiki、h1z1tmc.com、huamaodh.com 等多个冲突候选，无法唯一定位
+27,图钉AI导航,AI,85167,,https://www.tudingai.com/,搜索结果显示 tudingai.com 首页标题即图钉AI导航，并有官方社群说明
+28,SaaS AI Tools,AI,85167,,https://saasaitools.com/,多个来源明确 SaaS AI Tools 官网为 saasaitools.com，站点自称生成式 AI 工具目录
+29,AI Depot,AI,85167,,https://aidepot.co/,微信导航合集明确列出 AI Depot 官网为 aidepot.co，多来源一致
+30,AI智式,AI,85167,,https://aiwaytools.com/,微信 AI 导航合集明确列出 AI智式官网为 aiwaytools.com，搜索结果亦一致
+31,AI大师,AI,85167,,https://www.aidashi.cn/,微信 AI 导航合集明确列出 AI大师官网为 www.aidashi.cn（500+ AI 工具导航）
+32,OpenAI666,AI,85167,,https://openai666.com/,微信 AI 导航合集明确列出 OpenAI666 官网为 openai666.com
+33,工具达人AI导航,AI,85167,,https://toolsdar.com/ai,搜索显示工具达人名下 toolsdar.com/ai 为 AI 工具导航频道，官网关于页确认工具达人身份
+34,潮点AI导航,AI,85167,,https://aichaodian.com/,多个来源明确潮点 AI 工具导航官网为 aichaodian.com
+35,iForAI,AI,85167,,https://iforai.com/,微信导航合集与搜索结果均确认 i For AI 官网为 iforai.com
+36,PMbaobao,产品经理,85167,人人都是产品经理网站旗下导航站，收录产品、运营、交互设计、行业资讯、数据分析、工具与国外优秀网站。,https://www.pmbaobao.com/,微信产品经理导航合集明确列出 PMbaobao 官网为 www.pmbaobao.com
+37,PM265,产品经理,85167,深受中国互联网产品经理喜爱的工具与网址导航站，收录产品经理常用网址、工具、资源与资料。,https://pm265.com/,微信产品经理导航合集明确列出 PM265 官网为 pm265.com，官网关于页确认
+38,PMNAV,产品经理,85167,,http://www.pmnav.com/,微信产品经理 10 大专文明确列出 PMNAV 官网为 www.pmnav.com
+39,云导航_产品经理导航,产品经理,85167,产品经理常用导航站，收录产品资讯、社区、科技媒体、大佬博客、原型、需求管理、可视化、设计灵感等网址。,https://pm.yundh.com/,微信产品经理导航合集明确列出云导航_产品经理导航官网为 pm.yundh.com
+40,imspm超级产品经理,产品经理,85167,,https://dh.imspm.com/,搜索显示 imspm.com 关于页自称 imSpm 超级产品经理，其导航频道为 dh.imspm.com
+41,PM HOME,产品经理,85167,,https://www.peterx.cn/,微信产品经理 10 大专文明确列出 PM HOME（产品经理之家）官网为 www.peterx.cn
+42,PMdaohang,产品经理,85167,,https://hao.pmdaohang.com/,微信产品经理 10 大专文明确列出 PMdaohang 官网为 hao.pmdaohang.com
+43,产品经理视界,产品经理,85167,,http://pm.douyoubuy.cn/,微信产品经理 10 大专文明确列出产品经理视界官网为 pm.douyoubuy.cn
+44,965互联网导航,产品经理,85167,,https://www.965yy.cn/,微信产品经理 10 大专文明确列出 965互联网/运营导航官网为 www.965yy.cn
+45,产品和运营导航,产品经理,85167,,https://hao.yixieshi.com/,微信产品经理 10 大专文明确列出产品和运营导航官网为 hao.yixieshi.com
+46,优设导航,设计,85167,,https://hao.uisdc.com/,微信设计师导航合集明确列出优设导航官网为 hao.uisdc.com
+47,搜图导航,设计,85167,精选国内外设计行业网站，按高清图库、灵感创意、素材、教程、工具、字体、图标等十几类整理。,https://www.91sotu.com/,微信设计师导航合集明确列出搜图导航官网为 www.91sotu.com
+48,Seeseed,设计,85167,,https://www.seeseed.com/,微信设计师导航合集明确列出 Seeseed 官网为 www.seeseed.com
+49,设计狮,设计,85167,设计网址导航，支持网址自定义，收集设计师常用的素材、软件、工具、高清图库与教程。,https://www.998877.com.cn/,微信设计师导航合集明确列出设计狮官网为 www.998877.com.cn
+50,知末寰球导航,设计,85167,,https://news.znztv.com/worldNav,微信设计师导航合集明确列出知末寰球导航官网为 news.znztv.com/worldNav
+51,CND网址导航,设计,85167,,http://wz.cndesign.com/,微信设计师导航合集明确列出 CND网址导航官网为 wz.cndesign.com
+52,界面设计导航,设计,85167,,https://ui.mmkjsh.cn/,微信设计师导航合集明确列出界面设计导航官网为 ui.mmkjsh.cn
+53,16设计师导航,设计,85167,,https://16map.com/,微信设计师导航合集明确列出 16设计师（一流设计师）导航官网为 16map.com
+54,设计导航,设计,85167,,,站名属泛化词，按判定规则留空（旧合集虽列 hao.shejidaren.com，但名称无法唯一对应）
+55,设计师导航,设计,85167,,,站名属泛化词，按判定规则留空（旧合集指向多个站点的设计师导航频道）
+56,电商美工导航,设计,85167,,https://www.meigong8.com/,官网首页标题为美工吧-电商美工导航，与站名一致
+57,千图网设计导航,设计,85167,,https://hao.58pic.com/,页面标题含千图网，确认为千图网官方设计导航首页
+58,包装设计师导航,设计,85167,,https://www.packpack.cn/,官网首页标题为PACKPACK 包装设计师导航，与站名一致
+59,D5室内设计导航,设计,85167,,https://www.d5hang.com/,官网首页标题为D5导航-室内设计师必备网址导航
+60,糖果创意导航,设计,85167,,https://www.qhwx.com/,原域名tgcy.com已变为无关电商站，qhwx.com关于页及栏目页明确为糖果创意导航
+61,创造狮导航,设计,85167,,https://chuangzaoshi.com/,官网首页标题为创造狮 创意工作者导航，与站名一致
+62,灰大设计导航,设计,85167,,https://huisezhizhao.com/,官网首页标题为灰大设计导航，与站名一致
+63,搜图网,设计,85167,,https://sotuw.com/,官网首页标题为搜图网-专业聚合图像搜索引擎
+64,拜拜设计导航,设计,85167,,https://www.88sheji.cn/,官网首页标题为拜拜导航-为设计师而生的设计导航
+65,68Design超级导航,设计,85167,,https://www.68design.net/hao/,68Design旗下超级导航官方页面，标题匹配
+66,设计网站导航,设计,85167,,,名称过于泛化，搜索结果多为不同设计导航站，无法唯一定位官网
+67,UI设计导航,设计,85167,,,名称过于泛化，仅有UI设计师导航网等相近站点，无法确证唯一官网
+68,Slidor PPT设计资源导航,设计,85167,,http://nav.slidor.cn/,官网首页标题为Slidor PPT设计资源导航，与站名一致
+69,图翼设计导航,设计,85167,,https://www.tuyiyi.com/hao/,图翼网官方设计师导航页面，标题匹配
+70,大师兄设计导航,设计,85167,,https://dsxdh.com/design,搜索确证dsxdh.com为大师兄导航且含设计导航板块
+71,设计百宝箱,设计,85167,,http://www.shejibox.cn/,官网首页标题为设计百宝箱，与站名一致
+72,考拉新媒体导航,运营新媒体,85167,收录100+新媒体必备工具与200+干货，涵盖公众号排版、无版权图库、裂变增长、抖音数据分析等。,https://www.kaolamedia.com/,官网首页标题为考拉新媒体导航，与站名一致
+73,广告人的网址导航,运营新媒体,85167,聚合今日热榜、大数据分析、PPT模板、设计导航、营销策略大全的网址导航。,http://www.addog.vip/,官网首页标题为addog.vip 广告人的网址导航，与站名一致
+74,新媒派,运营新媒体,85167,,https://pidoutv.com/,官网首页标题为新媒派，与站名一致
+75,潮运营导航,运营新媒体,85167,,https://www.chaoyunying.com/,官网首页标题为潮运营导航，与站名一致
+76,自媒体家园,运营新媒体,85167,,https://www.zmthome.com/,官网首页标题为自媒体家园，与站名一致
+77,自媒体导航,运营新媒体,85167,,,名称过于泛化，多个不同站点均以此命名，无法唯一定位官网
+78,深度新媒体导航,运营新媒体,85167,,,仅找到深度导航等综合导航站，未确证该站官网
+79,黑马自媒体导航,运营新媒体,85167,,https://www.hmwww.cn/,官网首页标题为黑马自媒体导航，与站名一致
+80,运营笔记导航,运营新媒体,85167,,,仅找到第三方收录页，官网yunyingbiji.cn无法访问确证
+81,新榜新媒体导航,运营新媒体,85167,,https://nav.newrank.cn/,官网首页标题为新榜 新媒体导航，与站名一致
+82,艾科自媒体导航,运营新媒体,85167,,,仅找到ispeak360.cn的SEO查询页，官网未确证且域名疑似过期
+83,5号机场,运营新媒体,85167,,https://5jichang.cn/,官网首页标题为5号机场-互联网广告资源共享平台
+84,莫凡电商运营导航,运营新媒体,85167,收录运营常用工具与优质资源，集网址、云导航、资源、资讯、热榜、问答于一体的电商运营导航。,,morefun.cc无法访问，搜到的morefun.me为电商服务公司非该导航
+85,媒矿库自媒体导航,运营新媒体,85167,,,仅第三方收录页提及nav.meikuangku.cn，官网首页未确证
+86,媒帮派导航,运营新媒体,85167,,https://123.meibp.com/,官网首页标题为优秀新媒体导航-媒帮派，与站名一致
+87,电商运营导航,运营新媒体,85167,,https://www.coonav.com/,官网首页标题为COONAV电商运营导航，与站名一致
+88,EIMM运营导航,运营新媒体,85167,,https://www.eimm.cn/,官网首页标题为EIMM运营导航，与站名一致
+89,聚煊自媒体导航,运营新媒体,85167,,,仅第三方页面提及juxuan.pro，官网首页无法访问确证
+90,易媒新媒体导航,运营新媒体,85167,,,仅找到易媒助手站内导航页，非该独立导航官网
+91,运营喵导航,运营新媒体,85167,,,搜到的yymiao.cn为运营学习平台，非专门导航官网，未确证
+92,蜗牛派运营导航,运营新媒体,85167,,,未检索到可确证的官网
+93,互动酷运营导航,运营新媒体,85167,,,未检索到可确证的官网
+94,自媒体580,运营新媒体,85167,,,未检索到可确证的官网
+95,自媒体维基,运营新媒体,85167,,,未检索到可确证的官网
+96,程序员宝盒,技术编程,85167,,https://baoboxs.com/,官网首页标题为程序员宝盒-开发者常用导航大全，与站名一致
+97,程序员盒子,技术编程,85167,面向初学者的编程工具资源社区，提供在线工具、技术博文、开发API接口与学习资料。,https://www.coderutil.com/,官网首页标题为程序员盒子coderutil编程导航，与站名一致
+98,程序员521,技术编程,85167,,https://www.cxy521.com/,CXY521程序员我爱你官方程序员导航，canonical指向该域名
+99,Web前端导航,技术编程,85167,腾讯Web前端团队 Alloy Team 的前端导航资源。,,名称泛化，官网alloyteam.com/nav无法访问确证
+100,前站导航,技术编程,85167,,http://www.frontendjs.com/,官网首页标题为前站导航-前端网前端社区，与站名一致
+101,前端导航,技术编程,85167,,,名称过于泛化，多个站点均以前端导航为名，无法唯一定位
+102,程序员导航,技术编程,85167,,,名称过于泛化，存在多个候选站点，无法唯一定位
+103,渗透师导航,技术编程,85167,,https://www.shentoushi.top/,官网首页标题为渗透师 网络安全从业者安全导航，与站名一致
+104,笨鸟编程导航,技术编程,85167,,https://www.j301.cn/,官网首页标题为笨鸟编程导航，与站名一致
+105,ZDZN开发者导航,技术编程,85167,,https://www.zdzn.net/,官网标题为ZDZN-专业开发者导航，与站名一致
+106,站长导航,技术编程,85167,,,官网zznav.net无法访问确证，仅合集线索
+107,开发者导航,技术编程,85167,,https://www.codernav.com/,开发者导航网codernav.com多处搜索结果确证
+108,前端网址导航,技术编程,85167,,,名称过于泛化，仅找到聚合站页面，无法唯一定位
+109,小呆前端导航,技术编程,85167,,https://webjike.com/web.html,小呆导航官方前端版页面，webjike.com确认为小呆导航官网
+110,IT大哥导航,技术编程,85167,,,未检索到该站官网，itdog.cn为测速工具非该导航
+111,程序员客栈导航,技术编程,85167,,,仅找到程序员客栈自由工作平台proginn.com，未能确证名为“程序员客栈导航”的导航站官网
+112,OSLAW尽调,法律,85167,案牍AutoDocs团队运营的法律开源社区（Open Source Law），提供法律开源平台与自动化工具。,https://www.oslaw.cn/,官网首页标题为OSLAW，含“案牍尽调”功能，与站名一致
+113,聚法导航,法律,85167,,https://www.jufadh.com/,官网首页标题为“聚法导航-专为法律人定制的工具箱”，与站名一致
+114,法律人的常用网站,法律,85167,幂律旗下汇集法律人常用网址的导航站。,https://hao.solegal.cn/,官网首页标题为“法律人的常用网站”，与站名完全一致
+115,云导航_法律人导航,法律,85167,法律人常用网址导航，收录法律法规、案例、文书、合同范本、知识产权、主体信息、政府机构等。,https://law.yundh.com/,云导航(yundh.com)旗下法律人导航子站，权威导航合集亦标注此网址
+116,法律时代导航,法律,85167,,https://yesen.cn/,官网首页标题为“法律时代·导航”，与站名一致
+117,律师导航网,法律,85167,,http://www.daluu.net/,多个来源标明大律科技旗下“律师导航网”官方网址为daluu.net
+118,法老大 法律人的工具箱,法律,85167,,http://falaoda.com/,官网首页标题为“法老大 法律人的工具箱”，与站名一致
+119,法林导航,法律,85167,,https://falin.top/,官网首页标题为“法林导航-Falin-Navi”，与站名一致
+120,法总荟法律导航,法律,85167,,https://www.fawu.cc/,法总荟官方公众号标明“法律导航:www.fawu.cc”，为其法律导航站
+121,法律导航网,法律,85167,,https://www.fldhw.cn/,官网首页标题为“法律导航网”，与站名一致
+122,法律网站导航,法律,85167,,http://www.chenlv.net/,官网首页标题为“法律网站导航|陈律说”，与站名一致
+123,雪球财经导航,财经,85167,雪球推出的财经网址导航，覆盖证券资讯、报刊杂志、新媒体、投资社区、宏观与行业数据工具。,https://xueqiu.com/dh,雪球官方推出的财经网址导航页，权威导航合集标注此网址
+124,凤凰网财经导航,财经,85167,凤凰网收集的财经网址导航。,https://finance.ifeng.com/partners.shtml,凤凰网财经频道官方的财经网址导航页
+125,AooGu股票财经导航,财经,85167,,https://aoogu.com/,官网标题为“AooGu|价值投资者的股票财经网址导航”，与站名一致
+126,全球权威财经网站导航,财经,85167,面向专业交易者的国内外财经网站导航，覆盖股票、证券、基金、理财、外汇、期货、信用卡等。,http://www.infointime.cn/daohang.htm,官网标题即“全球权威财经网站导航”，与站名一致
+127,UpSort财经导航,财经,85167,,https://upsort.com/dh,UpSort(有为财经)官方财经导航页，导航合集与第三方收录均标注此网址
+128,桥木云金融导航,财经,85167,,http://qiaomuyun.cn/,官网标题为“桥木云金融导航”，导航合集与收录站均标注此域名
+129,123财经导航,财经,85167,,https://www.00123.com/,官网首页标题为“123财经导航”，与站名一致
+130,理财顾问必备导航,财经,85167,,https://lgzj.clearclean.com.cn/,官网即“理财顾问必备导航网站”，权威导航合集标注此网址
+131,汇经网,财经,85167,,http://www.fxjing.com/,官网标题为“汇经网—宝藏级财经网址导航”，与站名一致
+132,云掌财经导航,财经,85167,,http://hao.123.com.cn/,云掌财经官方网址导航页，权威导航合集标注此网址
+133,金融汇 金融网址导航,财经,85167,,https://www.capitalmarket.cn/,官网首页标题为“金融网址导航-互联网金融观察·金融汇”，与站名一致
+134,亚马逊卖家网址导航,电商跨境,85167,AMZ123 亚马逊导航，服务中国跨境电商从业者的综合平台，提供跨境资讯、干货、工具、数据与服务。,https://www.amz123.com/,AMZ123亚马逊导航官网，权威电商导航合集将其列为“亚马逊卖家网址导航”
+135,234跨境导航,电商跨境,85167,,https://www.234.cn/,官网标题为“234跨境导航”，与站名一致
+136,M123跨境工具导航,电商跨境,85167,,https://www.m123.com/,官网首页标题为“M123跨境工具导航”，与站名一致
+137,DNY123东南亚跨境导航,电商跨境,85167,,https://www.dny123.com/,官网为专注东南亚跨境的DNY123导航，权威导航合集标注此域名
+138,出海365导航,电商跨境,85167,,https://www.cifnews.com/links/navigation,雨果网旗下的出海365导航官方页面，权威导航合集标注此网址
+139,AMZ580亚马逊导航,电商跨境,85167,,,仅在第三方收录页见到名称介绍，未找到可确证的AMZ580官网域名
+140,TKEVO跨境导航,电商跨境,85167,,https://www.tkevo.com/,官网自称“TKEVO跨境导航/运营导航”，与站名一致
+141,小青蛙跨境导航,电商跨境,85167,,http://hao.lifrog.com/,官网是小青蛙(lifrog)跨境网址导航，权威导航合集标注此网址
+142,超享淘网,电商跨境,85167,,https://www.chaoxiangtao.com/,官网首页标题为“超享淘网”，与站名一致
+143,TIK128海外运营导航,电商跨境,85167,,https://tik128.com/,官网tik128.com为TikTok运营网址导航，多个来源一致标注
+144,跨境盒子,电商跨境,85167,,https://box.adsfancy.com/,官网即“跨境盒子”跨境电商导航平台，权威导航合集标注此网址
+145,淘宝客导航,电商跨境,85167,,https://www.taokenav.com/,官网为淘客软件工具导航站，权威导航合集标注此域名
+146,电商导航 快导航网,电商跨境,85167,,https://hifast.cn/favorites/dianshangyunying,快导航网(hifast.cn)官方电商类导航页，标题为“电商运营 快导航网”
+147,卖家之家TikTok导航站,电商跨境,85167,,https://tk518.mjzj.com/,卖家之家官方文章标明其TikTok导航站网址为tk518.mjzj.com
+148,518大卖家网址导航,电商跨境,85167,,https://518dmj.com/,官网首页标题为“518大卖家网址导航”，与站名一致
+149,佰寻跨境,电商跨境,85167,,https://www.baixun.net/,收录站标明佰寻跨境官网为baixun.net，站点实际存在且为跨境服务平台
+150,DIY10跨境卖家导航,电商跨境,85167,,http://www.diy10.com/,官网为“DIY10亚马逊卖家网址导航”，权威导航合集标注此域名
+151,跨境123导航,电商跨境,85167,,https://www.kj123.cn/,官网首页标题为“跨境123导航(KJ123.CN)”，与站名一致
+152,卖家导航123,电商跨境,85167,,,未找到名为“卖家导航123”的独立官网，结果均指向AMZ123或M123，无法唯一定位
+153,电商目录amz亚马逊导航,电商跨境,85167,,http://www.dianshangmulu.com/,官网首页标题为“电商目录amz亚马逊导航站”，与站名一致
+154,DLZ123独立站导航,电商跨境,85167,,https://www.dlz123.cn/,官网为DLZ123跨境独立站导航，权威导航合集标注此域名
+155,350卖家导航,电商跨境,85167,,http://maijia350.com/,官网为“卖家350导航”电商网址导航站，标题与站名高度匹配
+156,AMZDH亚马逊导航,电商跨境,85167,,https://amzdh.com/,官网即“AMZDH亚马逊导航”，权威导航合集标注此域名
+157,大木虫学术导航,学术,85167,涵盖Google学术入口、文献下载入口、科研工具、专利标准、基金申请、期刊信息的科研导航。,http://www.4243.net/,官网4243.net为大木虫学术导航，权威导航合集与多个来源一致标注
+158,谷粉学术,学术,85167,,https://www.gufen.net/,官网首页标题为“谷粉学术”，与站名一致
+159,学术网址导航,学术,85167,,http://start.jisuiketang.com/cn/index.html,官网即学术网址导航站，权威学术导航合集标注此网址
+160,CNS学术导航,学术,85167,,https://cnspub.com/,官网首页标题为“CNS学术导航|科研从这里开始”，与站名一致
+161,格桑花学术导航网,学术,85167,,http://www.20009.net/,官网20009.net为格桑花学术导航网，权威学术导航合集标注此域名
+162,深度学术导航,学术,85167,,https://www.deepdh.com/learning,官网页面标题为“深度学术导航”，权威学术导航合集标注此网址
+163,学术导航 快导航网,学术,85167,,https://www.hifast.cn/xueshu,快导航网(hifast.cn)官方学术导航页，权威学术导航合集标注此网址
+164,爱学术导航,学术,85167,面向科研人员的科研与学术资源导航平台，提供科研网站导航与网址库。,https://www.ixsdh.com/,官网首页标题为“爱学术导航”，与站名一致
+165,大木虫考研导航,学术,85167,,http://www.8006.net/,官网8006.net为“大木虫考研导航网”，权威学术导航合集标注此域名
+166,科研网址导航,学术,85167,,,搜索结果只有科研导航(nav.research.top)及高校图书馆科研资源页，无与站名精确对应的官方主站，站名泛化无法唯一定位。
+167,学术搜索,学术,85167,,,泛化关键词，结果指向百度学术、CNKI学术搜索、国家学术搜索等多个不同平台，无法唯一定位官网。
+168,360导航,综合导航,85167,,https://hao.360.com,"官网首页直接命中，标题为“360导航_一个主页,整个世界”，页脚为360官方备案信息。"
+169,Hao123,综合导航,85167,,https://www.hao123.com,官网首页直接命中，标题为“hao123_上网从这里开始”。
+170,打假导航,综合导航,85167,面向打假人、执法者、进货人与消费者的查询导航，直通官方数据库核验商标、证书、编号、认证信息。,,泛化关键词，结果为辟谣网、全国打假网、知识产权打假网等多个不同站点，无法唯一定位。
+171,大数据导航,综合导航,85167,,https://hao.199it.com,官网首页直接命中，标题即“大数据导航”，为199IT旗下大数据导航站。
+172,番喜导航,综合导航,85167,高效便捷办公导航，收藏网址、链接直达、即用即走。,https://www.fxsh.com,官网首页直接命中，多个来源一致确认fxsh.com为番喜导航官网。
+173,学吧导航,综合导航,85167,,https://www.xue8nav.com,官网首页直接命中，官网公告声明xue8nav.com为学吧导航唯一官方网站。
+174,沈工导航 工业自动化专业导航,综合导航,85167,面向工业自动化、电气、工业互联网、智能工厂、数字工厂从业者的技术产品与服务导航。,,搜索结果均为第三方导航收录与介绍页，官网gyzdh123.com未见首页直接命中，按规则留空。
+175,简视频创作导航,综合导航,85167,,https://www.aewz.com,官网首页及关于页直接命中，标题为“简视频-致力打造好用的视频创作导航”。
+176,阿酷导航,综合导航,85167,,https://www.a.cool,官网首页与关于页直接命中，明确www.a.cool为阿酷导航官方站。
+177,混剪侠 剪辑师导航,综合导航,85167,,,搜索结果均为第三方收录页，混剪侠官网首页未被直接检索到，按规则留空。
+178,快导航网,综合导航,85167,,https://hifast.cn,"官网首页直接命中，标题为“快导航网-站在前方,为你导航”。"
+179,外语导航,综合导航,85167,,,泛化关键词，结果为高校外语学习资源汇总页，无“外语导航”官方主站。
+180,鸭先知导航,综合导航,85167,,https://www.yxzhi.com/,官网首页直接命中，标题为“鸭先知 - 专注分享优质软件应用、技术教程等资源”。
+181,图欧学习资源导航,综合导航,85167,,https://tuostudy.upnb.top/,官网首页直接命中，站长公开发文确认tuostudy.upnb.top为图欧学习资源导航站。
+182,办公人导航,综合导航,85167,分享优质网站与软件资源的办公生活导航，帮助节省时间、提高效率。,https://www.bgrdh.com/,官网首页及关于本站页直接命中，标题为“办公人导航-实用的办公生活导航网站”。
+183,深度导航,综合导航,85167,,https://www.deepdh.com/,官网分类页(deepdh.com/favorites)直接命中，多个来源确认deepdh.com为深度导航官网。
+184,天天导航,综合导航,85167,,,检索到的ttdbh.com显示“站点已暂停”，其余为无关软件或青年驿站结果，已下线无法确证。
+185,学习导航 快导航网,综合导航,85167,,https://hifast.cn/,该站为快导航网旗下学习导航栏目，其官方主站为hifast.cn。
+186,元宇宙导航 快导航网,综合导航,85167,,https://hifast.cn/,官网栏目页hifast.cn/favorites/yuanyuzhou直接命中，官方主站为hifast.cn。
+187,龙轩导航,综合导航,85167,,http://www.ilxdh.com,官网首页直接命中，标题为“龙轩导航-做个有用的导航”。
+188,996导航,综合导航,85167,,,存在996nav.com（996设计师导航）与996dh.cn两个不同站点，站名泛化无法唯一定位。
+189,终极导航,综合导航,85167,,https://zjnav.com/,官网页直接命中，友链页明确标注“本站链接:https://zjnav.com”。
+190,驿站常用网址,综合导航,85167,,,泛化关键词，结果为各地青年驿站信息页，无对应的官方主站。
+191,笔点,综合导航,85167,,https://www.bidianer.com/,官网首页直接命中，标题为“笔点 - 用心做简洁、可自定义的网址导航”。
+192,碳导航,综合导航,85167,,,泛化关键词，结果为中国碳中和技术平台、双碳服务平台等，无“碳导航”官方主站。
+193,职场办公导航,综合导航,85167,,,官网zcbgdh.com仅见于第三方收录页且无首页命中，zcrdh.com为“职场人导航”，无法确证。
+194,Edui123,综合导航,85167,,https://edui123.com/,官网首页直接命中，标题为“一对·Edui123 教学工具导航 让教学简单一点点”。
+195,造价行业网址大全,综合导航,85167,,,泛化关键词，结果为建设工程造价信息网及造价网址文章，无同名官方主站。
+196,英语网址导航,综合导航,85167,,,泛化关键词，结果为各类英语学习资源页，无对应的官方主站。
+197,书法迷导航,综合导航,85167,,http://hao.shufami.com/,官网首页直接命中，标题为“书法迷导航_书法字体设计查询导航”。
+198,Site114网站导航,综合导航,85167,,,搜索结果均为第三方收录介绍页，官网site114.cn未见首页直接命中，按规则留空。
+199,师恩教育导航,综合导航,85167,,,结果指向幼儿教育品牌师恩教育(shien-edu.com)，并非导航站，与站名不匹配。
+200,看国外网站大全,综合导航,85167,,https://www.kanguowai.com/,官网首页及关于我们页直接命中，确认kanguowai.com为看国外网址导航官方站。
+201,银行导航 银行家园网,综合导航,85167,,,泛化关键词，结果为各银行官网与站点导航页，无对应的官方主站。
+202,奇心导航,综合导航,85167,,https://nav.qixinpro.com/,"官网首页直接命中，标题为“奇心导航,最懂你的导航网站”。"
+203,苦心ios导航,综合导航,85167,,https://93665.xin/,微信公众号文章及官方资讯子域xkj.93665.xin等多来源一致确认93665.xin为苦心iOS导航官网。
+204,全球海关网站,综合导航,85167,,,泛化关键词，结果为各国海关网址汇总文章，无对应的官方主站。
+205,SBKKO导航,综合导航,85167,,https://nav.sbkko.com/,官网首页与关于我们页直接命中，确认nav.sbkko.com为SBKKO导航官方站。
+206,肥肥猫导航,综合导航,85167,,,仅在第三方文章中提及该名称，无官网首页命中，无法唯一定位。
+207,呆呆蟹导航,综合导航,85167,,,结果指向呆呆豆、呆呆导航(daidaijx.cn)等其它站点，无“呆呆蟹导航”官方主站。
+208,COOL全能导航,综合导航,85167,,https://nav.cocotoolset.cn/,"官网多个栏目页直接命中，slogan为“酷导航,全能王”，确认其为COOL全能导航官方站。"
+209,AI云导航,AI,85019,,,泛化关键词，yundh.com为“云导航”而非“AI云导航”，无法唯一定位官网。
+210,飞猪AI导航,AI,85019,,https://feizhuke.com/,官网首页直接命中，标题为“非猪ai导航”（原飞猪ai导航），多来源确认feizhuke.com。
+211,2345AI导航,AI,85019,,https://ai.2345.com/,官网首页直接命中，标题为“2345AI导航”，系2345官方AI导航主站。
+212,ChatGPT官网,AI,85019,,https://chatgpt.com/,OpenAI官方ChatGPT首页，帮助中心与多来源均确认chatgpt.com为网页版官方地址。
+213,文心一言,AI,85019,,https://yiyan.baidu.com/,官网首页直接命中，标题为“百度文心助手”，百度官方新闻明确yiyan.baidu.com为文心一言官网。
+214,文心一格,AI,85019,,https://yige.baidu.com/,百度AI开放平台等官方来源多处明确yige.baidu.com为文心一格官网。
+215,GPT4,AI,85019,,https://openai.com/index/gpt-4-research/,OpenAI官方GPT-4研究介绍页直接命中，确认该域名为GPT-4官方页面。
+216,Bard,AI,85019,,https://gemini.google.com/,Google官方说明Bard已更名为Gemini，bard.google.com跳转至gemini.google.com，为其现行官方地址。
+217,Claude,AI,85019,,https://claude.ai/,Anthropic官方Claude页面直接命中，帮助中心确认claude.ai为网页版官方地址。
+218,Grok,AI,85019,,https://grok.com/,xAI官方文档明确Grok网页端为grok.com，x.ai为xAI官方主站。
+219,免费ChatGPT,AI,85019,,,泛化关键词，无“免费ChatGPT”独立官网；chatgpt.com为ChatGPT官网但并非该名称对应站点。
+220,AI对话鸭,AI,85019,,,结果指向DuckChat、Dady AI、答鸭AI等其它产品，无“AI对话鸭”官方主站，无法唯一定位。
+221,ChatAlls,AI,85019,,,仅找到第三方导航站收录页，站名泛化且 chatall.ai 为另一产品，未确证官网首页
+222,字节豆包,AI,85019,,https://www.doubao.com/,官网首页标题为“豆包 - 字节跳动旗下 AI 智能助手”
+223,百度AI伙伴,AI,85019,,https://chat.baidu.com/,百度官方开发者文章及百科均指向 chat.baidu.com，产品现更名文心助手
+224,百川大模型,AI,85019,,https://www.baichuan-ai.com/,官网首页与用户协议确认百川大模型由百川智能运营
+225,讯飞星火大模型,AI,85019,,https://xinghuo.xfyun.cn/,官网隐私政策明确星火网站域名 xinghuo.xfyun.cn
+226,阿里通义,AI,85019,,https://tongyi.aliyun.com/,阿里云通义实验室官方站点，含通义千问 Qwen 系列
+227,智谱清言,AI,85019,,https://chatglm.cn/,官方隐私政策明确智谱清言网站域名 chatglm.cn
+228,昆仑天工,AI,85019,,https://www.tiangong.cn/,天工 AI 官方站点，官方文章指向 tiangong.cn
+229,360智脑,AI,85019,,https://ai.360.com/,360 官方智脑大模型主站，标题“360智脑大模型全景”
+230,Poe,AI,85019,,https://poe.com/,Quora 官方商业文章明确 Poe 网页版为 poe.com
+231,PI,AI,85019,,https://pi.ai/,"官方首页标题“Pi, your personal AI”，Inflection AI 出品"
+232,Character.AI,AI,85019,,https://character.ai/,官方博客确认 character.ai 为主域名
+233,Forefront,AI,85019,,https://forefront.ai/,Forefront AI 官方首页
+234,Jasper,AI,85019,,https://www.jasper.ai/,Jasper 官方首页，标题与站名一致
+235,小悟空,AI,85019,,https://wukong.com/,字节跳动小悟空官方首页，标题与站名一致
+236,小鱼AI写作,AI,85019,,https://www.xiaoyuxiezuo.com/,官网首页标题与站名一致，下载站亦标注此官网地址
+237,秘塔写作猫,AI,85019,,https://xiezuocat.com/,多个来源一致确认为秘塔写作猫官网
+238,火山写作,AI,85019,,https://www.writingo.net/,字节火山写作官方文章标注官网 writingo.net
+239,Notion AI,AI,85019,,https://www.notion.so/,Notion 官方站点，AI 为其内置的官方功能
+240,万彩AI,AI,85019,,https://ai.kezhan365.com/,万彩 AI 用户服务协议明确官网为 ai.kezhan365.com
+241,爱改写,AI,85019,,https://www.aigaixie.com/,官方服务条款明确运营爱改写 www.aigaixie.com
+242,DeepL Write,AI,85019,,https://www.deepl.com/write,DeepL 官方博客指向 DeepL.com/write 写作工具页
+243,笔灵AI,AI,85019,,https://ibiling.cn/,官网首页标题“笔灵AI写作”，官方公众号标注 ibiling.cn
+244,copy.ai,AI,85019,,https://www.copy.ai/,Copy.ai 官方站点，多个来源标注官网 copy.ai
+245,有道写作,AI,85019,,https://write.youdao.com/,有道写作官网，网易有道出品，多个来源标注此地址
+246,腾讯Effidit,AI,85019,,https://effidit.qq.com/,腾讯 AI Lab 官方文章给出体验网址 effidit.qq.com
+247,星火内容运营大师,AI,85019,,https://turbodesk.xfyun.cn/,讯飞官方产品页，现已更名讯飞绘文，官网 turbodesk.xfyun.cn
+248,度加创作工具,AI,85019,,https://aigc.baidu.com/,官网首页标题“度加创作工具-百度官方出品”
+249,创作王,AI,85019,,,仅找到导航站收录页指向 aiapp.cc，且与其他“创作王”软件混淆，未确证官网
+250,Giiso智搜,AI,85019,,https://www.giiso.com/,Giiso/智搜官网，深圳市智搜信息技术有限公司出品
+251,讯飞智检,AI,85019,,https://zj.xfyun.cn/,讯飞智检官网，科大讯飞开放平台旗下产品
+252,火龙果写作,AI,85019,,https://www.mypitaya.com/,官网首页，官方文章标注火龙果官网 mypitaya.com
+253,剪映,AI,85019,,https://www.capcut.cn/,剪映中国官网，页面标题“剪映官网”
+254,万兴喵影,AI,85019,,https://miao.wondershare.cn/,万兴科技旗下万兴喵影官方首页
+255,腾讯智影,AI,85019,,https://zenvideo.qq.com/,腾讯云官方文章明确智影官网 zenvideo.qq.com
+256,万兴播爆,AI,85019,,https://virbo.wondershare.cn/,万兴科技官方文章标注万兴播爆官网 virbo.wondershare.cn
+257,一帧秒创,AI,85019,,https://aigc.yizhentv.com/,官方声明唯一官网 aigc.yizhentv.com，新壹科技出品
+258,即创,AI,85019,,https://aic.oceanengine.com/,即创平台服务协议明确官网 aic.oceanengine.com，字节巨量引擎旗下
+259,Runway,AI,85019,,https://runway.com/,Runway 官方首页标题“Runway AI Image and Video Generator”
+260,D-ID,AI,85019,,https://www.d-id.com/,官方首页标题含 D-ID，产品介绍与站名一致
+261,快剪辑,AI,85019,,https://www.kuaijianji.com/,快剪辑官网，360 旗下，官方文章标注此地址
+262,Wonder Studio,AI,85019,,https://wonderdynamics.com/wonderstudio,官方页面注明原 Wonder Studio 现为 Autodesk Flow Studio
+263,Pika,AI,85019,,https://pika.art/,Pika 官方首页，标题“AI Creative Tools Built for Creatives”
+264,Artflow,AI,85019,,https://artflow.ai/,多个来源一致确认 Artflow AI 官网入口为 artflow.ai
+265,万彩微影,AI,85019,,https://www.animiz.cn/microvideo/,万彩微影官方页面，广州万彩信息技术出品
+266,绘影字幕,AI,85019,,https://zeemo.ai/,绘影字幕（Zeemo）官方主站，站内大量绘影字幕中文页面，另有国内域名 huiyingzimu.com
+267,Gencraft,AI,85019,,https://gencraft.com/,官方条款确认网站 www.gencraft.com
+268,Synthesys,AI,85019,,https://synthesys.io/,Synthesys 官方首页，标题与站名一致
+269,Cutout.Pro,AI,85019,,https://www.cutout.pro/,Cutout.pro 官方首页，标题与站名一致
+270,Colossyan,AI,85019,,https://www.colossyan.com/,Colossyan 官方首页，标题与站名一致
+271,AVCLabs,AI,85019,,https://www.avclabs.com/,AVCLabs 官方首页，标题“AVCLabs AI”
+272,Elai.io,AI,85019,,https://elai.io/,Elai.io 官方首页，标题与站名一致
+273,GitHub Copilot,AI,85019,,https://github.com/features/copilot,GitHub 官方 Copilot 产品页
+274,cursor,AI,85019,,https://cursor.com/,Cursor 官方首页
+275,Tabnine,AI,85019,,https://www.tabnine.com/,Tabnine 官方首页，标题与站名一致
+276,v0.dev,AI,85019,,https://v0.dev/,搜索结果首位为 v0 by Vercel 官方站点 v0.dev，首页与文档域名一致。
+277,MarsX,AI,85019,,https://marsx.dev/,marsx.dev 首页为 AI 开发平台 MarsX（Code+No-Code+AI+Micro-Apps）官方站；同名元宇宙社交站非此类工具。
+278,Fronty,AI,85019,,https://fronty.com/,fronty.com 为 Fronty 图片转代码/AI 建站工具官方首页，功能页与文档同域。
+279,Locofy,AI,85019,,https://www.locofy.ai/,locofy.ai 首页为 Locofy 设计转代码工具官方主站。
+280,Deco,AI,85019,,https://deco.cx/,多篇资料将 deco.cx 列为 Deco（Web 前端集成/设计转代码平台）官网，与同批 AI 建站工具定位一致。
+281,Imgcook,AI,85019,,https://imgcook.com/,imgcook.com 为阿里图像大厨设计稿生成代码平台官方首页，含文档与插件下载。
+282,Quest AI,AI,85019,,https://www.quest.ai/,多家站点及官方 Figma/XD 插件 manifest 均标注官网 quest.ai，为设计稿转 React 代码工具；抓取时临时 503 但并非下线。
+283,CodeGeeX,AI,85019,,https://codegeex.cn/,codegeex.cn 为智谱 CodeGeeX 智能编程助手官方首页，页面内自称 www.codegeex.cn。
+284,AskCodi,AI,85019,,https://www.askcodi.com/,askcodi.com 为 AskCodi AI 编程助手官方首页。
+285,CodeArts Snap,AI,85019,,,华为云旗下产品（已更名 CodeArts 盘古助手），仅有 support.huaweicloud.com 文档页，无独立官方主站首页。
+286,iFlyCode,AI,85019,,https://iflycode.xfyun.cn/,多个来源均指明科大讯飞 iFlyCode 智能编程助手官网为 iflycode.xfyun.cn。
+287,CodeFuse,AI,85019,,https://codefuse.ai/,codefuse.ai 为蚂蚁 CodeFuse 代码大模型官方开源站，官网与文档同域。
+288,Comate,AI,85019,,https://comate.baidu.com/,comate.baidu.com 为百度文心快码（Baidu Comate）官方首页。
+289,通义灵码,AI,85019,,https://lingma.aliyun.com/,lingma.aliyun.com 为阿里云通义灵码智能编码助手官方首页。
+290,ChatDev,AI,85019,,https://chatdev.ai/,chatdev.ai 为 OpenBMB ChatDev 虚拟软件公司项目官方站，页面直链其 GitHub 仓库。
+291,百度翻译,AI,85019,,https://fanyi.baidu.com/,fanyi.baidu.com 为百度翻译官方站点，首页标注百度翻译官网。
+292,DeepL翻译,AI,85019,,https://www.deepl.com/,deepl.com 为 DeepL 官方语言 AI 翻译平台首页，含中文版 /zh。
+293,象寄翻译,AI,85019,,https://www.xiangjifanyi.com/,xiangjifanyi.com 为象寄翻译官方站，关于我们页载明苏州象寄科技。
+294,Google翻译,AI,85019,,https://translate.google.com/,搜索结果均为 translate.google.* 谷歌官方域名，其规范主站为 translate.google.com。
+295,必应翻译,AI,85019,,https://www.bing.com/translator,微软官方文档指明 Bing 翻译入口为 www.bing.com/translator，并有官方 translator.bing.com。
+296,有道翻译,AI,85019,,https://fanyi.youdao.com/,fanyi.youdao.com 为网易有道翻译官方在线站点，其余相似域名为第三方仿站。
+297,火山翻译,AI,85019,,https://translate.volcengine.com/,火山引擎官方文档多处指明火山翻译官网为 translate.volcengine.com。
+298,搜狗翻译,AI,85019,,https://fanyi.sogou.com/,fanyi.sogou.com 为搜狗翻译官方首页，标注贴身智能翻译专家。
+299,网易见外,AI,85019,,https://sight.youdao.com/,sight.youdao.com 为网易见外 AI 智能语音转写听翻平台官方首页。
+300,阿里翻译,AI,85019,,https://alynx.alifanyi.com/,alifanyi.com 为阿里翻译官方域名，ALYNX 在线翻译平台为其官方翻译站点。
+301,腾讯翻译君,AI,85019,,https://fanyi.qq.com/,fanyi.qq.com 为腾讯翻译君在线翻译官方首页，另有 translator.qq.com 产品介绍页。
+302,腾讯交互翻译,AI,85019,,https://transmart.qq.com/,transmart.qq.com 为腾讯交互翻译 TranSmart 官方站，含中文介绍页。
+303,讯飞智能翻译,AI,85019,,https://www.iflytranslate.com/,iflytranslate.com 为讯飞翻译官方一站式平台首页；fanyi.xfyun.cn 为同厂在线翻译页。
+304,爱词霸,AI,85019,,https://www.iciba.com/,iciba.com 为爱词霸/金山词霸官方在线词典翻译首页。
+305,金山快译,AI,85019,,,该软件已被金山停止维护，搜索结果仅有第三方下载站与早年新闻页，无有效官方主站。
+306,彩云小译,AI,85019,,https://fanyi.caiyunapp.com/,官方公众号与文档均指明彩云小译 Web 官网为 fanyi.caiyunapp.com。
+307,一键抠图,AI,85019,,https://www.yijiankoutu.com/,yijiankoutu.com 为一键抠图在线抠图换背景工具官方首页。
+308,remove.bg中文,AI,85019,,https://www.remove.bg/zh,www.remove.bg/zh 为 remove.bg 官方中文页；官方公告其业务正迁移至 Canva。
+309,清图,AI,85019,,https://qingtu.cn/,多个工具导航与介绍页一致标明清图官网为 qingtu.cn。
+310,BgEraser,AI,85019,,https://bgeraser.com/,bgeraser.com 为 BgEraser AI 批量去背景工具官方首页，含中文版 cn.bgeraser.com。
+311,稿定抠图,AI,85019,,https://koutu.gaoding.com/,koutu.gaoding.com 为稿定设计旗下稿定抠图官方页面。
+312,PhotoRoom,AI,85019,,https://www.photoroom.com/,photoroom.com 为 Photoroom AI 图片编辑/去背景工具官方首页。
+313,PicWish,AI,85019,,https://picwish.com/,picwish.com 为 PicWish AI 图片编辑与抠图工具官方首页。
+314,BGremover,AI,85019,,https://bgremover.com/,bgremover.com 为 BGRemover 免费 AI 去背景工具官方首页，含中文版。
+315,Cutout.Pro抠图,AI,85019,,https://www.cutout.pro/,cutout.pro 为 Cutout.Pro AI 图片编辑与抠图平台官方首页，含 zh-cn 中文版。
+316,Slazzer,AI,85019,,https://www.slazzer.com/,多篇资料与导航一致标注 Slazzer 官网为 slazzer.com。
+317,Background Remover,AI,85019,,,名称过于泛化，搜索结果指向多个不同厂商的去背景工具页，无法唯一定位官方主站。
+318,顽兔抠图,AI,85019,,https://d.design/toolbox/cutout,近期资料指明顽兔抠图已迁入阿里堆友平台，官方入口为 d.design/toolbox/cutout（旧址 alidesign.taobao.com）。
+319,GoProd,AI,85019,,https://icons8.com/goprod,多个来源指明 GoProd 由 Icons8 推出，官方页为 icons8.com/goprod。
+320,BgSub,AI,85019,,https://bgsub.com/,bgsub.com 为 BgSub 本地去背景工具官方首页，另有中文镜像 bgsub.cn。
+321,Erase.bg,AI,85019,,https://www.erase.bg/,erase.bg 为 PixelBin 旗下 Erase.bg 去背景工具官方首页。
+322,Removal.AI,AI,85019,,https://removal.ai/,removal.ai 为 Removal.AI 背景移除工具官方首页，含中文版 /zh。
+323,Img.Upscaler,AI,85019,,https://imgupscaler.com/,imgupscaler.com 为 ImgUpscaler AI 图片放大工具官方首页；另有相似站 imgupscaler.ai。
+324,Upscale.Media,AI,85019,,https://www.upscale.media/,upscale.media 为 Upscale.Media AI 图片放大工具官方首页。
+325,Pixelhunter,AI,85019,,https://pixelhunter.io/,多个导航与工具库一致标注 Pixelhunter 官网为 pixelhunter.io。
+326,Nero Image Upscaler,AI,85019,,https://ai.nero.com/image-upscaler,Nero 官方页面指明其 AI Image Upscaler 在线工具入口为 ai.nero.com/image-upscaler。
+327,Image Enlarger,AI,85019,,https://imglarger.com/,imglarger.com 以 AI Image Enlarger 为品牌提供图片放大服务，为该类工具官方站。
+328,Upscalepics,AI,85019,,https://upscalepics.com/,多个来源指明 Upscalepics 官网为 upscalepics.com。
+329,BigJPG,AI,85019,,https://bigjpg.com/,bigjpg.com 为 BigJPG AI 图片无损放大工具官方首页。

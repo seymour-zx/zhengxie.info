@@ -1,0 +1,2963 @@
+[
+  {
+    "id": 1,
+    "name": "AIGC导航",
+    "cat": "AI",
+    "src": "85167+85019",
+    "desc": "集国内外优秀AI人工智能工具的导航网站，收录文心一言、AI写作/图片/语音/视频/办公/营销等工具。",
+    "url": "https://www.aigc.cn/",
+    "basis": "少数派原文与微信导航合集均明确 AIGC导航官网为 www.aigc.cn，搜索结果亦显示该站自称 AIGC 工具导航官网"
+  },
+  {
+    "id": 2,
+    "name": "AI工具集",
+    "cat": "AI",
+    "src": "85167+85019",
+    "desc": "收录国内外数百个AI工具，涵盖写作、图像、视频、音频、编程、音乐、绘画、聊天及AI学习开发常用网站。",
+    "url": "https://ai-bot.cn/",
+    "basis": "微信导航合集明确列出 ai-bot.cn，官网关于页声明其为 AI工具集唯一官网"
+  },
+  {
+    "id": 3,
+    "name": "AI导航AI-DH",
+    "cat": "AI",
+    "src": "85167+85019",
+    "desc": "",
+    "url": "https://www.ai-dh.com/",
+    "basis": "微信 AI 导航合集明确列出 AI导航AI-DH 官网为 ai-dh.com，搜索结果中站点自称 AIDH"
+  },
+  {
+    "id": 4,
+    "name": "云导航AI导航",
+    "cat": "AI",
+    "src": "85167",
+    "desc": "",
+    "url": "",
+    "basis": "仅定位到云导航主站 yundh.com，其 AI 导航未见独立官网页，无法唯一定位"
+  },
+  {
+    "id": 5,
+    "name": "深度AI导航",
+    "cat": "AI",
+    "src": "85167+85019",
+    "desc": "",
+    "url": "https://www.deepdhai.com/",
+    "basis": "微信 AI 导航合集明确列出深度AI导航官网为 deepdhai.com，搜索结果一致"
+  },
+  {
+    "id": 6,
+    "name": "飞猪ai导航",
+    "cat": "AI",
+    "src": "85167",
+    "desc": "",
+    "url": "https://feizhuke.com/",
+    "basis": "微信合集与 GitHub AIGC 导航列表均将飞猪/非猪 ai 导航对应 feizhuke.com"
+  },
+  {
+    "id": 7,
+    "name": "AMZ123 AI导航",
+    "cat": "AI",
+    "src": "85167+85019",
+    "desc": "",
+    "url": "https://www.amz123.com/ai",
+    "basis": "微信导航合集明确列出 AMZ123 AI导航官网为 www.amz123.com/ai，且 amz123.com 站内设 AI导航入口"
+  },
+  {
+    "id": 8,
+    "name": "2345 AI导航",
+    "cat": "AI",
+    "src": "85167",
+    "desc": "",
+    "url": "https://ai.2345.com/",
+    "basis": "微信导航合集明确列出 2345 AI导航官网为 ai.2345.com，搜索结果一致"
+  },
+  {
+    "id": 9,
+    "name": "AIHub",
+    "cat": "AI",
+    "src": "85167+85019",
+    "desc": "",
+    "url": "https://www.aihub.cn/",
+    "basis": "微信导航合集明确列出 AIHub 官网为 www.aihub.cn，官网关于页声明唯一网址"
+  },
+  {
+    "id": 10,
+    "name": "Futurepedia",
+    "cat": "AI",
+    "src": "85167+85019",
+    "desc": "",
+    "url": "https://www.futurepedia.io/",
+    "basis": "微信导航合集明确列出 Futurepedia 官网为 www.futurepedia.io，搜索结果一致"
+  },
+  {
+    "id": 11,
+    "name": "优设AI导航",
+    "cat": "AI",
+    "src": "85167",
+    "desc": "",
+    "url": "https://hao.uisdc.com/ai/",
+    "basis": "微信导航合集明确列出优设AI导航官网为 hao.uisdc.com/ai/，属优设网旗下 AIGC 导航"
+  },
+  {
+    "id": 12,
+    "name": "未来百科",
+    "cat": "AI",
+    "src": "85167",
+    "desc": "",
+    "url": "https://nav.6aiq.com/",
+    "basis": "微信 AI 导航合集将未来百科与 Futurepedia 分列，明确其官网为 nav.6aiq.com"
+  },
+  {
+    "id": 13,
+    "name": "AIAGC导航",
+    "cat": "AI",
+    "src": "85167+85019",
+    "desc": "",
+    "url": "",
+    "basis": "两轮检索未找到 AIAGC 导航的明确官网，站名与已知站点无法唯一匹配"
+  },
+  {
+    "id": 14,
+    "name": "AI工具箱",
+    "cat": "AI",
+    "src": "85167+85019",
+    "desc": "",
+    "url": "",
+    "basis": "站名属泛化词，多个站点均自称 AI 工具箱，无法唯一定位"
+  },
+  {
+    "id": 15,
+    "name": "AI导航网",
+    "cat": "AI",
+    "src": "85167+85019",
+    "desc": "",
+    "url": "",
+    "basis": "站名属泛化词，ainav.cn 等多个站点均自称 AI 导航网，无法唯一定位"
+  },
+  {
+    "id": 16,
+    "name": "AI应用导航网站",
+    "cat": "AI",
+    "src": "85167+85019",
+    "desc": "",
+    "url": "",
+    "basis": "站名属泛化描述词，虽在旧合集有 aigc.wtf 记录，但无法确认当前唯一官方主站"
+  },
+  {
+    "id": 17,
+    "name": "AI网址导航",
+    "cat": "AI",
+    "src": "85167+85019",
+    "desc": "",
+    "url": "",
+    "basis": "站名属泛化描述词，无唯一官方主站可确认"
+  },
+  {
+    "id": 18,
+    "name": "映技派",
+    "cat": "AI",
+    "src": "85167",
+    "desc": "",
+    "url": "https://www.yjpoo.com/",
+    "basis": "搜索结果显示 yjpoo.com 关于页自称映技派，成立于 2022 年专注 AI 人工智能导航"
+  },
+  {
+    "id": 19,
+    "name": "AIG123",
+    "cat": "AI",
+    "src": "85167",
+    "desc": "",
+    "url": "https://www.aig123.com/",
+    "basis": "微信导航合集明确列出 AIG123 官网为 www.aig123.com，官网关于页亦确认"
+  },
+  {
+    "id": 20,
+    "name": "AiToolHunt",
+    "cat": "AI",
+    "src": "85167",
+    "desc": "",
+    "url": "https://www.aitoolhunt.com/",
+    "basis": "微信 AI 导航合集明确列出 AiToolHunt 官网为 www.aitoolhunt.com，多来源一致"
+  },
+  {
+    "id": 21,
+    "name": "AiNav",
+    "cat": "AI",
+    "src": "85167",
+    "desc": "",
+    "url": "",
+    "basis": "搜索出现 ainav.tools、aiv123.com、ainav.cn 等多个同名 AINav，无法唯一定位"
+  },
+  {
+    "id": 22,
+    "name": "Hayo AI工具",
+    "cat": "AI",
+    "src": "85167",
+    "desc": "",
+    "url": "https://www.hayo.com/tools",
+    "basis": "微信导航合集明确列出 Hayo AI工具官网为 www.hayo.com/tools"
+  },
+  {
+    "id": 23,
+    "name": "GptDemo",
+    "cat": "AI",
+    "src": "85167",
+    "desc": "",
+    "url": "https://www.gptdemo.net/",
+    "basis": "搜索结果显示 gptdemo.net 全站标题为 GptDemo.Net 的 AI 工具收录站"
+  },
+  {
+    "id": 24,
+    "name": "EasyWithAI",
+    "cat": "AI",
+    "src": "85167",
+    "desc": "",
+    "url": "https://easywithai.com/",
+    "basis": "多个工具目录一致标注 Easy With AI 官网为 easywithai.com"
+  },
+  {
+    "id": 25,
+    "name": "翼图科技AI导航",
+    "cat": "AI",
+    "src": "85167",
+    "desc": "",
+    "url": "",
+    "basis": "两轮检索未定位翼图科技 AI 导航的官网，出现的翼知图/依图等均为其他公司"
+  },
+  {
+    "id": 26,
+    "name": "AI导航猫",
+    "cat": "AI",
+    "src": "85167",
+    "desc": "",
+    "url": "",
+    "basis": "搜索出现 ainfo.wiki、h1z1tmc.com、huamaodh.com 等多个冲突候选，无法唯一定位"
+  },
+  {
+    "id": 27,
+    "name": "图钉AI导航",
+    "cat": "AI",
+    "src": "85167",
+    "desc": "",
+    "url": "https://www.tudingai.com/",
+    "basis": "搜索结果显示 tudingai.com 首页标题即图钉AI导航，并有官方社群说明"
+  },
+  {
+    "id": 28,
+    "name": "SaaS AI Tools",
+    "cat": "AI",
+    "src": "85167",
+    "desc": "",
+    "url": "https://saasaitools.com/",
+    "basis": "多个来源明确 SaaS AI Tools 官网为 saasaitools.com，站点自称生成式 AI 工具目录"
+  },
+  {
+    "id": 29,
+    "name": "AI Depot",
+    "cat": "AI",
+    "src": "85167",
+    "desc": "",
+    "url": "https://aidepot.co/",
+    "basis": "微信导航合集明确列出 AI Depot 官网为 aidepot.co，多来源一致"
+  },
+  {
+    "id": 30,
+    "name": "AI智式",
+    "cat": "AI",
+    "src": "85167",
+    "desc": "",
+    "url": "https://aiwaytools.com/",
+    "basis": "微信 AI 导航合集明确列出 AI智式官网为 aiwaytools.com，搜索结果亦一致"
+  },
+  {
+    "id": 31,
+    "name": "AI大师",
+    "cat": "AI",
+    "src": "85167",
+    "desc": "",
+    "url": "https://www.aidashi.cn/",
+    "basis": "微信 AI 导航合集明确列出 AI大师官网为 www.aidashi.cn（500+ AI 工具导航）"
+  },
+  {
+    "id": 32,
+    "name": "OpenAI666",
+    "cat": "AI",
+    "src": "85167",
+    "desc": "",
+    "url": "https://openai666.com/",
+    "basis": "微信 AI 导航合集明确列出 OpenAI666 官网为 openai666.com"
+  },
+  {
+    "id": 33,
+    "name": "工具达人AI导航",
+    "cat": "AI",
+    "src": "85167",
+    "desc": "",
+    "url": "https://toolsdar.com/ai",
+    "basis": "搜索显示工具达人名下 toolsdar.com/ai 为 AI 工具导航频道，官网关于页确认工具达人身份"
+  },
+  {
+    "id": 34,
+    "name": "潮点AI导航",
+    "cat": "AI",
+    "src": "85167",
+    "desc": "",
+    "url": "https://aichaodian.com/",
+    "basis": "多个来源明确潮点 AI 工具导航官网为 aichaodian.com"
+  },
+  {
+    "id": 35,
+    "name": "iForAI",
+    "cat": "AI",
+    "src": "85167",
+    "desc": "",
+    "url": "https://iforai.com/",
+    "basis": "微信导航合集与搜索结果均确认 i For AI 官网为 iforai.com"
+  },
+  {
+    "id": 36,
+    "name": "PMbaobao",
+    "cat": "产品经理",
+    "src": "85167",
+    "desc": "人人都是产品经理网站旗下导航站，收录产品、运营、交互设计、行业资讯、数据分析、工具与国外优秀网站。",
+    "url": "https://www.pmbaobao.com/",
+    "basis": "微信产品经理导航合集明确列出 PMbaobao 官网为 www.pmbaobao.com"
+  },
+  {
+    "id": 37,
+    "name": "PM265",
+    "cat": "产品经理",
+    "src": "85167",
+    "desc": "深受中国互联网产品经理喜爱的工具与网址导航站，收录产品经理常用网址、工具、资源与资料。",
+    "url": "https://pm265.com/",
+    "basis": "微信产品经理导航合集明确列出 PM265 官网为 pm265.com，官网关于页确认"
+  },
+  {
+    "id": 38,
+    "name": "PMNAV",
+    "cat": "产品经理",
+    "src": "85167",
+    "desc": "",
+    "url": "http://www.pmnav.com/",
+    "basis": "微信产品经理 10 大专文明确列出 PMNAV 官网为 www.pmnav.com"
+  },
+  {
+    "id": 39,
+    "name": "云导航_产品经理导航",
+    "cat": "产品经理",
+    "src": "85167",
+    "desc": "产品经理常用导航站，收录产品资讯、社区、科技媒体、大佬博客、原型、需求管理、可视化、设计灵感等网址。",
+    "url": "https://pm.yundh.com/",
+    "basis": "微信产品经理导航合集明确列出云导航_产品经理导航官网为 pm.yundh.com"
+  },
+  {
+    "id": 40,
+    "name": "imspm超级产品经理",
+    "cat": "产品经理",
+    "src": "85167",
+    "desc": "",
+    "url": "https://dh.imspm.com/",
+    "basis": "搜索显示 imspm.com 关于页自称 imSpm 超级产品经理，其导航频道为 dh.imspm.com"
+  },
+  {
+    "id": 41,
+    "name": "PM HOME",
+    "cat": "产品经理",
+    "src": "85167",
+    "desc": "",
+    "url": "https://www.peterx.cn/",
+    "basis": "微信产品经理 10 大专文明确列出 PM HOME（产品经理之家）官网为 www.peterx.cn"
+  },
+  {
+    "id": 42,
+    "name": "PMdaohang",
+    "cat": "产品经理",
+    "src": "85167",
+    "desc": "",
+    "url": "https://hao.pmdaohang.com/",
+    "basis": "微信产品经理 10 大专文明确列出 PMdaohang 官网为 hao.pmdaohang.com"
+  },
+  {
+    "id": 43,
+    "name": "产品经理视界",
+    "cat": "产品经理",
+    "src": "85167",
+    "desc": "",
+    "url": "http://pm.douyoubuy.cn/",
+    "basis": "微信产品经理 10 大专文明确列出产品经理视界官网为 pm.douyoubuy.cn"
+  },
+  {
+    "id": 44,
+    "name": "965互联网导航",
+    "cat": "产品经理",
+    "src": "85167",
+    "desc": "",
+    "url": "https://www.965yy.cn/",
+    "basis": "微信产品经理 10 大专文明确列出 965互联网/运营导航官网为 www.965yy.cn"
+  },
+  {
+    "id": 45,
+    "name": "产品和运营导航",
+    "cat": "产品经理",
+    "src": "85167",
+    "desc": "",
+    "url": "https://hao.yixieshi.com/",
+    "basis": "微信产品经理 10 大专文明确列出产品和运营导航官网为 hao.yixieshi.com"
+  },
+  {
+    "id": 46,
+    "name": "优设导航",
+    "cat": "设计",
+    "src": "85167",
+    "desc": "",
+    "url": "https://hao.uisdc.com/",
+    "basis": "微信设计师导航合集明确列出优设导航官网为 hao.uisdc.com"
+  },
+  {
+    "id": 47,
+    "name": "搜图导航",
+    "cat": "设计",
+    "src": "85167",
+    "desc": "精选国内外设计行业网站，按高清图库、灵感创意、素材、教程、工具、字体、图标等十几类整理。",
+    "url": "https://www.91sotu.com/",
+    "basis": "微信设计师导航合集明确列出搜图导航官网为 www.91sotu.com"
+  },
+  {
+    "id": 48,
+    "name": "Seeseed",
+    "cat": "设计",
+    "src": "85167",
+    "desc": "",
+    "url": "https://www.seeseed.com/",
+    "basis": "微信设计师导航合集明确列出 Seeseed 官网为 www.seeseed.com"
+  },
+  {
+    "id": 49,
+    "name": "设计狮",
+    "cat": "设计",
+    "src": "85167",
+    "desc": "设计网址导航，支持网址自定义，收集设计师常用的素材、软件、工具、高清图库与教程。",
+    "url": "https://www.998877.com.cn/",
+    "basis": "微信设计师导航合集明确列出设计狮官网为 www.998877.com.cn"
+  },
+  {
+    "id": 50,
+    "name": "知末寰球导航",
+    "cat": "设计",
+    "src": "85167",
+    "desc": "",
+    "url": "https://news.znztv.com/worldNav",
+    "basis": "微信设计师导航合集明确列出知末寰球导航官网为 news.znztv.com/worldNav"
+  },
+  {
+    "id": 51,
+    "name": "CND网址导航",
+    "cat": "设计",
+    "src": "85167",
+    "desc": "",
+    "url": "http://wz.cndesign.com/",
+    "basis": "微信设计师导航合集明确列出 CND网址导航官网为 wz.cndesign.com"
+  },
+  {
+    "id": 52,
+    "name": "界面设计导航",
+    "cat": "设计",
+    "src": "85167",
+    "desc": "",
+    "url": "https://ui.mmkjsh.cn/",
+    "basis": "微信设计师导航合集明确列出界面设计导航官网为 ui.mmkjsh.cn"
+  },
+  {
+    "id": 53,
+    "name": "16设计师导航",
+    "cat": "设计",
+    "src": "85167",
+    "desc": "",
+    "url": "https://16map.com/",
+    "basis": "微信设计师导航合集明确列出 16设计师（一流设计师）导航官网为 16map.com"
+  },
+  {
+    "id": 54,
+    "name": "设计导航",
+    "cat": "设计",
+    "src": "85167",
+    "desc": "",
+    "url": "",
+    "basis": "站名属泛化词，按判定规则留空（旧合集虽列 hao.shejidaren.com，但名称无法唯一对应）"
+  },
+  {
+    "id": 55,
+    "name": "设计师导航",
+    "cat": "设计",
+    "src": "85167",
+    "desc": "",
+    "url": "",
+    "basis": "站名属泛化词，按判定规则留空（旧合集指向多个站点的设计师导航频道）"
+  },
+  {
+    "id": 56,
+    "name": "电商美工导航",
+    "cat": "设计",
+    "src": "85167",
+    "desc": "",
+    "url": "https://www.meigong8.com/",
+    "basis": "官网首页标题为美工吧-电商美工导航，与站名一致"
+  },
+  {
+    "id": 57,
+    "name": "千图网设计导航",
+    "cat": "设计",
+    "src": "85167",
+    "desc": "",
+    "url": "https://hao.58pic.com/",
+    "basis": "页面标题含千图网，确认为千图网官方设计导航首页"
+  },
+  {
+    "id": 58,
+    "name": "包装设计师导航",
+    "cat": "设计",
+    "src": "85167",
+    "desc": "",
+    "url": "https://www.packpack.cn/",
+    "basis": "官网首页标题为PACKPACK 包装设计师导航，与站名一致"
+  },
+  {
+    "id": 59,
+    "name": "D5室内设计导航",
+    "cat": "设计",
+    "src": "85167",
+    "desc": "",
+    "url": "https://www.d5hang.com/",
+    "basis": "官网首页标题为D5导航-室内设计师必备网址导航"
+  },
+  {
+    "id": 60,
+    "name": "糖果创意导航",
+    "cat": "设计",
+    "src": "85167",
+    "desc": "",
+    "url": "https://www.qhwx.com/",
+    "basis": "原域名tgcy.com已变为无关电商站，qhwx.com关于页及栏目页明确为糖果创意导航"
+  },
+  {
+    "id": 61,
+    "name": "创造狮导航",
+    "cat": "设计",
+    "src": "85167",
+    "desc": "",
+    "url": "https://chuangzaoshi.com/",
+    "basis": "官网首页标题为创造狮 创意工作者导航，与站名一致"
+  },
+  {
+    "id": 62,
+    "name": "灰大设计导航",
+    "cat": "设计",
+    "src": "85167",
+    "desc": "",
+    "url": "https://huisezhizhao.com/",
+    "basis": "官网首页标题为灰大设计导航，与站名一致"
+  },
+  {
+    "id": 63,
+    "name": "搜图网",
+    "cat": "设计",
+    "src": "85167",
+    "desc": "",
+    "url": "https://sotuw.com/",
+    "basis": "官网首页标题为搜图网-专业聚合图像搜索引擎"
+  },
+  {
+    "id": 64,
+    "name": "拜拜设计导航",
+    "cat": "设计",
+    "src": "85167",
+    "desc": "",
+    "url": "https://www.88sheji.cn/",
+    "basis": "官网首页标题为拜拜导航-为设计师而生的设计导航"
+  },
+  {
+    "id": 65,
+    "name": "68Design超级导航",
+    "cat": "设计",
+    "src": "85167",
+    "desc": "",
+    "url": "https://www.68design.net/hao/",
+    "basis": "68Design旗下超级导航官方页面，标题匹配"
+  },
+  {
+    "id": 66,
+    "name": "设计网站导航",
+    "cat": "设计",
+    "src": "85167",
+    "desc": "",
+    "url": "",
+    "basis": "名称过于泛化，搜索结果多为不同设计导航站，无法唯一定位官网"
+  },
+  {
+    "id": 67,
+    "name": "UI设计导航",
+    "cat": "设计",
+    "src": "85167",
+    "desc": "",
+    "url": "",
+    "basis": "名称过于泛化，仅有UI设计师导航网等相近站点，无法确证唯一官网"
+  },
+  {
+    "id": 68,
+    "name": "Slidor PPT设计资源导航",
+    "cat": "设计",
+    "src": "85167",
+    "desc": "",
+    "url": "http://nav.slidor.cn/",
+    "basis": "官网首页标题为Slidor PPT设计资源导航，与站名一致"
+  },
+  {
+    "id": 69,
+    "name": "图翼设计导航",
+    "cat": "设计",
+    "src": "85167",
+    "desc": "",
+    "url": "https://www.tuyiyi.com/hao/",
+    "basis": "图翼网官方设计师导航页面，标题匹配"
+  },
+  {
+    "id": 70,
+    "name": "大师兄设计导航",
+    "cat": "设计",
+    "src": "85167",
+    "desc": "",
+    "url": "https://dsxdh.com/design",
+    "basis": "搜索确证dsxdh.com为大师兄导航且含设计导航板块"
+  },
+  {
+    "id": 71,
+    "name": "设计百宝箱",
+    "cat": "设计",
+    "src": "85167",
+    "desc": "",
+    "url": "http://www.shejibox.cn/",
+    "basis": "官网首页标题为设计百宝箱，与站名一致"
+  },
+  {
+    "id": 72,
+    "name": "考拉新媒体导航",
+    "cat": "运营新媒体",
+    "src": "85167",
+    "desc": "收录100+新媒体必备工具与200+干货，涵盖公众号排版、无版权图库、裂变增长、抖音数据分析等。",
+    "url": "https://www.kaolamedia.com/",
+    "basis": "官网首页标题为考拉新媒体导航，与站名一致"
+  },
+  {
+    "id": 73,
+    "name": "广告人的网址导航",
+    "cat": "运营新媒体",
+    "src": "85167",
+    "desc": "聚合今日热榜、大数据分析、PPT模板、设计导航、营销策略大全的网址导航。",
+    "url": "http://www.addog.vip/",
+    "basis": "官网首页标题为addog.vip 广告人的网址导航，与站名一致"
+  },
+  {
+    "id": 74,
+    "name": "新媒派",
+    "cat": "运营新媒体",
+    "src": "85167",
+    "desc": "",
+    "url": "https://pidoutv.com/",
+    "basis": "官网首页标题为新媒派，与站名一致"
+  },
+  {
+    "id": 75,
+    "name": "潮运营导航",
+    "cat": "运营新媒体",
+    "src": "85167",
+    "desc": "",
+    "url": "https://www.chaoyunying.com/",
+    "basis": "官网首页标题为潮运营导航，与站名一致"
+  },
+  {
+    "id": 76,
+    "name": "自媒体家园",
+    "cat": "运营新媒体",
+    "src": "85167",
+    "desc": "",
+    "url": "https://www.zmthome.com/",
+    "basis": "官网首页标题为自媒体家园，与站名一致"
+  },
+  {
+    "id": 77,
+    "name": "自媒体导航",
+    "cat": "运营新媒体",
+    "src": "85167",
+    "desc": "",
+    "url": "",
+    "basis": "名称过于泛化，多个不同站点均以此命名，无法唯一定位官网"
+  },
+  {
+    "id": 78,
+    "name": "深度新媒体导航",
+    "cat": "运营新媒体",
+    "src": "85167",
+    "desc": "",
+    "url": "",
+    "basis": "仅找到深度导航等综合导航站，未确证该站官网"
+  },
+  {
+    "id": 79,
+    "name": "黑马自媒体导航",
+    "cat": "运营新媒体",
+    "src": "85167",
+    "desc": "",
+    "url": "https://www.hmwww.cn/",
+    "basis": "官网首页标题为黑马自媒体导航，与站名一致"
+  },
+  {
+    "id": 80,
+    "name": "运营笔记导航",
+    "cat": "运营新媒体",
+    "src": "85167",
+    "desc": "",
+    "url": "",
+    "basis": "仅找到第三方收录页，官网yunyingbiji.cn无法访问确证"
+  },
+  {
+    "id": 81,
+    "name": "新榜新媒体导航",
+    "cat": "运营新媒体",
+    "src": "85167",
+    "desc": "",
+    "url": "https://nav.newrank.cn/",
+    "basis": "官网首页标题为新榜 新媒体导航，与站名一致"
+  },
+  {
+    "id": 82,
+    "name": "艾科自媒体导航",
+    "cat": "运营新媒体",
+    "src": "85167",
+    "desc": "",
+    "url": "",
+    "basis": "仅找到ispeak360.cn的SEO查询页，官网未确证且域名疑似过期"
+  },
+  {
+    "id": 83,
+    "name": "5号机场",
+    "cat": "运营新媒体",
+    "src": "85167",
+    "desc": "",
+    "url": "https://5jichang.cn/",
+    "basis": "官网首页标题为5号机场-互联网广告资源共享平台"
+  },
+  {
+    "id": 84,
+    "name": "莫凡电商运营导航",
+    "cat": "运营新媒体",
+    "src": "85167",
+    "desc": "收录运营常用工具与优质资源，集网址、云导航、资源、资讯、热榜、问答于一体的电商运营导航。",
+    "url": "",
+    "basis": "morefun.cc无法访问，搜到的morefun.me为电商服务公司非该导航"
+  },
+  {
+    "id": 85,
+    "name": "媒矿库自媒体导航",
+    "cat": "运营新媒体",
+    "src": "85167",
+    "desc": "",
+    "url": "",
+    "basis": "仅第三方收录页提及nav.meikuangku.cn，官网首页未确证"
+  },
+  {
+    "id": 86,
+    "name": "媒帮派导航",
+    "cat": "运营新媒体",
+    "src": "85167",
+    "desc": "",
+    "url": "https://123.meibp.com/",
+    "basis": "官网首页标题为优秀新媒体导航-媒帮派，与站名一致"
+  },
+  {
+    "id": 87,
+    "name": "电商运营导航",
+    "cat": "运营新媒体",
+    "src": "85167",
+    "desc": "",
+    "url": "https://www.coonav.com/",
+    "basis": "官网首页标题为COONAV电商运营导航，与站名一致"
+  },
+  {
+    "id": 88,
+    "name": "EIMM运营导航",
+    "cat": "运营新媒体",
+    "src": "85167",
+    "desc": "",
+    "url": "https://www.eimm.cn/",
+    "basis": "官网首页标题为EIMM运营导航，与站名一致"
+  },
+  {
+    "id": 89,
+    "name": "聚煊自媒体导航",
+    "cat": "运营新媒体",
+    "src": "85167",
+    "desc": "",
+    "url": "",
+    "basis": "仅第三方页面提及juxuan.pro，官网首页无法访问确证"
+  },
+  {
+    "id": 90,
+    "name": "易媒新媒体导航",
+    "cat": "运营新媒体",
+    "src": "85167",
+    "desc": "",
+    "url": "",
+    "basis": "仅找到易媒助手站内导航页，非该独立导航官网"
+  },
+  {
+    "id": 91,
+    "name": "运营喵导航",
+    "cat": "运营新媒体",
+    "src": "85167",
+    "desc": "",
+    "url": "",
+    "basis": "搜到的yymiao.cn为运营学习平台，非专门导航官网，未确证"
+  },
+  {
+    "id": 92,
+    "name": "蜗牛派运营导航",
+    "cat": "运营新媒体",
+    "src": "85167",
+    "desc": "",
+    "url": "",
+    "basis": "未检索到可确证的官网"
+  },
+  {
+    "id": 93,
+    "name": "互动酷运营导航",
+    "cat": "运营新媒体",
+    "src": "85167",
+    "desc": "",
+    "url": "",
+    "basis": "未检索到可确证的官网"
+  },
+  {
+    "id": 94,
+    "name": "自媒体580",
+    "cat": "运营新媒体",
+    "src": "85167",
+    "desc": "",
+    "url": "",
+    "basis": "未检索到可确证的官网"
+  },
+  {
+    "id": 95,
+    "name": "自媒体维基",
+    "cat": "运营新媒体",
+    "src": "85167",
+    "desc": "",
+    "url": "",
+    "basis": "未检索到可确证的官网"
+  },
+  {
+    "id": 96,
+    "name": "程序员宝盒",
+    "cat": "技术编程",
+    "src": "85167",
+    "desc": "",
+    "url": "https://baoboxs.com/",
+    "basis": "官网首页标题为程序员宝盒-开发者常用导航大全，与站名一致"
+  },
+  {
+    "id": 97,
+    "name": "程序员盒子",
+    "cat": "技术编程",
+    "src": "85167",
+    "desc": "面向初学者的编程工具资源社区，提供在线工具、技术博文、开发API接口与学习资料。",
+    "url": "https://www.coderutil.com/",
+    "basis": "官网首页标题为程序员盒子coderutil编程导航，与站名一致"
+  },
+  {
+    "id": 98,
+    "name": "程序员521",
+    "cat": "技术编程",
+    "src": "85167",
+    "desc": "",
+    "url": "https://www.cxy521.com/",
+    "basis": "CXY521程序员我爱你官方程序员导航，canonical指向该域名"
+  },
+  {
+    "id": 99,
+    "name": "Web前端导航",
+    "cat": "技术编程",
+    "src": "85167",
+    "desc": "腾讯Web前端团队 Alloy Team 的前端导航资源。",
+    "url": "",
+    "basis": "名称泛化，官网alloyteam.com/nav无法访问确证"
+  },
+  {
+    "id": 100,
+    "name": "前站导航",
+    "cat": "技术编程",
+    "src": "85167",
+    "desc": "",
+    "url": "http://www.frontendjs.com/",
+    "basis": "官网首页标题为前站导航-前端网前端社区，与站名一致"
+  },
+  {
+    "id": 101,
+    "name": "前端导航",
+    "cat": "技术编程",
+    "src": "85167",
+    "desc": "",
+    "url": "",
+    "basis": "名称过于泛化，多个站点均以前端导航为名，无法唯一定位"
+  },
+  {
+    "id": 102,
+    "name": "程序员导航",
+    "cat": "技术编程",
+    "src": "85167",
+    "desc": "",
+    "url": "",
+    "basis": "名称过于泛化，存在多个候选站点，无法唯一定位"
+  },
+  {
+    "id": 103,
+    "name": "渗透师导航",
+    "cat": "技术编程",
+    "src": "85167",
+    "desc": "",
+    "url": "https://www.shentoushi.top/",
+    "basis": "官网首页标题为渗透师 网络安全从业者安全导航，与站名一致"
+  },
+  {
+    "id": 104,
+    "name": "笨鸟编程导航",
+    "cat": "技术编程",
+    "src": "85167",
+    "desc": "",
+    "url": "https://www.j301.cn/",
+    "basis": "官网首页标题为笨鸟编程导航，与站名一致"
+  },
+  {
+    "id": 105,
+    "name": "ZDZN开发者导航",
+    "cat": "技术编程",
+    "src": "85167",
+    "desc": "",
+    "url": "https://www.zdzn.net/",
+    "basis": "官网标题为ZDZN-专业开发者导航，与站名一致"
+  },
+  {
+    "id": 106,
+    "name": "站长导航",
+    "cat": "技术编程",
+    "src": "85167",
+    "desc": "",
+    "url": "",
+    "basis": "官网zznav.net无法访问确证，仅合集线索"
+  },
+  {
+    "id": 107,
+    "name": "开发者导航",
+    "cat": "技术编程",
+    "src": "85167",
+    "desc": "",
+    "url": "https://www.codernav.com/",
+    "basis": "开发者导航网codernav.com多处搜索结果确证"
+  },
+  {
+    "id": 108,
+    "name": "前端网址导航",
+    "cat": "技术编程",
+    "src": "85167",
+    "desc": "",
+    "url": "",
+    "basis": "名称过于泛化，仅找到聚合站页面，无法唯一定位"
+  },
+  {
+    "id": 109,
+    "name": "小呆前端导航",
+    "cat": "技术编程",
+    "src": "85167",
+    "desc": "",
+    "url": "https://webjike.com/web.html",
+    "basis": "小呆导航官方前端版页面，webjike.com确认为小呆导航官网"
+  },
+  {
+    "id": 110,
+    "name": "IT大哥导航",
+    "cat": "技术编程",
+    "src": "85167",
+    "desc": "",
+    "url": "",
+    "basis": "未检索到该站官网，itdog.cn为测速工具非该导航"
+  },
+  {
+    "id": 111,
+    "name": "程序员客栈导航",
+    "cat": "技术编程",
+    "src": "85167",
+    "desc": "",
+    "url": "",
+    "basis": "仅找到程序员客栈自由工作平台proginn.com，未能确证名为“程序员客栈导航”的导航站官网"
+  },
+  {
+    "id": 112,
+    "name": "OSLAW尽调",
+    "cat": "法律",
+    "src": "85167",
+    "desc": "案牍AutoDocs团队运营的法律开源社区（Open Source Law），提供法律开源平台与自动化工具。",
+    "url": "https://www.oslaw.cn/",
+    "basis": "官网首页标题为OSLAW，含“案牍尽调”功能，与站名一致"
+  },
+  {
+    "id": 113,
+    "name": "聚法导航",
+    "cat": "法律",
+    "src": "85167",
+    "desc": "",
+    "url": "https://www.jufadh.com/",
+    "basis": "官网首页标题为“聚法导航-专为法律人定制的工具箱”，与站名一致"
+  },
+  {
+    "id": 114,
+    "name": "法律人的常用网站",
+    "cat": "法律",
+    "src": "85167",
+    "desc": "幂律旗下汇集法律人常用网址的导航站。",
+    "url": "https://hao.solegal.cn/",
+    "basis": "官网首页标题为“法律人的常用网站”，与站名完全一致"
+  },
+  {
+    "id": 115,
+    "name": "云导航_法律人导航",
+    "cat": "法律",
+    "src": "85167",
+    "desc": "法律人常用网址导航，收录法律法规、案例、文书、合同范本、知识产权、主体信息、政府机构等。",
+    "url": "https://law.yundh.com/",
+    "basis": "云导航(yundh.com)旗下法律人导航子站，权威导航合集亦标注此网址"
+  },
+  {
+    "id": 116,
+    "name": "法律时代导航",
+    "cat": "法律",
+    "src": "85167",
+    "desc": "",
+    "url": "https://yesen.cn/",
+    "basis": "官网首页标题为“法律时代·导航”，与站名一致"
+  },
+  {
+    "id": 117,
+    "name": "律师导航网",
+    "cat": "法律",
+    "src": "85167",
+    "desc": "",
+    "url": "http://www.daluu.net/",
+    "basis": "多个来源标明大律科技旗下“律师导航网”官方网址为daluu.net"
+  },
+  {
+    "id": 118,
+    "name": "法老大 法律人的工具箱",
+    "cat": "法律",
+    "src": "85167",
+    "desc": "",
+    "url": "http://falaoda.com/",
+    "basis": "官网首页标题为“法老大 法律人的工具箱”，与站名一致"
+  },
+  {
+    "id": 119,
+    "name": "法林导航",
+    "cat": "法律",
+    "src": "85167",
+    "desc": "",
+    "url": "https://falin.top/",
+    "basis": "官网首页标题为“法林导航-Falin-Navi”，与站名一致"
+  },
+  {
+    "id": 120,
+    "name": "法总荟法律导航",
+    "cat": "法律",
+    "src": "85167",
+    "desc": "",
+    "url": "https://www.fawu.cc/",
+    "basis": "法总荟官方公众号标明“法律导航:www.fawu.cc”，为其法律导航站"
+  },
+  {
+    "id": 121,
+    "name": "法律导航网",
+    "cat": "法律",
+    "src": "85167",
+    "desc": "",
+    "url": "https://www.fldhw.cn/",
+    "basis": "官网首页标题为“法律导航网”，与站名一致"
+  },
+  {
+    "id": 122,
+    "name": "法律网站导航",
+    "cat": "法律",
+    "src": "85167",
+    "desc": "",
+    "url": "http://www.chenlv.net/",
+    "basis": "官网首页标题为“法律网站导航|陈律说”，与站名一致"
+  },
+  {
+    "id": 123,
+    "name": "雪球财经导航",
+    "cat": "财经",
+    "src": "85167",
+    "desc": "雪球推出的财经网址导航，覆盖证券资讯、报刊杂志、新媒体、投资社区、宏观与行业数据工具。",
+    "url": "https://xueqiu.com/dh",
+    "basis": "雪球官方推出的财经网址导航页，权威导航合集标注此网址"
+  },
+  {
+    "id": 124,
+    "name": "凤凰网财经导航",
+    "cat": "财经",
+    "src": "85167",
+    "desc": "凤凰网收集的财经网址导航。",
+    "url": "https://finance.ifeng.com/partners.shtml",
+    "basis": "凤凰网财经频道官方的财经网址导航页"
+  },
+  {
+    "id": 125,
+    "name": "AooGu股票财经导航",
+    "cat": "财经",
+    "src": "85167",
+    "desc": "",
+    "url": "https://aoogu.com/",
+    "basis": "官网标题为“AooGu|价值投资者的股票财经网址导航”，与站名一致"
+  },
+  {
+    "id": 126,
+    "name": "全球权威财经网站导航",
+    "cat": "财经",
+    "src": "85167",
+    "desc": "面向专业交易者的国内外财经网站导航，覆盖股票、证券、基金、理财、外汇、期货、信用卡等。",
+    "url": "http://www.infointime.cn/daohang.htm",
+    "basis": "官网标题即“全球权威财经网站导航”，与站名一致"
+  },
+  {
+    "id": 127,
+    "name": "UpSort财经导航",
+    "cat": "财经",
+    "src": "85167",
+    "desc": "",
+    "url": "https://upsort.com/dh",
+    "basis": "UpSort(有为财经)官方财经导航页，导航合集与第三方收录均标注此网址"
+  },
+  {
+    "id": 128,
+    "name": "桥木云金融导航",
+    "cat": "财经",
+    "src": "85167",
+    "desc": "",
+    "url": "http://qiaomuyun.cn/",
+    "basis": "官网标题为“桥木云金融导航”，导航合集与收录站均标注此域名"
+  },
+  {
+    "id": 129,
+    "name": "123财经导航",
+    "cat": "财经",
+    "src": "85167",
+    "desc": "",
+    "url": "https://www.00123.com/",
+    "basis": "官网首页标题为“123财经导航”，与站名一致"
+  },
+  {
+    "id": 130,
+    "name": "理财顾问必备导航",
+    "cat": "财经",
+    "src": "85167",
+    "desc": "",
+    "url": "https://lgzj.clearclean.com.cn/",
+    "basis": "官网即“理财顾问必备导航网站”，权威导航合集标注此网址"
+  },
+  {
+    "id": 131,
+    "name": "汇经网",
+    "cat": "财经",
+    "src": "85167",
+    "desc": "",
+    "url": "http://www.fxjing.com/",
+    "basis": "官网标题为“汇经网—宝藏级财经网址导航”，与站名一致"
+  },
+  {
+    "id": 132,
+    "name": "云掌财经导航",
+    "cat": "财经",
+    "src": "85167",
+    "desc": "",
+    "url": "http://hao.123.com.cn/",
+    "basis": "云掌财经官方网址导航页，权威导航合集标注此网址"
+  },
+  {
+    "id": 133,
+    "name": "金融汇 金融网址导航",
+    "cat": "财经",
+    "src": "85167",
+    "desc": "",
+    "url": "https://www.capitalmarket.cn/",
+    "basis": "官网首页标题为“金融网址导航-互联网金融观察·金融汇”，与站名一致"
+  },
+  {
+    "id": 134,
+    "name": "亚马逊卖家网址导航",
+    "cat": "电商跨境",
+    "src": "85167",
+    "desc": "AMZ123 亚马逊导航，服务中国跨境电商从业者的综合平台，提供跨境资讯、干货、工具、数据与服务。",
+    "url": "https://www.amz123.com/",
+    "basis": "AMZ123亚马逊导航官网，权威电商导航合集将其列为“亚马逊卖家网址导航”"
+  },
+  {
+    "id": 135,
+    "name": "234跨境导航",
+    "cat": "电商跨境",
+    "src": "85167",
+    "desc": "",
+    "url": "https://www.234.cn/",
+    "basis": "官网标题为“234跨境导航”，与站名一致"
+  },
+  {
+    "id": 136,
+    "name": "M123跨境工具导航",
+    "cat": "电商跨境",
+    "src": "85167",
+    "desc": "",
+    "url": "https://www.m123.com/",
+    "basis": "官网首页标题为“M123跨境工具导航”，与站名一致"
+  },
+  {
+    "id": 137,
+    "name": "DNY123东南亚跨境导航",
+    "cat": "电商跨境",
+    "src": "85167",
+    "desc": "",
+    "url": "https://www.dny123.com/",
+    "basis": "官网为专注东南亚跨境的DNY123导航，权威导航合集标注此域名"
+  },
+  {
+    "id": 138,
+    "name": "出海365导航",
+    "cat": "电商跨境",
+    "src": "85167",
+    "desc": "",
+    "url": "https://www.cifnews.com/links/navigation",
+    "basis": "雨果网旗下的出海365导航官方页面，权威导航合集标注此网址"
+  },
+  {
+    "id": 139,
+    "name": "AMZ580亚马逊导航",
+    "cat": "电商跨境",
+    "src": "85167",
+    "desc": "",
+    "url": "",
+    "basis": "仅在第三方收录页见到名称介绍，未找到可确证的AMZ580官网域名"
+  },
+  {
+    "id": 140,
+    "name": "TKEVO跨境导航",
+    "cat": "电商跨境",
+    "src": "85167",
+    "desc": "",
+    "url": "https://www.tkevo.com/",
+    "basis": "官网自称“TKEVO跨境导航/运营导航”，与站名一致"
+  },
+  {
+    "id": 141,
+    "name": "小青蛙跨境导航",
+    "cat": "电商跨境",
+    "src": "85167",
+    "desc": "",
+    "url": "http://hao.lifrog.com/",
+    "basis": "官网是小青蛙(lifrog)跨境网址导航，权威导航合集标注此网址"
+  },
+  {
+    "id": 142,
+    "name": "超享淘网",
+    "cat": "电商跨境",
+    "src": "85167",
+    "desc": "",
+    "url": "https://www.chaoxiangtao.com/",
+    "basis": "官网首页标题为“超享淘网”，与站名一致"
+  },
+  {
+    "id": 143,
+    "name": "TIK128海外运营导航",
+    "cat": "电商跨境",
+    "src": "85167",
+    "desc": "",
+    "url": "https://tik128.com/",
+    "basis": "官网tik128.com为TikTok运营网址导航，多个来源一致标注"
+  },
+  {
+    "id": 144,
+    "name": "跨境盒子",
+    "cat": "电商跨境",
+    "src": "85167",
+    "desc": "",
+    "url": "https://box.adsfancy.com/",
+    "basis": "官网即“跨境盒子”跨境电商导航平台，权威导航合集标注此网址"
+  },
+  {
+    "id": 145,
+    "name": "淘宝客导航",
+    "cat": "电商跨境",
+    "src": "85167",
+    "desc": "",
+    "url": "https://www.taokenav.com/",
+    "basis": "官网为淘客软件工具导航站，权威导航合集标注此域名"
+  },
+  {
+    "id": 146,
+    "name": "电商导航 快导航网",
+    "cat": "电商跨境",
+    "src": "85167",
+    "desc": "",
+    "url": "https://hifast.cn/favorites/dianshangyunying",
+    "basis": "快导航网(hifast.cn)官方电商类导航页，标题为“电商运营 快导航网”"
+  },
+  {
+    "id": 147,
+    "name": "卖家之家TikTok导航站",
+    "cat": "电商跨境",
+    "src": "85167",
+    "desc": "",
+    "url": "https://tk518.mjzj.com/",
+    "basis": "卖家之家官方文章标明其TikTok导航站网址为tk518.mjzj.com"
+  },
+  {
+    "id": 148,
+    "name": "518大卖家网址导航",
+    "cat": "电商跨境",
+    "src": "85167",
+    "desc": "",
+    "url": "https://518dmj.com/",
+    "basis": "官网首页标题为“518大卖家网址导航”，与站名一致"
+  },
+  {
+    "id": 149,
+    "name": "佰寻跨境",
+    "cat": "电商跨境",
+    "src": "85167",
+    "desc": "",
+    "url": "https://www.baixun.net/",
+    "basis": "收录站标明佰寻跨境官网为baixun.net，站点实际存在且为跨境服务平台"
+  },
+  {
+    "id": 150,
+    "name": "DIY10跨境卖家导航",
+    "cat": "电商跨境",
+    "src": "85167",
+    "desc": "",
+    "url": "http://www.diy10.com/",
+    "basis": "官网为“DIY10亚马逊卖家网址导航”，权威导航合集标注此域名"
+  },
+  {
+    "id": 151,
+    "name": "跨境123导航",
+    "cat": "电商跨境",
+    "src": "85167",
+    "desc": "",
+    "url": "https://www.kj123.cn/",
+    "basis": "官网首页标题为“跨境123导航(KJ123.CN)”，与站名一致"
+  },
+  {
+    "id": 152,
+    "name": "卖家导航123",
+    "cat": "电商跨境",
+    "src": "85167",
+    "desc": "",
+    "url": "",
+    "basis": "未找到名为“卖家导航123”的独立官网，结果均指向AMZ123或M123，无法唯一定位"
+  },
+  {
+    "id": 153,
+    "name": "电商目录amz亚马逊导航",
+    "cat": "电商跨境",
+    "src": "85167",
+    "desc": "",
+    "url": "http://www.dianshangmulu.com/",
+    "basis": "官网首页标题为“电商目录amz亚马逊导航站”，与站名一致"
+  },
+  {
+    "id": 154,
+    "name": "DLZ123独立站导航",
+    "cat": "电商跨境",
+    "src": "85167",
+    "desc": "",
+    "url": "https://www.dlz123.cn/",
+    "basis": "官网为DLZ123跨境独立站导航，权威导航合集标注此域名"
+  },
+  {
+    "id": 155,
+    "name": "350卖家导航",
+    "cat": "电商跨境",
+    "src": "85167",
+    "desc": "",
+    "url": "http://maijia350.com/",
+    "basis": "官网为“卖家350导航”电商网址导航站，标题与站名高度匹配"
+  },
+  {
+    "id": 156,
+    "name": "AMZDH亚马逊导航",
+    "cat": "电商跨境",
+    "src": "85167",
+    "desc": "",
+    "url": "https://amzdh.com/",
+    "basis": "官网即“AMZDH亚马逊导航”，权威导航合集标注此域名"
+  },
+  {
+    "id": 157,
+    "name": "大木虫学术导航",
+    "cat": "学术",
+    "src": "85167",
+    "desc": "涵盖Google学术入口、文献下载入口、科研工具、专利标准、基金申请、期刊信息的科研导航。",
+    "url": "http://www.4243.net/",
+    "basis": "官网4243.net为大木虫学术导航，权威导航合集与多个来源一致标注"
+  },
+  {
+    "id": 158,
+    "name": "谷粉学术",
+    "cat": "学术",
+    "src": "85167",
+    "desc": "",
+    "url": "https://www.gufen.net/",
+    "basis": "官网首页标题为“谷粉学术”，与站名一致"
+  },
+  {
+    "id": 159,
+    "name": "学术网址导航",
+    "cat": "学术",
+    "src": "85167",
+    "desc": "",
+    "url": "http://start.jisuiketang.com/cn/index.html",
+    "basis": "官网即学术网址导航站，权威学术导航合集标注此网址"
+  },
+  {
+    "id": 160,
+    "name": "CNS学术导航",
+    "cat": "学术",
+    "src": "85167",
+    "desc": "",
+    "url": "https://cnspub.com/",
+    "basis": "官网首页标题为“CNS学术导航|科研从这里开始”，与站名一致"
+  },
+  {
+    "id": 161,
+    "name": "格桑花学术导航网",
+    "cat": "学术",
+    "src": "85167",
+    "desc": "",
+    "url": "http://www.20009.net/",
+    "basis": "官网20009.net为格桑花学术导航网，权威学术导航合集标注此域名"
+  },
+  {
+    "id": 162,
+    "name": "深度学术导航",
+    "cat": "学术",
+    "src": "85167",
+    "desc": "",
+    "url": "https://www.deepdh.com/learning",
+    "basis": "官网页面标题为“深度学术导航”，权威学术导航合集标注此网址"
+  },
+  {
+    "id": 163,
+    "name": "学术导航 快导航网",
+    "cat": "学术",
+    "src": "85167",
+    "desc": "",
+    "url": "https://www.hifast.cn/xueshu",
+    "basis": "快导航网(hifast.cn)官方学术导航页，权威学术导航合集标注此网址"
+  },
+  {
+    "id": 164,
+    "name": "爱学术导航",
+    "cat": "学术",
+    "src": "85167",
+    "desc": "面向科研人员的科研与学术资源导航平台，提供科研网站导航与网址库。",
+    "url": "https://www.ixsdh.com/",
+    "basis": "官网首页标题为“爱学术导航”，与站名一致"
+  },
+  {
+    "id": 165,
+    "name": "大木虫考研导航",
+    "cat": "学术",
+    "src": "85167",
+    "desc": "",
+    "url": "http://www.8006.net/",
+    "basis": "官网8006.net为“大木虫考研导航网”，权威学术导航合集标注此域名"
+  },
+  {
+    "id": 166,
+    "name": "科研网址导航",
+    "cat": "学术",
+    "src": "85167",
+    "desc": "",
+    "url": "",
+    "basis": "搜索结果只有科研导航(nav.research.top)及高校图书馆科研资源页，无与站名精确对应的官方主站，站名泛化无法唯一定位。"
+  },
+  {
+    "id": 167,
+    "name": "学术搜索",
+    "cat": "学术",
+    "src": "85167",
+    "desc": "",
+    "url": "",
+    "basis": "泛化关键词，结果指向百度学术、CNKI学术搜索、国家学术搜索等多个不同平台，无法唯一定位官网。"
+  },
+  {
+    "id": 168,
+    "name": "360导航",
+    "cat": "综合导航",
+    "src": "85167",
+    "desc": "",
+    "url": "https://hao.360.com",
+    "basis": "官网首页直接命中，标题为“360导航_一个主页,整个世界”，页脚为360官方备案信息。"
+  },
+  {
+    "id": 169,
+    "name": "Hao123",
+    "cat": "综合导航",
+    "src": "85167",
+    "desc": "",
+    "url": "https://www.hao123.com",
+    "basis": "官网首页直接命中，标题为“hao123_上网从这里开始”。"
+  },
+  {
+    "id": 170,
+    "name": "打假导航",
+    "cat": "综合导航",
+    "src": "85167",
+    "desc": "面向打假人、执法者、进货人与消费者的查询导航，直通官方数据库核验商标、证书、编号、认证信息。",
+    "url": "",
+    "basis": "泛化关键词，结果为辟谣网、全国打假网、知识产权打假网等多个不同站点，无法唯一定位。"
+  },
+  {
+    "id": 171,
+    "name": "大数据导航",
+    "cat": "综合导航",
+    "src": "85167",
+    "desc": "",
+    "url": "https://hao.199it.com",
+    "basis": "官网首页直接命中，标题即“大数据导航”，为199IT旗下大数据导航站。"
+  },
+  {
+    "id": 172,
+    "name": "番喜导航",
+    "cat": "综合导航",
+    "src": "85167",
+    "desc": "高效便捷办公导航，收藏网址、链接直达、即用即走。",
+    "url": "https://www.fxsh.com",
+    "basis": "官网首页直接命中，多个来源一致确认fxsh.com为番喜导航官网。"
+  },
+  {
+    "id": 173,
+    "name": "学吧导航",
+    "cat": "综合导航",
+    "src": "85167",
+    "desc": "",
+    "url": "https://www.xue8nav.com",
+    "basis": "官网首页直接命中，官网公告声明xue8nav.com为学吧导航唯一官方网站。"
+  },
+  {
+    "id": 174,
+    "name": "沈工导航 工业自动化专业导航",
+    "cat": "综合导航",
+    "src": "85167",
+    "desc": "面向工业自动化、电气、工业互联网、智能工厂、数字工厂从业者的技术产品与服务导航。",
+    "url": "",
+    "basis": "搜索结果均为第三方导航收录与介绍页，官网gyzdh123.com未见首页直接命中，按规则留空。"
+  },
+  {
+    "id": 175,
+    "name": "简视频创作导航",
+    "cat": "综合导航",
+    "src": "85167",
+    "desc": "",
+    "url": "https://www.aewz.com",
+    "basis": "官网首页及关于页直接命中，标题为“简视频-致力打造好用的视频创作导航”。"
+  },
+  {
+    "id": 176,
+    "name": "阿酷导航",
+    "cat": "综合导航",
+    "src": "85167",
+    "desc": "",
+    "url": "https://www.a.cool",
+    "basis": "官网首页与关于页直接命中，明确www.a.cool为阿酷导航官方站。"
+  },
+  {
+    "id": 177,
+    "name": "混剪侠 剪辑师导航",
+    "cat": "综合导航",
+    "src": "85167",
+    "desc": "",
+    "url": "",
+    "basis": "搜索结果均为第三方收录页，混剪侠官网首页未被直接检索到，按规则留空。"
+  },
+  {
+    "id": 178,
+    "name": "快导航网",
+    "cat": "综合导航",
+    "src": "85167",
+    "desc": "",
+    "url": "https://hifast.cn",
+    "basis": "官网首页直接命中，标题为“快导航网-站在前方,为你导航”。"
+  },
+  {
+    "id": 179,
+    "name": "外语导航",
+    "cat": "综合导航",
+    "src": "85167",
+    "desc": "",
+    "url": "",
+    "basis": "泛化关键词，结果为高校外语学习资源汇总页，无“外语导航”官方主站。"
+  },
+  {
+    "id": 180,
+    "name": "鸭先知导航",
+    "cat": "综合导航",
+    "src": "85167",
+    "desc": "",
+    "url": "https://www.yxzhi.com/",
+    "basis": "官网首页直接命中，标题为“鸭先知 - 专注分享优质软件应用、技术教程等资源”。"
+  },
+  {
+    "id": 181,
+    "name": "图欧学习资源导航",
+    "cat": "综合导航",
+    "src": "85167",
+    "desc": "",
+    "url": "https://tuostudy.upnb.top/",
+    "basis": "官网首页直接命中，站长公开发文确认tuostudy.upnb.top为图欧学习资源导航站。"
+  },
+  {
+    "id": 182,
+    "name": "办公人导航",
+    "cat": "综合导航",
+    "src": "85167",
+    "desc": "分享优质网站与软件资源的办公生活导航，帮助节省时间、提高效率。",
+    "url": "https://www.bgrdh.com/",
+    "basis": "官网首页及关于本站页直接命中，标题为“办公人导航-实用的办公生活导航网站”。"
+  },
+  {
+    "id": 183,
+    "name": "深度导航",
+    "cat": "综合导航",
+    "src": "85167",
+    "desc": "",
+    "url": "https://www.deepdh.com/",
+    "basis": "官网分类页(deepdh.com/favorites)直接命中，多个来源确认deepdh.com为深度导航官网。"
+  },
+  {
+    "id": 184,
+    "name": "天天导航",
+    "cat": "综合导航",
+    "src": "85167",
+    "desc": "",
+    "url": "",
+    "basis": "检索到的ttdbh.com显示“站点已暂停”，其余为无关软件或青年驿站结果，已下线无法确证。"
+  },
+  {
+    "id": 185,
+    "name": "学习导航 快导航网",
+    "cat": "综合导航",
+    "src": "85167",
+    "desc": "",
+    "url": "https://hifast.cn/",
+    "basis": "该站为快导航网旗下学习导航栏目，其官方主站为hifast.cn。"
+  },
+  {
+    "id": 186,
+    "name": "元宇宙导航 快导航网",
+    "cat": "综合导航",
+    "src": "85167",
+    "desc": "",
+    "url": "https://hifast.cn/",
+    "basis": "官网栏目页hifast.cn/favorites/yuanyuzhou直接命中，官方主站为hifast.cn。"
+  },
+  {
+    "id": 187,
+    "name": "龙轩导航",
+    "cat": "综合导航",
+    "src": "85167",
+    "desc": "",
+    "url": "http://www.ilxdh.com",
+    "basis": "官网首页直接命中，标题为“龙轩导航-做个有用的导航”。"
+  },
+  {
+    "id": 188,
+    "name": "996导航",
+    "cat": "综合导航",
+    "src": "85167",
+    "desc": "",
+    "url": "",
+    "basis": "存在996nav.com（996设计师导航）与996dh.cn两个不同站点，站名泛化无法唯一定位。"
+  },
+  {
+    "id": 189,
+    "name": "终极导航",
+    "cat": "综合导航",
+    "src": "85167",
+    "desc": "",
+    "url": "https://zjnav.com/",
+    "basis": "官网页直接命中，友链页明确标注“本站链接:https://zjnav.com”。"
+  },
+  {
+    "id": 190,
+    "name": "驿站常用网址",
+    "cat": "综合导航",
+    "src": "85167",
+    "desc": "",
+    "url": "",
+    "basis": "泛化关键词，结果为各地青年驿站信息页，无对应的官方主站。"
+  },
+  {
+    "id": 191,
+    "name": "笔点",
+    "cat": "综合导航",
+    "src": "85167",
+    "desc": "",
+    "url": "https://www.bidianer.com/",
+    "basis": "官网首页直接命中，标题为“笔点 - 用心做简洁、可自定义的网址导航”。"
+  },
+  {
+    "id": 192,
+    "name": "碳导航",
+    "cat": "综合导航",
+    "src": "85167",
+    "desc": "",
+    "url": "",
+    "basis": "泛化关键词，结果为中国碳中和技术平台、双碳服务平台等，无“碳导航”官方主站。"
+  },
+  {
+    "id": 193,
+    "name": "职场办公导航",
+    "cat": "综合导航",
+    "src": "85167",
+    "desc": "",
+    "url": "",
+    "basis": "官网zcbgdh.com仅见于第三方收录页且无首页命中，zcrdh.com为“职场人导航”，无法确证。"
+  },
+  {
+    "id": 194,
+    "name": "Edui123",
+    "cat": "综合导航",
+    "src": "85167",
+    "desc": "",
+    "url": "https://edui123.com/",
+    "basis": "官网首页直接命中，标题为“一对·Edui123 教学工具导航 让教学简单一点点”。"
+  },
+  {
+    "id": 195,
+    "name": "造价行业网址大全",
+    "cat": "综合导航",
+    "src": "85167",
+    "desc": "",
+    "url": "",
+    "basis": "泛化关键词，结果为建设工程造价信息网及造价网址文章，无同名官方主站。"
+  },
+  {
+    "id": 196,
+    "name": "英语网址导航",
+    "cat": "综合导航",
+    "src": "85167",
+    "desc": "",
+    "url": "",
+    "basis": "泛化关键词，结果为各类英语学习资源页，无对应的官方主站。"
+  },
+  {
+    "id": 197,
+    "name": "书法迷导航",
+    "cat": "综合导航",
+    "src": "85167",
+    "desc": "",
+    "url": "http://hao.shufami.com/",
+    "basis": "官网首页直接命中，标题为“书法迷导航_书法字体设计查询导航”。"
+  },
+  {
+    "id": 198,
+    "name": "Site114网站导航",
+    "cat": "综合导航",
+    "src": "85167",
+    "desc": "",
+    "url": "",
+    "basis": "搜索结果均为第三方收录介绍页，官网site114.cn未见首页直接命中，按规则留空。"
+  },
+  {
+    "id": 199,
+    "name": "师恩教育导航",
+    "cat": "综合导航",
+    "src": "85167",
+    "desc": "",
+    "url": "",
+    "basis": "结果指向幼儿教育品牌师恩教育(shien-edu.com)，并非导航站，与站名不匹配。"
+  },
+  {
+    "id": 200,
+    "name": "看国外网站大全",
+    "cat": "综合导航",
+    "src": "85167",
+    "desc": "",
+    "url": "https://www.kanguowai.com/",
+    "basis": "官网首页及关于我们页直接命中，确认kanguowai.com为看国外网址导航官方站。"
+  },
+  {
+    "id": 201,
+    "name": "银行导航 银行家园网",
+    "cat": "综合导航",
+    "src": "85167",
+    "desc": "",
+    "url": "",
+    "basis": "泛化关键词，结果为各银行官网与站点导航页，无对应的官方主站。"
+  },
+  {
+    "id": 202,
+    "name": "奇心导航",
+    "cat": "综合导航",
+    "src": "85167",
+    "desc": "",
+    "url": "https://nav.qixinpro.com/",
+    "basis": "官网首页直接命中，标题为“奇心导航,最懂你的导航网站”。"
+  },
+  {
+    "id": 203,
+    "name": "苦心ios导航",
+    "cat": "综合导航",
+    "src": "85167",
+    "desc": "",
+    "url": "https://93665.xin/",
+    "basis": "微信公众号文章及官方资讯子域xkj.93665.xin等多来源一致确认93665.xin为苦心iOS导航官网。"
+  },
+  {
+    "id": 204,
+    "name": "全球海关网站",
+    "cat": "综合导航",
+    "src": "85167",
+    "desc": "",
+    "url": "",
+    "basis": "泛化关键词，结果为各国海关网址汇总文章，无对应的官方主站。"
+  },
+  {
+    "id": 205,
+    "name": "SBKKO导航",
+    "cat": "综合导航",
+    "src": "85167",
+    "desc": "",
+    "url": "https://nav.sbkko.com/",
+    "basis": "官网首页与关于我们页直接命中，确认nav.sbkko.com为SBKKO导航官方站。"
+  },
+  {
+    "id": 206,
+    "name": "肥肥猫导航",
+    "cat": "综合导航",
+    "src": "85167",
+    "desc": "",
+    "url": "",
+    "basis": "仅在第三方文章中提及该名称，无官网首页命中，无法唯一定位。"
+  },
+  {
+    "id": 207,
+    "name": "呆呆蟹导航",
+    "cat": "综合导航",
+    "src": "85167",
+    "desc": "",
+    "url": "",
+    "basis": "结果指向呆呆豆、呆呆导航(daidaijx.cn)等其它站点，无“呆呆蟹导航”官方主站。"
+  },
+  {
+    "id": 208,
+    "name": "COOL全能导航",
+    "cat": "综合导航",
+    "src": "85167",
+    "desc": "",
+    "url": "https://nav.cocotoolset.cn/",
+    "basis": "官网多个栏目页直接命中，slogan为“酷导航,全能王”，确认其为COOL全能导航官方站。"
+  },
+  {
+    "id": 209,
+    "name": "AI云导航",
+    "cat": "AI",
+    "src": "85019",
+    "desc": "",
+    "url": "",
+    "basis": "泛化关键词，yundh.com为“云导航”而非“AI云导航”，无法唯一定位官网。"
+  },
+  {
+    "id": 210,
+    "name": "飞猪AI导航",
+    "cat": "AI",
+    "src": "85019",
+    "desc": "",
+    "url": "https://feizhuke.com/",
+    "basis": "官网首页直接命中，标题为“非猪ai导航”（原飞猪ai导航），多来源确认feizhuke.com。"
+  },
+  {
+    "id": 211,
+    "name": "2345AI导航",
+    "cat": "AI",
+    "src": "85019",
+    "desc": "",
+    "url": "https://ai.2345.com/",
+    "basis": "官网首页直接命中，标题为“2345AI导航”，系2345官方AI导航主站。"
+  },
+  {
+    "id": 212,
+    "name": "ChatGPT官网",
+    "cat": "AI",
+    "src": "85019",
+    "desc": "",
+    "url": "https://chatgpt.com/",
+    "basis": "OpenAI官方ChatGPT首页，帮助中心与多来源均确认chatgpt.com为网页版官方地址。"
+  },
+  {
+    "id": 213,
+    "name": "文心一言",
+    "cat": "AI",
+    "src": "85019",
+    "desc": "",
+    "url": "https://yiyan.baidu.com/",
+    "basis": "官网首页直接命中，标题为“百度文心助手”，百度官方新闻明确yiyan.baidu.com为文心一言官网。"
+  },
+  {
+    "id": 214,
+    "name": "文心一格",
+    "cat": "AI",
+    "src": "85019",
+    "desc": "",
+    "url": "https://yige.baidu.com/",
+    "basis": "百度AI开放平台等官方来源多处明确yige.baidu.com为文心一格官网。"
+  },
+  {
+    "id": 215,
+    "name": "GPT4",
+    "cat": "AI",
+    "src": "85019",
+    "desc": "",
+    "url": "https://openai.com/index/gpt-4-research/",
+    "basis": "OpenAI官方GPT-4研究介绍页直接命中，确认该域名为GPT-4官方页面。"
+  },
+  {
+    "id": 216,
+    "name": "Bard",
+    "cat": "AI",
+    "src": "85019",
+    "desc": "",
+    "url": "https://gemini.google.com/",
+    "basis": "Google官方说明Bard已更名为Gemini，bard.google.com跳转至gemini.google.com，为其现行官方地址。"
+  },
+  {
+    "id": 217,
+    "name": "Claude",
+    "cat": "AI",
+    "src": "85019",
+    "desc": "",
+    "url": "https://claude.ai/",
+    "basis": "Anthropic官方Claude页面直接命中，帮助中心确认claude.ai为网页版官方地址。"
+  },
+  {
+    "id": 218,
+    "name": "Grok",
+    "cat": "AI",
+    "src": "85019",
+    "desc": "",
+    "url": "https://grok.com/",
+    "basis": "xAI官方文档明确Grok网页端为grok.com，x.ai为xAI官方主站。"
+  },
+  {
+    "id": 219,
+    "name": "免费ChatGPT",
+    "cat": "AI",
+    "src": "85019",
+    "desc": "",
+    "url": "",
+    "basis": "泛化关键词，无“免费ChatGPT”独立官网；chatgpt.com为ChatGPT官网但并非该名称对应站点。"
+  },
+  {
+    "id": 220,
+    "name": "AI对话鸭",
+    "cat": "AI",
+    "src": "85019",
+    "desc": "",
+    "url": "",
+    "basis": "结果指向DuckChat、Dady AI、答鸭AI等其它产品，无“AI对话鸭”官方主站，无法唯一定位。"
+  },
+  {
+    "id": 221,
+    "name": "ChatAlls",
+    "cat": "AI",
+    "src": "85019",
+    "desc": "",
+    "url": "",
+    "basis": "仅找到第三方导航站收录页，站名泛化且 chatall.ai 为另一产品，未确证官网首页"
+  },
+  {
+    "id": 222,
+    "name": "字节豆包",
+    "cat": "AI",
+    "src": "85019",
+    "desc": "",
+    "url": "https://www.doubao.com/",
+    "basis": "官网首页标题为“豆包 - 字节跳动旗下 AI 智能助手”"
+  },
+  {
+    "id": 223,
+    "name": "百度AI伙伴",
+    "cat": "AI",
+    "src": "85019",
+    "desc": "",
+    "url": "https://chat.baidu.com/",
+    "basis": "百度官方开发者文章及百科均指向 chat.baidu.com，产品现更名文心助手"
+  },
+  {
+    "id": 224,
+    "name": "百川大模型",
+    "cat": "AI",
+    "src": "85019",
+    "desc": "",
+    "url": "https://www.baichuan-ai.com/",
+    "basis": "官网首页与用户协议确认百川大模型由百川智能运营"
+  },
+  {
+    "id": 225,
+    "name": "讯飞星火大模型",
+    "cat": "AI",
+    "src": "85019",
+    "desc": "",
+    "url": "https://xinghuo.xfyun.cn/",
+    "basis": "官网隐私政策明确星火网站域名 xinghuo.xfyun.cn"
+  },
+  {
+    "id": 226,
+    "name": "阿里通义",
+    "cat": "AI",
+    "src": "85019",
+    "desc": "",
+    "url": "https://tongyi.aliyun.com/",
+    "basis": "阿里云通义实验室官方站点，含通义千问 Qwen 系列"
+  },
+  {
+    "id": 227,
+    "name": "智谱清言",
+    "cat": "AI",
+    "src": "85019",
+    "desc": "",
+    "url": "https://chatglm.cn/",
+    "basis": "官方隐私政策明确智谱清言网站域名 chatglm.cn"
+  },
+  {
+    "id": 228,
+    "name": "昆仑天工",
+    "cat": "AI",
+    "src": "85019",
+    "desc": "",
+    "url": "https://www.tiangong.cn/",
+    "basis": "天工 AI 官方站点，官方文章指向 tiangong.cn"
+  },
+  {
+    "id": 229,
+    "name": "360智脑",
+    "cat": "AI",
+    "src": "85019",
+    "desc": "",
+    "url": "https://ai.360.com/",
+    "basis": "360 官方智脑大模型主站，标题“360智脑大模型全景”"
+  },
+  {
+    "id": 230,
+    "name": "Poe",
+    "cat": "AI",
+    "src": "85019",
+    "desc": "",
+    "url": "https://poe.com/",
+    "basis": "Quora 官方商业文章明确 Poe 网页版为 poe.com"
+  },
+  {
+    "id": 231,
+    "name": "PI",
+    "cat": "AI",
+    "src": "85019",
+    "desc": "",
+    "url": "https://pi.ai/",
+    "basis": "官方首页标题“Pi, your personal AI”，Inflection AI 出品"
+  },
+  {
+    "id": 232,
+    "name": "Character.AI",
+    "cat": "AI",
+    "src": "85019",
+    "desc": "",
+    "url": "https://character.ai/",
+    "basis": "官方博客确认 character.ai 为主域名"
+  },
+  {
+    "id": 233,
+    "name": "Forefront",
+    "cat": "AI",
+    "src": "85019",
+    "desc": "",
+    "url": "https://forefront.ai/",
+    "basis": "Forefront AI 官方首页"
+  },
+  {
+    "id": 234,
+    "name": "Jasper",
+    "cat": "AI",
+    "src": "85019",
+    "desc": "",
+    "url": "https://www.jasper.ai/",
+    "basis": "Jasper 官方首页，标题与站名一致"
+  },
+  {
+    "id": 235,
+    "name": "小悟空",
+    "cat": "AI",
+    "src": "85019",
+    "desc": "",
+    "url": "https://wukong.com/",
+    "basis": "字节跳动小悟空官方首页，标题与站名一致"
+  },
+  {
+    "id": 236,
+    "name": "小鱼AI写作",
+    "cat": "AI",
+    "src": "85019",
+    "desc": "",
+    "url": "https://www.xiaoyuxiezuo.com/",
+    "basis": "官网首页标题与站名一致，下载站亦标注此官网地址"
+  },
+  {
+    "id": 237,
+    "name": "秘塔写作猫",
+    "cat": "AI",
+    "src": "85019",
+    "desc": "",
+    "url": "https://xiezuocat.com/",
+    "basis": "多个来源一致确认为秘塔写作猫官网"
+  },
+  {
+    "id": 238,
+    "name": "火山写作",
+    "cat": "AI",
+    "src": "85019",
+    "desc": "",
+    "url": "https://www.writingo.net/",
+    "basis": "字节火山写作官方文章标注官网 writingo.net"
+  },
+  {
+    "id": 239,
+    "name": "Notion AI",
+    "cat": "AI",
+    "src": "85019",
+    "desc": "",
+    "url": "https://www.notion.so/",
+    "basis": "Notion 官方站点，AI 为其内置的官方功能"
+  },
+  {
+    "id": 240,
+    "name": "万彩AI",
+    "cat": "AI",
+    "src": "85019",
+    "desc": "",
+    "url": "https://ai.kezhan365.com/",
+    "basis": "万彩 AI 用户服务协议明确官网为 ai.kezhan365.com"
+  },
+  {
+    "id": 241,
+    "name": "爱改写",
+    "cat": "AI",
+    "src": "85019",
+    "desc": "",
+    "url": "https://www.aigaixie.com/",
+    "basis": "官方服务条款明确运营爱改写 www.aigaixie.com"
+  },
+  {
+    "id": 242,
+    "name": "DeepL Write",
+    "cat": "AI",
+    "src": "85019",
+    "desc": "",
+    "url": "https://www.deepl.com/write",
+    "basis": "DeepL 官方博客指向 DeepL.com/write 写作工具页"
+  },
+  {
+    "id": 243,
+    "name": "笔灵AI",
+    "cat": "AI",
+    "src": "85019",
+    "desc": "",
+    "url": "https://ibiling.cn/",
+    "basis": "官网首页标题“笔灵AI写作”，官方公众号标注 ibiling.cn"
+  },
+  {
+    "id": 244,
+    "name": "copy.ai",
+    "cat": "AI",
+    "src": "85019",
+    "desc": "",
+    "url": "https://www.copy.ai/",
+    "basis": "Copy.ai 官方站点，多个来源标注官网 copy.ai"
+  },
+  {
+    "id": 245,
+    "name": "有道写作",
+    "cat": "AI",
+    "src": "85019",
+    "desc": "",
+    "url": "https://write.youdao.com/",
+    "basis": "有道写作官网，网易有道出品，多个来源标注此地址"
+  },
+  {
+    "id": 246,
+    "name": "腾讯Effidit",
+    "cat": "AI",
+    "src": "85019",
+    "desc": "",
+    "url": "https://effidit.qq.com/",
+    "basis": "腾讯 AI Lab 官方文章给出体验网址 effidit.qq.com"
+  },
+  {
+    "id": 247,
+    "name": "星火内容运营大师",
+    "cat": "AI",
+    "src": "85019",
+    "desc": "",
+    "url": "https://turbodesk.xfyun.cn/",
+    "basis": "讯飞官方产品页，现已更名讯飞绘文，官网 turbodesk.xfyun.cn"
+  },
+  {
+    "id": 248,
+    "name": "度加创作工具",
+    "cat": "AI",
+    "src": "85019",
+    "desc": "",
+    "url": "https://aigc.baidu.com/",
+    "basis": "官网首页标题“度加创作工具-百度官方出品”"
+  },
+  {
+    "id": 249,
+    "name": "创作王",
+    "cat": "AI",
+    "src": "85019",
+    "desc": "",
+    "url": "",
+    "basis": "仅找到导航站收录页指向 aiapp.cc，且与其他“创作王”软件混淆，未确证官网"
+  },
+  {
+    "id": 250,
+    "name": "Giiso智搜",
+    "cat": "AI",
+    "src": "85019",
+    "desc": "",
+    "url": "https://www.giiso.com/",
+    "basis": "Giiso/智搜官网，深圳市智搜信息技术有限公司出品"
+  },
+  {
+    "id": 251,
+    "name": "讯飞智检",
+    "cat": "AI",
+    "src": "85019",
+    "desc": "",
+    "url": "https://zj.xfyun.cn/",
+    "basis": "讯飞智检官网，科大讯飞开放平台旗下产品"
+  },
+  {
+    "id": 252,
+    "name": "火龙果写作",
+    "cat": "AI",
+    "src": "85019",
+    "desc": "",
+    "url": "https://www.mypitaya.com/",
+    "basis": "官网首页，官方文章标注火龙果官网 mypitaya.com"
+  },
+  {
+    "id": 253,
+    "name": "剪映",
+    "cat": "AI",
+    "src": "85019",
+    "desc": "",
+    "url": "https://www.capcut.cn/",
+    "basis": "剪映中国官网，页面标题“剪映官网”"
+  },
+  {
+    "id": 254,
+    "name": "万兴喵影",
+    "cat": "AI",
+    "src": "85019",
+    "desc": "",
+    "url": "https://miao.wondershare.cn/",
+    "basis": "万兴科技旗下万兴喵影官方首页"
+  },
+  {
+    "id": 255,
+    "name": "腾讯智影",
+    "cat": "AI",
+    "src": "85019",
+    "desc": "",
+    "url": "https://zenvideo.qq.com/",
+    "basis": "腾讯云官方文章明确智影官网 zenvideo.qq.com"
+  },
+  {
+    "id": 256,
+    "name": "万兴播爆",
+    "cat": "AI",
+    "src": "85019",
+    "desc": "",
+    "url": "https://virbo.wondershare.cn/",
+    "basis": "万兴科技官方文章标注万兴播爆官网 virbo.wondershare.cn"
+  },
+  {
+    "id": 257,
+    "name": "一帧秒创",
+    "cat": "AI",
+    "src": "85019",
+    "desc": "",
+    "url": "https://aigc.yizhentv.com/",
+    "basis": "官方声明唯一官网 aigc.yizhentv.com，新壹科技出品"
+  },
+  {
+    "id": 258,
+    "name": "即创",
+    "cat": "AI",
+    "src": "85019",
+    "desc": "",
+    "url": "https://aic.oceanengine.com/",
+    "basis": "即创平台服务协议明确官网 aic.oceanengine.com，字节巨量引擎旗下"
+  },
+  {
+    "id": 259,
+    "name": "Runway",
+    "cat": "AI",
+    "src": "85019",
+    "desc": "",
+    "url": "https://runway.com/",
+    "basis": "Runway 官方首页标题“Runway AI Image and Video Generator”"
+  },
+  {
+    "id": 260,
+    "name": "D-ID",
+    "cat": "AI",
+    "src": "85019",
+    "desc": "",
+    "url": "https://www.d-id.com/",
+    "basis": "官方首页标题含 D-ID，产品介绍与站名一致"
+  },
+  {
+    "id": 261,
+    "name": "快剪辑",
+    "cat": "AI",
+    "src": "85019",
+    "desc": "",
+    "url": "https://www.kuaijianji.com/",
+    "basis": "快剪辑官网，360 旗下，官方文章标注此地址"
+  },
+  {
+    "id": 262,
+    "name": "Wonder Studio",
+    "cat": "AI",
+    "src": "85019",
+    "desc": "",
+    "url": "https://wonderdynamics.com/wonderstudio",
+    "basis": "官方页面注明原 Wonder Studio 现为 Autodesk Flow Studio"
+  },
+  {
+    "id": 263,
+    "name": "Pika",
+    "cat": "AI",
+    "src": "85019",
+    "desc": "",
+    "url": "https://pika.art/",
+    "basis": "Pika 官方首页，标题“AI Creative Tools Built for Creatives”"
+  },
+  {
+    "id": 264,
+    "name": "Artflow",
+    "cat": "AI",
+    "src": "85019",
+    "desc": "",
+    "url": "https://artflow.ai/",
+    "basis": "多个来源一致确认 Artflow AI 官网入口为 artflow.ai"
+  },
+  {
+    "id": 265,
+    "name": "万彩微影",
+    "cat": "AI",
+    "src": "85019",
+    "desc": "",
+    "url": "https://www.animiz.cn/microvideo/",
+    "basis": "万彩微影官方页面，广州万彩信息技术出品"
+  },
+  {
+    "id": 266,
+    "name": "绘影字幕",
+    "cat": "AI",
+    "src": "85019",
+    "desc": "",
+    "url": "https://zeemo.ai/",
+    "basis": "绘影字幕（Zeemo）官方主站，站内大量绘影字幕中文页面，另有国内域名 huiyingzimu.com"
+  },
+  {
+    "id": 267,
+    "name": "Gencraft",
+    "cat": "AI",
+    "src": "85019",
+    "desc": "",
+    "url": "https://gencraft.com/",
+    "basis": "官方条款确认网站 www.gencraft.com"
+  },
+  {
+    "id": 268,
+    "name": "Synthesys",
+    "cat": "AI",
+    "src": "85019",
+    "desc": "",
+    "url": "https://synthesys.io/",
+    "basis": "Synthesys 官方首页，标题与站名一致"
+  },
+  {
+    "id": 269,
+    "name": "Cutout.Pro",
+    "cat": "AI",
+    "src": "85019",
+    "desc": "",
+    "url": "https://www.cutout.pro/",
+    "basis": "Cutout.pro 官方首页，标题与站名一致"
+  },
+  {
+    "id": 270,
+    "name": "Colossyan",
+    "cat": "AI",
+    "src": "85019",
+    "desc": "",
+    "url": "https://www.colossyan.com/",
+    "basis": "Colossyan 官方首页，标题与站名一致"
+  },
+  {
+    "id": 271,
+    "name": "AVCLabs",
+    "cat": "AI",
+    "src": "85019",
+    "desc": "",
+    "url": "https://www.avclabs.com/",
+    "basis": "AVCLabs 官方首页，标题“AVCLabs AI”"
+  },
+  {
+    "id": 272,
+    "name": "Elai.io",
+    "cat": "AI",
+    "src": "85019",
+    "desc": "",
+    "url": "https://elai.io/",
+    "basis": "Elai.io 官方首页，标题与站名一致"
+  },
+  {
+    "id": 273,
+    "name": "GitHub Copilot",
+    "cat": "AI",
+    "src": "85019",
+    "desc": "",
+    "url": "https://github.com/features/copilot",
+    "basis": "GitHub 官方 Copilot 产品页"
+  },
+  {
+    "id": 274,
+    "name": "cursor",
+    "cat": "AI",
+    "src": "85019",
+    "desc": "",
+    "url": "https://cursor.com/",
+    "basis": "Cursor 官方首页"
+  },
+  {
+    "id": 275,
+    "name": "Tabnine",
+    "cat": "AI",
+    "src": "85019",
+    "desc": "",
+    "url": "https://www.tabnine.com/",
+    "basis": "Tabnine 官方首页，标题与站名一致"
+  },
+  {
+    "id": 276,
+    "name": "v0.dev",
+    "cat": "AI",
+    "src": "85019",
+    "desc": "",
+    "url": "https://v0.dev/",
+    "basis": "搜索结果首位为 v0 by Vercel 官方站点 v0.dev，首页与文档域名一致。"
+  },
+  {
+    "id": 277,
+    "name": "MarsX",
+    "cat": "AI",
+    "src": "85019",
+    "desc": "",
+    "url": "https://marsx.dev/",
+    "basis": "marsx.dev 首页为 AI 开发平台 MarsX（Code+No-Code+AI+Micro-Apps）官方站；同名元宇宙社交站非此类工具。"
+  },
+  {
+    "id": 278,
+    "name": "Fronty",
+    "cat": "AI",
+    "src": "85019",
+    "desc": "",
+    "url": "https://fronty.com/",
+    "basis": "fronty.com 为 Fronty 图片转代码/AI 建站工具官方首页，功能页与文档同域。"
+  },
+  {
+    "id": 279,
+    "name": "Locofy",
+    "cat": "AI",
+    "src": "85019",
+    "desc": "",
+    "url": "https://www.locofy.ai/",
+    "basis": "locofy.ai 首页为 Locofy 设计转代码工具官方主站。"
+  },
+  {
+    "id": 280,
+    "name": "Deco",
+    "cat": "AI",
+    "src": "85019",
+    "desc": "",
+    "url": "https://deco.cx/",
+    "basis": "多篇资料将 deco.cx 列为 Deco（Web 前端集成/设计转代码平台）官网，与同批 AI 建站工具定位一致。"
+  },
+  {
+    "id": 281,
+    "name": "Imgcook",
+    "cat": "AI",
+    "src": "85019",
+    "desc": "",
+    "url": "https://imgcook.com/",
+    "basis": "imgcook.com 为阿里图像大厨设计稿生成代码平台官方首页，含文档与插件下载。"
+  },
+  {
+    "id": 282,
+    "name": "Quest AI",
+    "cat": "AI",
+    "src": "85019",
+    "desc": "",
+    "url": "https://www.quest.ai/",
+    "basis": "多家站点及官方 Figma/XD 插件 manifest 均标注官网 quest.ai，为设计稿转 React 代码工具；抓取时临时 503 但并非下线。"
+  },
+  {
+    "id": 283,
+    "name": "CodeGeeX",
+    "cat": "AI",
+    "src": "85019",
+    "desc": "",
+    "url": "https://codegeex.cn/",
+    "basis": "codegeex.cn 为智谱 CodeGeeX 智能编程助手官方首页，页面内自称 www.codegeex.cn。"
+  },
+  {
+    "id": 284,
+    "name": "AskCodi",
+    "cat": "AI",
+    "src": "85019",
+    "desc": "",
+    "url": "https://www.askcodi.com/",
+    "basis": "askcodi.com 为 AskCodi AI 编程助手官方首页。"
+  },
+  {
+    "id": 285,
+    "name": "CodeArts Snap",
+    "cat": "AI",
+    "src": "85019",
+    "desc": "",
+    "url": "",
+    "basis": "华为云旗下产品（已更名 CodeArts 盘古助手），仅有 support.huaweicloud.com 文档页，无独立官方主站首页。"
+  },
+  {
+    "id": 286,
+    "name": "iFlyCode",
+    "cat": "AI",
+    "src": "85019",
+    "desc": "",
+    "url": "https://iflycode.xfyun.cn/",
+    "basis": "多个来源均指明科大讯飞 iFlyCode 智能编程助手官网为 iflycode.xfyun.cn。"
+  },
+  {
+    "id": 287,
+    "name": "CodeFuse",
+    "cat": "AI",
+    "src": "85019",
+    "desc": "",
+    "url": "https://codefuse.ai/",
+    "basis": "codefuse.ai 为蚂蚁 CodeFuse 代码大模型官方开源站，官网与文档同域。"
+  },
+  {
+    "id": 288,
+    "name": "Comate",
+    "cat": "AI",
+    "src": "85019",
+    "desc": "",
+    "url": "https://comate.baidu.com/",
+    "basis": "comate.baidu.com 为百度文心快码（Baidu Comate）官方首页。"
+  },
+  {
+    "id": 289,
+    "name": "通义灵码",
+    "cat": "AI",
+    "src": "85019",
+    "desc": "",
+    "url": "https://lingma.aliyun.com/",
+    "basis": "lingma.aliyun.com 为阿里云通义灵码智能编码助手官方首页。"
+  },
+  {
+    "id": 290,
+    "name": "ChatDev",
+    "cat": "AI",
+    "src": "85019",
+    "desc": "",
+    "url": "https://chatdev.ai/",
+    "basis": "chatdev.ai 为 OpenBMB ChatDev 虚拟软件公司项目官方站，页面直链其 GitHub 仓库。"
+  },
+  {
+    "id": 291,
+    "name": "百度翻译",
+    "cat": "AI",
+    "src": "85019",
+    "desc": "",
+    "url": "https://fanyi.baidu.com/",
+    "basis": "fanyi.baidu.com 为百度翻译官方站点，首页标注百度翻译官网。"
+  },
+  {
+    "id": 292,
+    "name": "DeepL翻译",
+    "cat": "AI",
+    "src": "85019",
+    "desc": "",
+    "url": "https://www.deepl.com/",
+    "basis": "deepl.com 为 DeepL 官方语言 AI 翻译平台首页，含中文版 /zh。"
+  },
+  {
+    "id": 293,
+    "name": "象寄翻译",
+    "cat": "AI",
+    "src": "85019",
+    "desc": "",
+    "url": "https://www.xiangjifanyi.com/",
+    "basis": "xiangjifanyi.com 为象寄翻译官方站，关于我们页载明苏州象寄科技。"
+  },
+  {
+    "id": 294,
+    "name": "Google翻译",
+    "cat": "AI",
+    "src": "85019",
+    "desc": "",
+    "url": "https://translate.google.com/",
+    "basis": "搜索结果均为 translate.google.* 谷歌官方域名，其规范主站为 translate.google.com。"
+  },
+  {
+    "id": 295,
+    "name": "必应翻译",
+    "cat": "AI",
+    "src": "85019",
+    "desc": "",
+    "url": "https://www.bing.com/translator",
+    "basis": "微软官方文档指明 Bing 翻译入口为 www.bing.com/translator，并有官方 translator.bing.com。"
+  },
+  {
+    "id": 296,
+    "name": "有道翻译",
+    "cat": "AI",
+    "src": "85019",
+    "desc": "",
+    "url": "https://fanyi.youdao.com/",
+    "basis": "fanyi.youdao.com 为网易有道翻译官方在线站点，其余相似域名为第三方仿站。"
+  },
+  {
+    "id": 297,
+    "name": "火山翻译",
+    "cat": "AI",
+    "src": "85019",
+    "desc": "",
+    "url": "https://translate.volcengine.com/",
+    "basis": "火山引擎官方文档多处指明火山翻译官网为 translate.volcengine.com。"
+  },
+  {
+    "id": 298,
+    "name": "搜狗翻译",
+    "cat": "AI",
+    "src": "85019",
+    "desc": "",
+    "url": "https://fanyi.sogou.com/",
+    "basis": "fanyi.sogou.com 为搜狗翻译官方首页，标注贴身智能翻译专家。"
+  },
+  {
+    "id": 299,
+    "name": "网易见外",
+    "cat": "AI",
+    "src": "85019",
+    "desc": "",
+    "url": "https://sight.youdao.com/",
+    "basis": "sight.youdao.com 为网易见外 AI 智能语音转写听翻平台官方首页。"
+  },
+  {
+    "id": 300,
+    "name": "阿里翻译",
+    "cat": "AI",
+    "src": "85019",
+    "desc": "",
+    "url": "https://alynx.alifanyi.com/",
+    "basis": "alifanyi.com 为阿里翻译官方域名，ALYNX 在线翻译平台为其官方翻译站点。"
+  },
+  {
+    "id": 301,
+    "name": "腾讯翻译君",
+    "cat": "AI",
+    "src": "85019",
+    "desc": "",
+    "url": "https://fanyi.qq.com/",
+    "basis": "fanyi.qq.com 为腾讯翻译君在线翻译官方首页，另有 translator.qq.com 产品介绍页。"
+  },
+  {
+    "id": 302,
+    "name": "腾讯交互翻译",
+    "cat": "AI",
+    "src": "85019",
+    "desc": "",
+    "url": "https://transmart.qq.com/",
+    "basis": "transmart.qq.com 为腾讯交互翻译 TranSmart 官方站，含中文介绍页。"
+  },
+  {
+    "id": 303,
+    "name": "讯飞智能翻译",
+    "cat": "AI",
+    "src": "85019",
+    "desc": "",
+    "url": "https://www.iflytranslate.com/",
+    "basis": "iflytranslate.com 为讯飞翻译官方一站式平台首页；fanyi.xfyun.cn 为同厂在线翻译页。"
+  },
+  {
+    "id": 304,
+    "name": "爱词霸",
+    "cat": "AI",
+    "src": "85019",
+    "desc": "",
+    "url": "https://www.iciba.com/",
+    "basis": "iciba.com 为爱词霸/金山词霸官方在线词典翻译首页。"
+  },
+  {
+    "id": 305,
+    "name": "金山快译",
+    "cat": "AI",
+    "src": "85019",
+    "desc": "",
+    "url": "",
+    "basis": "该软件已被金山停止维护，搜索结果仅有第三方下载站与早年新闻页，无有效官方主站。"
+  },
+  {
+    "id": 306,
+    "name": "彩云小译",
+    "cat": "AI",
+    "src": "85019",
+    "desc": "",
+    "url": "https://fanyi.caiyunapp.com/",
+    "basis": "官方公众号与文档均指明彩云小译 Web 官网为 fanyi.caiyunapp.com。"
+  },
+  {
+    "id": 307,
+    "name": "一键抠图",
+    "cat": "AI",
+    "src": "85019",
+    "desc": "",
+    "url": "https://www.yijiankoutu.com/",
+    "basis": "yijiankoutu.com 为一键抠图在线抠图换背景工具官方首页。"
+  },
+  {
+    "id": 308,
+    "name": "remove.bg中文",
+    "cat": "AI",
+    "src": "85019",
+    "desc": "",
+    "url": "https://www.remove.bg/zh",
+    "basis": "www.remove.bg/zh 为 remove.bg 官方中文页；官方公告其业务正迁移至 Canva。"
+  },
+  {
+    "id": 309,
+    "name": "清图",
+    "cat": "AI",
+    "src": "85019",
+    "desc": "",
+    "url": "https://qingtu.cn/",
+    "basis": "多个工具导航与介绍页一致标明清图官网为 qingtu.cn。"
+  },
+  {
+    "id": 310,
+    "name": "BgEraser",
+    "cat": "AI",
+    "src": "85019",
+    "desc": "",
+    "url": "https://bgeraser.com/",
+    "basis": "bgeraser.com 为 BgEraser AI 批量去背景工具官方首页，含中文版 cn.bgeraser.com。"
+  },
+  {
+    "id": 311,
+    "name": "稿定抠图",
+    "cat": "AI",
+    "src": "85019",
+    "desc": "",
+    "url": "https://koutu.gaoding.com/",
+    "basis": "koutu.gaoding.com 为稿定设计旗下稿定抠图官方页面。"
+  },
+  {
+    "id": 312,
+    "name": "PhotoRoom",
+    "cat": "AI",
+    "src": "85019",
+    "desc": "",
+    "url": "https://www.photoroom.com/",
+    "basis": "photoroom.com 为 Photoroom AI 图片编辑/去背景工具官方首页。"
+  },
+  {
+    "id": 313,
+    "name": "PicWish",
+    "cat": "AI",
+    "src": "85019",
+    "desc": "",
+    "url": "https://picwish.com/",
+    "basis": "picwish.com 为 PicWish AI 图片编辑与抠图工具官方首页。"
+  },
+  {
+    "id": 314,
+    "name": "BGremover",
+    "cat": "AI",
+    "src": "85019",
+    "desc": "",
+    "url": "https://bgremover.com/",
+    "basis": "bgremover.com 为 BGRemover 免费 AI 去背景工具官方首页，含中文版。"
+  },
+  {
+    "id": 315,
+    "name": "Cutout.Pro抠图",
+    "cat": "AI",
+    "src": "85019",
+    "desc": "",
+    "url": "https://www.cutout.pro/",
+    "basis": "cutout.pro 为 Cutout.Pro AI 图片编辑与抠图平台官方首页，含 zh-cn 中文版。"
+  },
+  {
+    "id": 316,
+    "name": "Slazzer",
+    "cat": "AI",
+    "src": "85019",
+    "desc": "",
+    "url": "https://www.slazzer.com/",
+    "basis": "多篇资料与导航一致标注 Slazzer 官网为 slazzer.com。"
+  },
+  {
+    "id": 317,
+    "name": "Background Remover",
+    "cat": "AI",
+    "src": "85019",
+    "desc": "",
+    "url": "",
+    "basis": "名称过于泛化，搜索结果指向多个不同厂商的去背景工具页，无法唯一定位官方主站。"
+  },
+  {
+    "id": 318,
+    "name": "顽兔抠图",
+    "cat": "AI",
+    "src": "85019",
+    "desc": "",
+    "url": "https://d.design/toolbox/cutout",
+    "basis": "近期资料指明顽兔抠图已迁入阿里堆友平台，官方入口为 d.design/toolbox/cutout（旧址 alidesign.taobao.com）。"
+  },
+  {
+    "id": 319,
+    "name": "GoProd",
+    "cat": "AI",
+    "src": "85019",
+    "desc": "",
+    "url": "https://icons8.com/goprod",
+    "basis": "多个来源指明 GoProd 由 Icons8 推出，官方页为 icons8.com/goprod。"
+  },
+  {
+    "id": 320,
+    "name": "BgSub",
+    "cat": "AI",
+    "src": "85019",
+    "desc": "",
+    "url": "https://bgsub.com/",
+    "basis": "bgsub.com 为 BgSub 本地去背景工具官方首页，另有中文镜像 bgsub.cn。"
+  },
+  {
+    "id": 321,
+    "name": "Erase.bg",
+    "cat": "AI",
+    "src": "85019",
+    "desc": "",
+    "url": "https://www.erase.bg/",
+    "basis": "erase.bg 为 PixelBin 旗下 Erase.bg 去背景工具官方首页。"
+  },
+  {
+    "id": 322,
+    "name": "Removal.AI",
+    "cat": "AI",
+    "src": "85019",
+    "desc": "",
+    "url": "https://removal.ai/",
+    "basis": "removal.ai 为 Removal.AI 背景移除工具官方首页，含中文版 /zh。"
+  },
+  {
+    "id": 323,
+    "name": "Img.Upscaler",
+    "cat": "AI",
+    "src": "85019",
+    "desc": "",
+    "url": "https://imgupscaler.com/",
+    "basis": "imgupscaler.com 为 ImgUpscaler AI 图片放大工具官方首页；另有相似站 imgupscaler.ai。"
+  },
+  {
+    "id": 324,
+    "name": "Upscale.Media",
+    "cat": "AI",
+    "src": "85019",
+    "desc": "",
+    "url": "https://www.upscale.media/",
+    "basis": "upscale.media 为 Upscale.Media AI 图片放大工具官方首页。"
+  },
+  {
+    "id": 325,
+    "name": "Pixelhunter",
+    "cat": "AI",
+    "src": "85019",
+    "desc": "",
+    "url": "https://pixelhunter.io/",
+    "basis": "多个导航与工具库一致标注 Pixelhunter 官网为 pixelhunter.io。"
+  },
+  {
+    "id": 326,
+    "name": "Nero Image Upscaler",
+    "cat": "AI",
+    "src": "85019",
+    "desc": "",
+    "url": "https://ai.nero.com/image-upscaler",
+    "basis": "Nero 官方页面指明其 AI Image Upscaler 在线工具入口为 ai.nero.com/image-upscaler。"
+  },
+  {
+    "id": 327,
+    "name": "Image Enlarger",
+    "cat": "AI",
+    "src": "85019",
+    "desc": "",
+    "url": "https://imglarger.com/",
+    "basis": "imglarger.com 以 AI Image Enlarger 为品牌提供图片放大服务，为该类工具官方站。"
+  },
+  {
+    "id": 328,
+    "name": "Upscalepics",
+    "cat": "AI",
+    "src": "85019",
+    "desc": "",
+    "url": "https://upscalepics.com/",
+    "basis": "多个来源指明 Upscalepics 官网为 upscalepics.com。"
+  },
+  {
+    "id": 329,
+    "name": "BigJPG",
+    "cat": "AI",
+    "src": "85019",
+    "desc": "",
+    "url": "https://bigjpg.com/",
+    "basis": "bigjpg.com 为 BigJPG AI 图片无损放大工具官方首页。"
+  }
+]

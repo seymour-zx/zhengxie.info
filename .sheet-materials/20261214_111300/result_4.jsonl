@@ -1,0 +1,55 @@
+{"id": 166, "name": "科研网址导航", "url": "", "basis": "搜索结果只有科研导航(nav.research.top)及高校图书馆科研资源页，无与站名精确对应的官方主站，站名泛化无法唯一定位。"}
+{"id": 167, "name": "学术搜索", "url": "", "basis": "泛化关键词，结果指向百度学术、CNKI学术搜索、国家学术搜索等多个不同平台，无法唯一定位官网。"}
+{"id": 168, "name": "360导航", "url": "https://hao.360.com", "basis": "官网首页直接命中，标题为“360导航_一个主页,整个世界”，页脚为360官方备案信息。"}
+{"id": 169, "name": "Hao123", "url": "https://www.hao123.com", "basis": "官网首页直接命中，标题为“hao123_上网从这里开始”。"}
+{"id": 170, "name": "打假导航", "url": "", "basis": "泛化关键词，结果为辟谣网、全国打假网、知识产权打假网等多个不同站点，无法唯一定位。"}
+{"id": 171, "name": "大数据导航", "url": "https://hao.199it.com", "basis": "官网首页直接命中，标题即“大数据导航”，为199IT旗下大数据导航站。"}
+{"id": 172, "name": "番喜导航", "url": "https://www.fxsh.com", "basis": "官网首页直接命中，多个来源一致确认fxsh.com为番喜导航官网。"}
+{"id": 173, "name": "学吧导航", "url": "https://www.xue8nav.com", "basis": "官网首页直接命中，官网公告声明xue8nav.com为学吧导航唯一官方网站。"}
+{"id": 174, "name": "沈工导航 工业自动化专业导航", "url": "", "basis": "搜索结果均为第三方导航收录与介绍页，官网gyzdh123.com未见首页直接命中，按规则留空。"}
+{"id": 175, "name": "简视频创作导航", "url": "https://www.aewz.com", "basis": "官网首页及关于页直接命中，标题为“简视频-致力打造好用的视频创作导航”。"}
+{"id": 176, "name": "阿酷导航", "url": "https://www.a.cool", "basis": "官网首页与关于页直接命中，明确www.a.cool为阿酷导航官方站。"}
+{"id": 177, "name": "混剪侠 剪辑师导航", "url": "", "basis": "搜索结果均为第三方收录页，混剪侠官网首页未被直接检索到，按规则留空。"}
+{"id": 178, "name": "快导航网", "url": "https://hifast.cn", "basis": "官网首页直接命中，标题为“快导航网-站在前方,为你导航”。"}
+{"id": 179, "name": "外语导航", "url": "", "basis": "泛化关键词，结果为高校外语学习资源汇总页，无“外语导航”官方主站。"}
+{"id": 180, "name": "鸭先知导航", "url": "https://www.yxzhi.com/", "basis": "官网首页直接命中，标题为“鸭先知 - 专注分享优质软件应用、技术教程等资源”。"}
+{"id": 181, "name": "图欧学习资源导航", "url": "https://tuostudy.upnb.top/", "basis": "官网首页直接命中，站长公开发文确认tuostudy.upnb.top为图欧学习资源导航站。"}
+{"id": 182, "name": "办公人导航", "url": "https://www.bgrdh.com/", "basis": "官网首页及关于本站页直接命中，标题为“办公人导航-实用的办公生活导航网站”。"}
+{"id": 183, "name": "深度导航", "url": "https://www.deepdh.com/", "basis": "官网分类页(deepdh.com/favorites)直接命中，多个来源确认deepdh.com为深度导航官网。"}
+{"id": 184, "name": "天天导航", "url": "", "basis": "检索到的ttdbh.com显示“站点已暂停”，其余为无关软件或青年驿站结果，已下线无法确证。"}
+{"id": 185, "name": "学习导航 快导航网", "url": "https://hifast.cn/", "basis": "该站为快导航网旗下学习导航栏目，其官方主站为hifast.cn。"}
+{"id": 186, "name": "元宇宙导航 快导航网", "url": "https://hifast.cn/", "basis": "官网栏目页hifast.cn/favorites/yuanyuzhou直接命中，官方主站为hifast.cn。"}
+{"id": 187, "name": "龙轩导航", "url": "http://www.ilxdh.com", "basis": "官网首页直接命中，标题为“龙轩导航-做个有用的导航”。"}
+{"id": 188, "name": "996导航", "url": "", "basis": "存在996nav.com（996设计师导航）与996dh.cn两个不同站点，站名泛化无法唯一定位。"}
+{"id": 189, "name": "终极导航", "url": "https://zjnav.com/", "basis": "官网页直接命中，友链页明确标注“本站链接:https://zjnav.com”。"}
+{"id": 190, "name": "驿站常用网址", "url": "", "basis": "泛化关键词，结果为各地青年驿站信息页，无对应的官方主站。"}
+{"id": 191, "name": "笔点", "url": "https://www.bidianer.com/", "basis": "官网首页直接命中，标题为“笔点 - 用心做简洁、可自定义的网址导航”。"}
+{"id": 192, "name": "碳导航", "url": "", "basis": "泛化关键词，结果为中国碳中和技术平台、双碳服务平台等，无“碳导航”官方主站。"}
+{"id": 193, "name": "职场办公导航", "url": "", "basis": "官网zcbgdh.com仅见于第三方收录页且无首页命中，zcrdh.com为“职场人导航”，无法确证。"}
+{"id": 194, "name": "Edui123", "url": "https://edui123.com/", "basis": "官网首页直接命中，标题为“一对·Edui123 教学工具导航 让教学简单一点点”。"}
+{"id": 195, "name": "造价行业网址大全", "url": "", "basis": "泛化关键词，结果为建设工程造价信息网及造价网址文章，无同名官方主站。"}
+{"id": 196, "name": "英语网址导航", "url": "", "basis": "泛化关键词，结果为各类英语学习资源页，无对应的官方主站。"}
+{"id": 197, "name": "书法迷导航", "url": "http://hao.shufami.com/", "basis": "官网首页直接命中，标题为“书法迷导航_书法字体设计查询导航”。"}
+{"id": 198, "name": "Site114网站导航", "url": "", "basis": "搜索结果均为第三方收录介绍页，官网site114.cn未见首页直接命中，按规则留空。"}
+{"id": 199, "name": "师恩教育导航", "url": "", "basis": "结果指向幼儿教育品牌师恩教育(shien-edu.com)，并非导航站，与站名不匹配。"}
+{"id": 200, "name": "看国外网站大全", "url": "https://www.kanguowai.com/", "basis": "官网首页及关于我们页直接命中，确认kanguowai.com为看国外网址导航官方站。"}
+{"id": 201, "name": "银行导航 银行家园网", "url": "", "basis": "泛化关键词，结果为各银行官网与站点导航页，无对应的官方主站。"}
+{"id": 202, "name": "奇心导航", "url": "https://nav.qixinpro.com/", "basis": "官网首页直接命中，标题为“奇心导航,最懂你的导航网站”。"}
+{"id": 203, "name": "苦心ios导航", "url": "https://93665.xin/", "basis": "微信公众号文章及官方资讯子域xkj.93665.xin等多来源一致确认93665.xin为苦心iOS导航官网。"}
+{"id": 204, "name": "全球海关网站", "url": "", "basis": "泛化关键词，结果为各国海关网址汇总文章，无对应的官方主站。"}
+{"id": 205, "name": "SBKKO导航", "url": "https://nav.sbkko.com/", "basis": "官网首页与关于我们页直接命中，确认nav.sbkko.com为SBKKO导航官方站。"}
+{"id": 206, "name": "肥肥猫导航", "url": "", "basis": "仅在第三方文章中提及该名称，无官网首页命中，无法唯一定位。"}
+{"id": 207, "name": "呆呆蟹导航", "url": "", "basis": "结果指向呆呆豆、呆呆导航(daidaijx.cn)等其它站点，无“呆呆蟹导航”官方主站。"}
+{"id": 208, "name": "COOL全能导航", "url": "https://nav.cocotoolset.cn/", "basis": "官网多个栏目页直接命中，slogan为“酷导航,全能王”，确认其为COOL全能导航官方站。"}
+{"id": 209, "name": "AI云导航", "url": "", "basis": "泛化关键词，yundh.com为“云导航”而非“AI云导航”，无法唯一定位官网。"}
+{"id": 210, "name": "飞猪AI导航", "url": "https://feizhuke.com/", "basis": "官网首页直接命中，标题为“非猪ai导航”（原飞猪ai导航），多来源确认feizhuke.com。"}
+{"id": 211, "name": "2345AI导航", "url": "https://ai.2345.com/", "basis": "官网首页直接命中，标题为“2345AI导航”，系2345官方AI导航主站。"}
+{"id": 212, "name": "ChatGPT官网", "url": "https://chatgpt.com/", "basis": "OpenAI官方ChatGPT首页，帮助中心与多来源均确认chatgpt.com为网页版官方地址。"}
+{"id": 213, "name": "文心一言", "url": "https://yiyan.baidu.com/", "basis": "官网首页直接命中，标题为“百度文心助手”，百度官方新闻明确yiyan.baidu.com为文心一言官网。"}
+{"id": 214, "name": "文心一格", "url": "https://yige.baidu.com/", "basis": "百度AI开放平台等官方来源多处明确yige.baidu.com为文心一格官网。"}
+{"id": 215, "name": "GPT4", "url": "https://openai.com/index/gpt-4-research/", "basis": "OpenAI官方GPT-4研究介绍页直接命中，确认该域名为GPT-4官方页面。"}
+{"id": 216, "name": "Bard", "url": "https://gemini.google.com/", "basis": "Google官方说明Bard已更名为Gemini，bard.google.com跳转至gemini.google.com，为其现行官方地址。"}
+{"id": 217, "name": "Claude", "url": "https://claude.ai/", "basis": "Anthropic官方Claude页面直接命中，帮助中心确认claude.ai为网页版官方地址。"}
+{"id": 218, "name": "Grok", "url": "https://grok.com/", "basis": "xAI官方文档明确Grok网页端为grok.com，x.ai为xAI官方主站。"}
+{"id": 219, "name": "免费ChatGPT", "url": "", "basis": "泛化关键词，无“免费ChatGPT”独立官网；chatgpt.com为ChatGPT官网但并非该名称对应站点。"}
+{"id": 220, "name": "AI对话鸭", "url": "", "basis": "结果指向DuckChat、Dady AI、答鸭AI等其它产品，无“AI对话鸭”官方主站，无法唯一定位。"}

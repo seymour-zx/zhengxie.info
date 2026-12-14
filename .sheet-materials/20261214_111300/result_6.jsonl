@@ -1,0 +1,54 @@
+{"id": 276, "name": "v0.dev", "url": "https://v0.dev/", "basis": "搜索结果首位为 v0 by Vercel 官方站点 v0.dev，首页与文档域名一致。"}
+{"id": 277, "name": "MarsX", "url": "https://marsx.dev/", "basis": "marsx.dev 首页为 AI 开发平台 MarsX（Code+No-Code+AI+Micro-Apps）官方站；同名元宇宙社交站非此类工具。"}
+{"id": 278, "name": "Fronty", "url": "https://fronty.com/", "basis": "fronty.com 为 Fronty 图片转代码/AI 建站工具官方首页，功能页与文档同域。"}
+{"id": 279, "name": "Locofy", "url": "https://www.locofy.ai/", "basis": "locofy.ai 首页为 Locofy 设计转代码工具官方主站。"}
+{"id": 280, "name": "Deco", "url": "https://deco.cx/", "basis": "多篇资料将 deco.cx 列为 Deco（Web 前端集成/设计转代码平台）官网，与同批 AI 建站工具定位一致。"}
+{"id": 281, "name": "Imgcook", "url": "https://imgcook.com/", "basis": "imgcook.com 为阿里图像大厨设计稿生成代码平台官方首页，含文档与插件下载。"}
+{"id": 282, "name": "Quest AI", "url": "https://www.quest.ai/", "basis": "多家站点及官方 Figma/XD 插件 manifest 均标注官网 quest.ai，为设计稿转 React 代码工具；抓取时临时 503 但并非下线。"}
+{"id": 283, "name": "CodeGeeX", "url": "https://codegeex.cn/", "basis": "codegeex.cn 为智谱 CodeGeeX 智能编程助手官方首页，页面内自称 www.codegeex.cn。"}
+{"id": 284, "name": "AskCodi", "url": "https://www.askcodi.com/", "basis": "askcodi.com 为 AskCodi AI 编程助手官方首页。"}
+{"id": 285, "name": "CodeArts Snap", "url": "", "basis": "华为云旗下产品（已更名 CodeArts 盘古助手），仅有 support.huaweicloud.com 文档页，无独立官方主站首页。"}
+{"id": 286, "name": "iFlyCode", "url": "https://iflycode.xfyun.cn/", "basis": "多个来源均指明科大讯飞 iFlyCode 智能编程助手官网为 iflycode.xfyun.cn。"}
+{"id": 287, "name": "CodeFuse", "url": "https://codefuse.ai/", "basis": "codefuse.ai 为蚂蚁 CodeFuse 代码大模型官方开源站，官网与文档同域。"}
+{"id": 288, "name": "Comate", "url": "https://comate.baidu.com/", "basis": "comate.baidu.com 为百度文心快码（Baidu Comate）官方首页。"}
+{"id": 289, "name": "通义灵码", "url": "https://lingma.aliyun.com/", "basis": "lingma.aliyun.com 为阿里云通义灵码智能编码助手官方首页。"}
+{"id": 290, "name": "ChatDev", "url": "https://chatdev.ai/", "basis": "chatdev.ai 为 OpenBMB ChatDev 虚拟软件公司项目官方站，页面直链其 GitHub 仓库。"}
+{"id": 291, "name": "百度翻译", "url": "https://fanyi.baidu.com/", "basis": "fanyi.baidu.com 为百度翻译官方站点，首页标注百度翻译官网。"}
+{"id": 292, "name": "DeepL翻译", "url": "https://www.deepl.com/", "basis": "deepl.com 为 DeepL 官方语言 AI 翻译平台首页，含中文版 /zh。"}
+{"id": 293, "name": "象寄翻译", "url": "https://www.xiangjifanyi.com/", "basis": "xiangjifanyi.com 为象寄翻译官方站，关于我们页载明苏州象寄科技。"}
+{"id": 294, "name": "Google翻译", "url": "https://translate.google.com/", "basis": "搜索结果均为 translate.google.* 谷歌官方域名，其规范主站为 translate.google.com。"}
+{"id": 295, "name": "必应翻译", "url": "https://www.bing.com/translator", "basis": "微软官方文档指明 Bing 翻译入口为 www.bing.com/translator，并有官方 translator.bing.com。"}
+{"id": 296, "name": "有道翻译", "url": "https://fanyi.youdao.com/", "basis": "fanyi.youdao.com 为网易有道翻译官方在线站点，其余相似域名为第三方仿站。"}
+{"id": 297, "name": "火山翻译", "url": "https://translate.volcengine.com/", "basis": "火山引擎官方文档多处指明火山翻译官网为 translate.volcengine.com。"}
+{"id": 298, "name": "搜狗翻译", "url": "https://fanyi.sogou.com/", "basis": "fanyi.sogou.com 为搜狗翻译官方首页，标注贴身智能翻译专家。"}
+{"id": 299, "name": "网易见外", "url": "https://sight.youdao.com/", "basis": "sight.youdao.com 为网易见外 AI 智能语音转写听翻平台官方首页。"}
+{"id": 300, "name": "阿里翻译", "url": "https://alynx.alifanyi.com/", "basis": "alifanyi.com 为阿里翻译官方域名，ALYNX 在线翻译平台为其官方翻译站点。"}
+{"id": 301, "name": "腾讯翻译君", "url": "https://fanyi.qq.com/", "basis": "fanyi.qq.com 为腾讯翻译君在线翻译官方首页，另有 translator.qq.com 产品介绍页。"}
+{"id": 302, "name": "腾讯交互翻译", "url": "https://transmart.qq.com/", "basis": "transmart.qq.com 为腾讯交互翻译 TranSmart 官方站，含中文介绍页。"}
+{"id": 303, "name": "讯飞智能翻译", "url": "https://www.iflytranslate.com/", "basis": "iflytranslate.com 为讯飞翻译官方一站式平台首页；fanyi.xfyun.cn 为同厂在线翻译页。"}
+{"id": 304, "name": "爱词霸", "url": "https://www.iciba.com/", "basis": "iciba.com 为爱词霸/金山词霸官方在线词典翻译首页。"}
+{"id": 305, "name": "金山快译", "url": "", "basis": "该软件已被金山停止维护，搜索结果仅有第三方下载站与早年新闻页，无有效官方主站。"}
+{"id": 306, "name": "彩云小译", "url": "https://fanyi.caiyunapp.com/", "basis": "官方公众号与文档均指明彩云小译 Web 官网为 fanyi.caiyunapp.com。"}
+{"id": 307, "name": "一键抠图", "url": "https://www.yijiankoutu.com/", "basis": "yijiankoutu.com 为一键抠图在线抠图换背景工具官方首页。"}
+{"id": 308, "name": "remove.bg中文", "url": "https://www.remove.bg/zh", "basis": "www.remove.bg/zh 为 remove.bg 官方中文页；官方公告其业务正迁移至 Canva。"}
+{"id": 309, "name": "清图", "url": "https://qingtu.cn/", "basis": "多个工具导航与介绍页一致标明清图官网为 qingtu.cn。"}
+{"id": 310, "name": "BgEraser", "url": "https://bgeraser.com/", "basis": "bgeraser.com 为 BgEraser AI 批量去背景工具官方首页，含中文版 cn.bgeraser.com。"}
+{"id": 311, "name": "稿定抠图", "url": "https://koutu.gaoding.com/", "basis": "koutu.gaoding.com 为稿定设计旗下稿定抠图官方页面。"}
+{"id": 312, "name": "PhotoRoom", "url": "https://www.photoroom.com/", "basis": "photoroom.com 为 Photoroom AI 图片编辑/去背景工具官方首页。"}
+{"id": 313, "name": "PicWish", "url": "https://picwish.com/", "basis": "picwish.com 为 PicWish AI 图片编辑与抠图工具官方首页。"}
+{"id": 314, "name": "BGremover", "url": "https://bgremover.com/", "basis": "bgremover.com 为 BGRemover 免费 AI 去背景工具官方首页，含中文版。"}
+{"id": 315, "name": "Cutout.Pro抠图", "url": "https://www.cutout.pro/", "basis": "cutout.pro 为 Cutout.Pro AI 图片编辑与抠图平台官方首页，含 zh-cn 中文版。"}
+{"id": 316, "name": "Slazzer", "url": "https://www.slazzer.com/", "basis": "多篇资料与导航一致标注 Slazzer 官网为 slazzer.com。"}
+{"id": 317, "name": "Background Remover", "url": "", "basis": "名称过于泛化，搜索结果指向多个不同厂商的去背景工具页，无法唯一定位官方主站。"}
+{"id": 318, "name": "顽兔抠图", "url": "https://d.design/toolbox/cutout", "basis": "近期资料指明顽兔抠图已迁入阿里堆友平台，官方入口为 d.design/toolbox/cutout（旧址 alidesign.taobao.com）。"}
+{"id": 319, "name": "GoProd", "url": "https://icons8.com/goprod", "basis": "多个来源指明 GoProd 由 Icons8 推出，官方页为 icons8.com/goprod。"}
+{"id": 320, "name": "BgSub", "url": "https://bgsub.com/", "basis": "bgsub.com 为 BgSub 本地去背景工具官方首页，另有中文镜像 bgsub.cn。"}
+{"id": 321, "name": "Erase.bg", "url": "https://www.erase.bg/", "basis": "erase.bg 为 PixelBin 旗下 Erase.bg 去背景工具官方首页。"}
+{"id": 322, "name": "Removal.AI", "url": "https://removal.ai/", "basis": "removal.ai 为 Removal.AI 背景移除工具官方首页，含中文版 /zh。"}
+{"id": 323, "name": "Img.Upscaler", "url": "https://imgupscaler.com/", "basis": "imgupscaler.com 为 ImgUpscaler AI 图片放大工具官方首页；另有相似站 imgupscaler.ai。"}
+{"id": 324, "name": "Upscale.Media", "url": "https://www.upscale.media/", "basis": "upscale.media 为 Upscale.Media AI 图片放大工具官方首页。"}
+{"id": 325, "name": "Pixelhunter", "url": "https://pixelhunter.io/", "basis": "多个导航与工具库一致标注 Pixelhunter 官网为 pixelhunter.io。"}
+{"id": 326, "name": "Nero Image Upscaler", "url": "https://ai.nero.com/image-upscaler", "basis": "Nero 官方页面指明其 AI Image Upscaler 在线工具入口为 ai.nero.com/image-upscaler。"}
+{"id": 327, "name": "Image Enlarger", "url": "https://imglarger.com/", "basis": "imglarger.com 以 AI Image Enlarger 为品牌提供图片放大服务，为该类工具官方站。"}
+{"id": 328, "name": "Upscalepics", "url": "https://upscalepics.com/", "basis": "多个来源指明 Upscalepics 官网为 upscalepics.com。"}
+{"id": 329, "name": "BigJPG", "url": "https://bigjpg.com/", "basis": "bigjpg.com 为 BigJPG AI 图片无损放大工具官方首页。"}
