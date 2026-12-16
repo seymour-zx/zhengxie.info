@@ -10,8 +10,10 @@ build_homeplus.py —— 页面生成器
   分派集中在 build_page / output_path，片段内部不做页面判断。
 - 片段：head 元信息（自动）/ GA4（GA4统计=加载）/ 百度统计（百度统计=加载）/ 广告位（广告位）/ 搜索框（搜索框=展示）/ 导语（导语模块=展示+频道导语）/ 卡片区（页面路径）/ footer / 首次访问声明条
 
-排序（2026-09-30 修订）：
-- 分类按钮 = 分类名首次出现顺序；卡片 = 仅按 卡片排序（type 不参与排序），渲染时相邻 type 变化处插 grid-break 分行；py 不自动编号
+排序（2026-12-16 修订：双排序键）：
+- 分类按钮 = 按「行类排序」升序后的序列里、分类名首次出现顺序（2026-12-16 造物主拍板，独立于卡片序列）
+- 卡片 = 仅按「卡片排序」升序（type 不参与排序），渲染时相邻 type 变化处插 grid-break 分行；py 不自动编号
+- 取值容错：两键均经 int_val，空/非数字归 0；分类与卡片各按自己的键，互不影响
 
 真理值：xlsx 布尔列按字面值判定（如 卡片渲染/页面渲染/搜索框 == "展示"，GA4统计/百度统计 == "加载"）。
 
@@ -759,11 +761,12 @@ def parse_ad_slots(page):
     return slots
 
 
-# 【步骤 20】卡片过滤 + 排序【铁律：仅 卡片排序 排序 + 卡片渲染=展示 过滤】
-def _sorted_page_cards(cards):
-    """过滤 + 排序：卡片渲染=展示，仅按 卡片排序（type 不参与排序，2026-09-30 拍板）。"""
+# 【步骤 20】卡片过滤 + 排序【铁律：按指定键排序 + 卡片渲染=展示 过滤】
+def _sorted_page_cards(cards, key="卡片排序"):
+    """过滤 + 按 key 升序（默认卡片排序；分类顺序传"行类排序"）。
+    2026-12-16 扩为双键：分类按行类排序、卡片按卡片排序，各取各键（type 不参与排序）。"""
     selected = [c for c in cards if val(c, "卡片渲染") == "展示"]
-    selected.sort(key=lambda c: int_val(c, "卡片排序", 0))
+    selected.sort(key=lambda c: int_val(c, key, 0))
     return selected
 
 
@@ -844,7 +847,8 @@ def build_page(dp, page, page_cards):
     search_box = frag_search_box() if val(page, "搜索框") == "展示" else ""
     intro = frag_intro(page)
     ads_top, ads_bottom = frag_ads(slot_numbers)
-    page_cats = ordered_categories(page_cards)
+    # 2026-12-16 双键：分类顺序按「行类排序」派生，卡片序列仍按「卡片排序」（page_cards 原序）
+    page_cats = ordered_categories(_sorted_page_cards(page_cards, "行类排序"))
     cards_html = render_cards(page_cards)
     nav = frag_category_nav(page_cats)
     return PAGE_TEMPLATE.format(
