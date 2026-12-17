@@ -1,0 +1,43 @@
+通过 6/38  失败 32
+
+=== 通过 ===
+  中央台办 -> https://www.gwytb.gov.cn/  | 中共中央台湾工作办公室、国务院台湾事务办公室
+  共青团中央 -> https://www.gqt.org.cn/  | 中国共青团网
+  吉林 -> https://www.jl.gov.cn/  | 吉林省人民政府
+  宁夏 -> https://www.nx.gov.cn/  | 中国 - 宁夏
+  辽宁 -> https://www.ln.gov.cn/  | 辽宁省人民政府
+  黑龙江 -> https://www.hlj.gov.cn/  | 黑龙江省人民政府
+
+=== 失败(需WebSearch补) ===
+  中华全国供销合作总社: [('www.chinacoop.gov.cn/', None, 'HTTPError')]
+  中国国家铁路集团有限公司: [('www.china-railway.com.cn/', 200, '无标题文档')]
+  中国国际进口博览会: [('www.ciie.org/', 200, '')]
+  中国网络社会组织联合会: [('www.cnsa.cn/', 200, '中国网络视听节目服务协会')]
+  中央党校（国家行政学院）: [('www.ccps.gov.cn/', None, 'HTTPError')]
+  中央宣传部: [('www.scio.gov.cn/', None, 'HTTPError')]
+  中央统战部: [('www.zytzb.gov.cn/', 200, '中共中央统一战线工作部网站')]
+  人力资源社会保障部: [('www.mohrss.gov.cn/', 200, '')]
+  住房城乡建设部: [('www.mohurd.gov.cn/', None, 'URLError')]
+  全国人大常委会办公厅: [('www.npc.gov.cn/', None, 'TimeoutError')]
+  全国总工会: [('www.acftu.org/', None, 'HTTPError')]
+  国家医保局: [('www.nhsa.gov.cn/', None, 'URLError')]
+  国家卫生健康委: [('www.nhc.gov.cn/', None, 'HTTPError')]
+  国家矿山安监局: [('www.mem.gov.cn/', 200, '')]
+  国家移民局: [('www.nia.gov.cn/', 200, '')]
+  国家粮食和储备局: [('www.lswz.gov.cn/', None, 'URLError')]
+  国家药监局: [('www.nmpa.gov.cn/', None, 'HTTPError')]
+  安徽: [('www.ah.gov.cn/', None, 'HTTPError')]
+  山西: [('www.shanxi.gov.cn/', None, 'URLError')]
+  广西: [('www.gxzf.gov.cn/', None, 'URLError')]
+  江西: [('www.jiangxi.gov.cn/', None, 'URLError')]
+  河北: [('www.hebei.gov.cn/', None, 'URLError')]
+  河南: [('www.henan.gov.cn/', None, 'HTTPError')]
+  浙江: [('www.zj.gov.cn/', None, 'URLError')]
+  海南: [('www.hainan.gov.cn/', None, 'URLError')]
+  湖北: [('www.hubei.gov.cn/', None, 'HTTPError')]
+  澳门中联办: [('www.locpg.gov.cn/omo/', None, 'HTTPError')]
+  甘肃: [('www.gansu.gov.cn/', None, 'HTTPError')]
+  科技部: [('www.most.gov.cn/', 200, '')]
+  贵州: [('www.guizhou.gov.cn/', None, 'URLError')]
+  重庆: [('www.cq.gov.cn/', None, 'URLError')]
+  陕西: [('www.shaanxi.gov.cn/', None, 'URLError')]

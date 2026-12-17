@@ -1,0 +1,58 @@
+通过 28/53  失败 25
+
+=== 通过 ===
+  CGTN -> https://www.cgtn.com/  | CGTN | Breaking News, China News, World 
+  上海证券报 -> https://www.cnstock.com/  | 上海证券报·中国证券网-权威 价值 专业-www.cnstock.com/
+  中华读书报 -> https://www.gmw.cn/  | 光明网_新闻视野、文化视角、思想深度、理论高度
+  中国人权网 -> https://www.humanrights.cn/  | 中国人权网_权威发布中国人权信息
+  中国企业家网 -> https://www.iceo.com.cn/  | 中国企业家网
+  中国基金报 -> https://www.chnfund.com/  | 中国基金报
+  中国基金报网站 -> https://www.chnfund.com/  | 中国基金报
+  中国新闻周刊 -> https://www.inewsweek.cn/  | 中国新闻周刊
+  中国石油新闻中心网站 -> https://news.cnpc.com.cn/  | 中国石油新闻中心-中国石油新闻中心
+  中国能源网 -> https://www.cnenergynews.cn/  | 中国能源网-中国能源报社官网
+  中国证券网 -> https://www.cnstock.com/  | 上海证券报·中国证券网-权威 价值 专业-www.cnstock.com/
+  中国金融信息网 -> http://www.cnfin.com/  | 新华财经-中国金融信息网
+  中新经纬 -> https://www.jwview.com/  | 中新经纬
+  中证网 -> https://www.cs.com.cn/  | 中证网 - 中国权威的证券财经资讯网站
+  人民中国 -> http://www.peoplechina.com.cn/  | 人民中国杂志社
+  人民周刊网 -> https://www.peopleweekly.cn/  | 人民周刊网—主流舆论融合传播平台
+  北京周报 -> https://www.beijingreview.com.cn/  | Beijing Review
+  半月谈网 -> http://www.banyuetan.org/  | 半月谈首页—半月谈网
+  参考消息 -> https://www.cankaoxiaoxi.com/  | 参考消息
+  学习时报 -> https://www.studytimes.cn/  | 学习时报网_依托于读书，着眼于问题
+  民生网 -> http://www.msweekly.com/  | 民生网——人民日报社《民生周刊》杂志官网
+  红旗文稿（杂志） -> http://www.qstheory.cn/  | 求是网 - 思想建党 理论强党
+  经济参考报 -> https://www.jjckb.cn/  | 经济参考网 - 新华社《经济参考报》官方网站
+  经济参考网 -> https://www.jjckb.cn/  | 经济参考网 - 新华社《经济参考报》官方网站
+  经济网 -> https://www.ce.cn/  | 中国经济网——国家经济门户
+  经济网（中国经济周刊网） -> https://www.ceweekly.cn/  | 经济网_人民日报中国经济周刊官方网站_国家一类新闻网站
+  证券日报 -> http://www.zqrb.cn/  | 证券日报网
+  证券日报网 -> http://www.zqrb.cn/  | 证券日报网
+
+=== 失败(需WebSearch补) ===
+  中国县域经济报: [('www.cyjnews.cn/', None, 'URLError'), ('www.countyeconomy.cn/', None, 'URLError')]
+  中国商报: [('www.zgswcn.com/', None, 'HTTPError'), ('www.zgswcn.com/', None, 'HTTPError')]
+  中国商报网: [('www.zgswcn.com/', None, 'HTTPError'), ('www.zgswcn.com/', None, 'HTTPError')]
+  中国城市网: [('www.chinacitynews.com.cn/', None, 'URLError'), ('www.chinacitynews.net/', None, 'URLError')]
+  中国外文局: [('www.china.org.cn/', 200, 'China.org.cn 鈥 C'), ('www.cipg.org.cn/', 200, '中国外文出版发行事业局')]
+  中国工业报: [('www.cinn.cn/', None, 'TimeoutError'), ('www.cinn.cn/', None, 'HTTPError')]
+  中国汽车报: [('www.cnautonews.com/', None, 'URLError'), ('www.cnautonews.com/', None, 'URLError')]
+  中国汽车报网: [('www.cnautonews.com/', None, 'URLError'), ('www.cnautonews.com/', None, 'URLError')]
+  中国石油报: [('www.zgsyb.com/', 200, '中国水运网——交通水运媒体融合第'), ('www.zgsyb.com/', 200, '中国水运网——交通水运媒体融合第')]
+  中国纪检监察报: [('jjcb.ccdi.gov.cn/', None, 'URLError'), ('jjcb.ccdi.gov.cn/', None, 'URLError')]
+  中国老年报: [('www.zglnb.com.cn/', None, 'URLError')]
+  中国财富网: [('www.cf19.com.cn/', None, 'URLError'), ('www.cf19.com.cn/', None, 'URLError')]
+  中国食品安全网: [('www.cfsa.net.cn/', None, 'URLError'), ('www.cfsa.net.cn/', 200, '国家食品安全风险评估中心')]
+  人民画报: [('www.chinapictorial.com.cn/', None, 'URLError'), ('www.chinapictorial.com.cn/', None, 'URLError')]
+  人民财经网: [('finance.people.com.cn/', 200, '经济·科技--人民网'), ('www.peoplefinance.com.cn/', 200, '中国金融思想政治工作研究会')]
+  人民铁道网: [('www.peoplerail.com/', None, 'HTTPError'), ('www.peoplerail.com/', None, 'HTTPError')]
+  县域经济网: [('www.zgxqjy.com/', None, 'URLError'), ('www.cyjj.cn/', 200, 'cyjj.cn 正在出售中！')]
+  国际金融报: [('www.ifr.com.cn/', None, 'URLError'), ('www.ifr.com.cn/', None, 'URLError')]
+  国际金融报网: [('www.ifr.com.cn/', None, 'URLError'), ('www.ifr.com.cn/', None, 'URLError')]
+  新华每日电讯: [('www.mrdx.cn/', 200, ''), ('mrdx.cn/', 200, ''), ('mrdx.cn/', None, 'URLError')]
+  消费日报: [('www.xfrb.com.cn/', None, 'HTTPError'), ('www.xfrb.com.cn/', None, 'HTTPError')]
+  消费日报网: [('www.xfrb.com.cn/', None, 'HTTPError'), ('www.xfrb.com.cn/', None, 'HTTPError')]
+  环球人物: [('www.globalpeople.com.cn/', None, 'HTTPError'), ('www.hqrw.com.cn/', None, 'HTTPError')]
+  理论网: [('www.cntheory.com/', None, 'URLError'), ('www.cntheory.com/', None, 'URLError')]
+  证券时报网: [('www.stcn.com/', None, 'URLError'), ('www.stcn.com/', None, 'TimeoutError')]

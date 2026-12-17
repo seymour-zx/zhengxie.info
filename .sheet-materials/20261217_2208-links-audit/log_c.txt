@@ -1,0 +1,22 @@
+通过 5/17  失败 12
+
+=== 通过 ===
+  中国外文局 -> https://www.cipg.org.cn/  | 中国外文出版发行事业局
+  北京日报 -> https://www.bjd.com.cn/  | 京报网
+  北方网 -> https://www.enorth.com.cn/  | 天津北方网——权威媒体 天津门户
+  新京报 -> https://www.bjnews.com.cn/  | 新京报 - 好新闻，无止境
+  证券时报网 -> https://www.stcn.com/  | 证券时报官方网站-中国资本市场信息披露平台
+
+=== 失败(需WebSearch补) ===
+  中国纪检监察报: [('jjcb.ccdi.gov.cn/', None, 'URLError')]
+  今晚报: [('www.jinwanbao.cn/', 200, '健知汇')]
+  内蒙古日报: [('www.nmgnews.com.cn/', None, 'URLError')]
+  劳动午报: [('www.ldwb.com.cn/', None, 'RemoteDisconnect')]
+  北京商报: [('www.bbtnews.com.cn/', None, 'HTTPError')]
+  北青网: [('www.ynet.com/', None, 'HTTPError')]
+  千龙网: [('www.qianlong.com/', 200, '鍗冮緳缃')]
+  天津日报: [('www.tjrb.com.cn/', None, 'URLError')]
+  山西晚报: [('www.sxwb.com/', 200, 'SXWB.COM 一览众山小')]
+  消费日报: [('www.xfrb.com.cn/', None, 'HTTPError')]
+  消费日报网: [('www.xfrb.com.cn/', None, 'HTTPError')]
+  环球人物: [('www.globalpeople.com.cn/', None, 'HTTPError')]

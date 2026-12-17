@@ -1,0 +1,292 @@
+{
+ "ok": {
+  "中央台办": {
+   "url": "https://www.gwytb.gov.cn/",
+   "title": "中共中央台湾工作办公室、国务院台湾事务办公室",
+   "final": "https://www.gwytb.gov.cn/"
+  },
+  "共青团中央": {
+   "url": "https://www.gqt.org.cn/",
+   "title": "中国共青团网",
+   "final": "https://www.gqt.org.cn/"
+  },
+  "辽宁": {
+   "url": "https://www.ln.gov.cn/",
+   "title": "辽宁省人民政府",
+   "final": "https://www.ln.gov.cn/"
+  },
+  "吉林": {
+   "url": "https://www.jl.gov.cn/",
+   "title": "吉林省人民政府",
+   "final": "https://www.jl.gov.cn/"
+  },
+  "黑龙江": {
+   "url": "https://www.hlj.gov.cn/",
+   "title": "黑龙江省人民政府",
+   "final": "https://www.hlj.gov.cn/"
+  },
+  "宁夏": {
+   "url": "https://www.nx.gov.cn/",
+   "title": "中国 - 宁夏",
+   "final": "https://www.nx.gov.cn/"
+  }
+ },
+ "fail": {
+  "中央宣传部": [
+   {
+    "u": "https://www.scio.gov.cn/",
+    "s": null,
+    "t": "HTTPError",
+    "fin": ""
+   }
+  ],
+  "中央统战部": [
+   {
+    "u": "https://www.zytzb.gov.cn/",
+    "s": 200,
+    "t": "中共中央统一战线工作部网站",
+    "fin": "https://www.zytzb.gov.cn/"
+   }
+  ],
+  "中央党校（国家行政学院）": [
+   {
+    "u": "https://www.ccps.gov.cn/",
+    "s": null,
+    "t": "HTTPError",
+    "fin": ""
+   }
+  ],
+  "全国人大常委会办公厅": [
+   {
+    "u": "http://www.npc.gov.cn/",
+    "s": null,
+    "t": "TimeoutError",
+    "fin": ""
+   }
+  ],
+  "科技部": [
+   {
+    "u": "https://www.most.gov.cn/",
+    "s": 200,
+    "t": "",
+    "fin": "https://www.most.gov.cn/"
+   }
+  ],
+  "人力资源社会保障部": [
+   {
+    "u": "https://www.mohrss.gov.cn/",
+    "s": 200,
+    "t": "",
+    "fin": "https://www.mohrss.gov.cn/"
+   }
+  ],
+  "住房城乡建设部": [
+   {
+    "u": "https://www.mohurd.gov.cn/",
+    "s": null,
+    "t": "URLError",
+    "fin": ""
+   }
+  ],
+  "国家卫生健康委": [
+   {
+    "u": "https://www.nhc.gov.cn/",
+    "s": null,
+    "t": "HTTPError",
+    "fin": ""
+   }
+  ],
+  "国家医保局": [
+   {
+    "u": "https://www.nhsa.gov.cn/",
+    "s": null,
+    "t": "URLError",
+    "fin": ""
+   }
+  ],
+  "澳门中联办": [
+   {
+    "u": "https://www.locpg.gov.cn/omo/",
+    "s": null,
+    "t": "HTTPError",
+    "fin": ""
+   }
+  ],
+  "国家粮食和储备局": [
+   {
+    "u": "https://www.lswz.gov.cn/",
+    "s": null,
+    "t": "URLError",
+    "fin": ""
+   }
+  ],
+  "国家移民局": [
+   {
+    "u": "https://www.nia.gov.cn/",
+    "s": 200,
+    "t": "",
+    "fin": "https://www.nia.gov.cn/"
+   }
+  ],
+  "国家矿山安监局": [
+   {
+    "u": "https://www.mem.gov.cn/",
+    "s": 200,
+    "t": "",
+    "fin": "https://www.mem.gov.cn/"
+   }
+  ],
+  "国家药监局": [
+   {
+    "u": "https://www.nmpa.gov.cn/",
+    "s": null,
+    "t": "HTTPError",
+    "fin": ""
+   }
+  ],
+  "全国总工会": [
+   {
+    "u": "https://www.acftu.org/",
+    "s": null,
+    "t": "HTTPError",
+    "fin": ""
+   }
+  ],
+  "中华全国供销合作总社": [
+   {
+    "u": "https://www.chinacoop.gov.cn/",
+    "s": null,
+    "t": "HTTPError",
+    "fin": ""
+   }
+  ],
+  "中国国际进口博览会": [
+   {
+    "u": "https://www.ciie.org/",
+    "s": 200,
+    "t": "",
+    "fin": "https://www.ciie.org/"
+   }
+  ],
+  "中国网络社会组织联合会": [
+   {
+    "u": "https://www.cnsa.cn/",
+    "s": 200,
+    "t": "中国网络视听节目服务协会",
+    "fin": "http://www.cnsa.cn/"
+   }
+  ],
+  "中国国家铁路集团有限公司": [
+   {
+    "u": "https://www.china-railway.com.cn/",
+    "s": 200,
+    "t": "无标题文档",
+    "fin": "http://www.china-railway.com.cn/crc.html"
+   }
+  ],
+  "河北": [
+   {
+    "u": "https://www.hebei.gov.cn/",
+    "s": null,
+    "t": "URLError",
+    "fin": ""
+   }
+  ],
+  "山西": [
+   {
+    "u": "https://www.shanxi.gov.cn/",
+    "s": null,
+    "t": "URLError",
+    "fin": ""
+   }
+  ],
+  "浙江": [
+   {
+    "u": "https://www.zj.gov.cn/",
+    "s": null,
+    "t": "URLError",
+    "fin": ""
+   }
+  ],
+  "安徽": [
+   {
+    "u": "https://www.ah.gov.cn/",
+    "s": null,
+    "t": "HTTPError",
+    "fin": ""
+   }
+  ],
+  "江西": [
+   {
+    "u": "https://www.jiangxi.gov.cn/",
+    "s": null,
+    "t": "URLError",
+    "fin": ""
+   }
+  ],
+  "河南": [
+   {
+    "u": "https://www.henan.gov.cn/",
+    "s": null,
+    "t": "HTTPError",
+    "fin": ""
+   }
+  ],
+  "湖北": [
+   {
+    "u": "https://www.hubei.gov.cn/",
+    "s": null,
+    "t": "HTTPError",
+    "fin": ""
+   }
+  ],
+  "广西": [
+   {
+    "u": "https://www.gxzf.gov.cn/",
+    "s": null,
+    "t": "URLError",
+    "fin": ""
+   }
+  ],
+  "海南": [
+   {
+    "u": "https://www.hainan.gov.cn/",
+    "s": null,
+    "t": "URLError",
+    "fin": ""
+   }
+  ],
+  "重庆": [
+   {
+    "u": "https://www.cq.gov.cn/",
+    "s": null,
+    "t": "URLError",
+    "fin": ""
+   }
+  ],
+  "贵州": [
+   {
+    "u": "https://www.guizhou.gov.cn/",
+    "s": null,
+    "t": "URLError",
+    "fin": ""
+   }
+  ],
+  "陕西": [
+   {
+    "u": "https://www.shaanxi.gov.cn/",
+    "s": null,
+    "t": "URLError",
+    "fin": ""
+   }
+  ],
+  "甘肃": [
+   {
+    "u": "https://www.gansu.gov.cn/",
+    "s": null,
+    "t": "HTTPError",
+    "fin": ""
+   }
+  ]
+ }
+}

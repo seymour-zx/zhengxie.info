@@ -1,0 +1,308 @@
+{
+ "ok": {
+  "新京报网": {
+   "url": "https://www.bjnews.com.cn/",
+   "title": "新京报 - 好新闻，无止境",
+   "final": "https://www.bjnews.com.cn/"
+  },
+  "北京时间": {
+   "url": "https://www.btime.com/",
+   "title": "北京时间_创造历史的每时每刻 尽在北京时间",
+   "final": "https://www.btime.com/"
+  },
+  "黑龙江网": {
+   "url": "https://www.hljnews.cn/",
+   "title": "黑龙江新闻网 - 黑龙江日报报业集团",
+   "final": "https://www.hljnews.cn/"
+  },
+  "上观新闻网": {
+   "url": "https://www.jfdaily.com/",
+   "title": "上观新闻-站上海，观天下",
+   "final": "https://www.jfdaily.com/staticsg/home"
+  },
+  "界面新闻": {
+   "url": "https://www.jiemian.com/",
+   "title": "界面新闻-只服务于独立思考的人群-Jiemian.com",
+   "final": "https://www.jiemian.com/"
+  },
+  "财联社": {
+   "url": "https://www.cls.cn/",
+   "title": "财联社-主流财经新闻集团和财经通讯社-cls.cn",
+   "final": "https://www.cls.cn/"
+  },
+  "第一财经": {
+   "url": "https://www.yicai.com/",
+   "title": "第一财经_专业创造价值",
+   "final": "https://www.yicai.com/"
+  },
+  "名城苏州网": {
+   "url": "http://www.2500sz.com/",
+   "title": "名城苏州 苏州城市综合门户 国家一类新闻网站",
+   "final": "https://www.2500sz.com/"
+  },
+  "泉州网": {
+   "url": "http://www.qzwb.com/",
+   "title": "泉州网|泉州晚报社 泉州新闻门户网站",
+   "final": "https://www.qzwb.com/"
+  },
+  "广州日报大洋网": {
+   "url": "https://www.dayoo.com/",
+   "title": "广州日报大洋网·新闻资讯服务南大门",
+   "final": "https://www.dayoo.com/"
+  },
+  "南方财经网": {
+   "url": "https://www.sfccn.com/",
+   "title": "南方财经网 - 南方财经全媒体集团",
+   "final": "https://www.sfccn.com/"
+  },
+  "21经济网": {
+   "url": "https://www.21jingji.com/",
+   "title": "21经济网 - 21世纪经济报道官方网站",
+   "final": "https://www.21jingji.com/"
+  },
+  "贵州网络广播电视台": {
+   "url": "https://www.gzstv.com/",
+   "title": "贵州网络广播电视台",
+   "final": "https://www.gzstv.com/"
+  },
+  "青海长云网": {
+   "url": "http://www.qhnews.com/",
+   "title": "青海新闻网 - 中共青海省委宣传部主管 青海日报社主办",
+   "final": "http://www.qhnews.com/"
+  }
+ },
+ "fail": {
+  "前线网": [
+   {
+    "u": "http://www.qianzhan.com.cn/",
+    "s": 200,
+    "t": "前瞻资讯(839599)_中国产业规划咨询的领导者",
+    "fin": "http://www.qianzhan.com.cn/"
+   }
+  ],
+  "北京日报网": [
+   {
+    "u": "https://www.bjd.com.cn/",
+    "s": 200,
+    "t": "京报网",
+    "fin": "https://www.bjd.com.cn/"
+   }
+  ],
+  "北青网": [
+   {
+    "u": "https://www.ynet.com/",
+    "s": null,
+    "t": "HTTPError",
+    "fin": ""
+   }
+  ],
+  "津云": [
+   {
+    "u": "https://www.tjyun.com/",
+    "s": 200,
+    "t": "",
+    "fin": "https://www.tjyun.com/"
+   }
+  ],
+  "环渤海新闻网": [
+   {
+    "u": "http://www.huanbohainews.com.cn/",
+    "s": null,
+    "t": "URLError",
+    "fin": ""
+   }
+  ],
+  "承德新闻网": [
+   {
+    "u": "http://www.cdnews.com.cn/",
+    "s": 200,
+    "t": "新成都 - 蓉城 · 成都城市网站",
+    "fin": "http://www.cdnews.com.cn/"
+   }
+  ],
+  "山西日报网": [
+   {
+    "u": "http://www.sxrb.com/",
+    "s": null,
+    "t": "HTTPError",
+    "fin": ""
+   }
+  ],
+  "奔腾融媒网": [
+   {
+    "u": "http://www.nmgnews.com.cn/",
+    "s": null,
+    "t": "HTTPError",
+    "fin": ""
+   }
+  ],
+  "辽宁长安网": [
+   {
+    "u": "http://www.lnchangan.gov.cn/",
+    "s": null,
+    "t": "URLError",
+    "fin": ""
+   }
+  ],
+  "吉林新闻网": [
+   {
+    "u": "http://www.jlnews.cn/",
+    "s": null,
+    "t": "URLError",
+    "fin": ""
+   }
+  ],
+  "看看新闻网": [
+   {
+    "u": "https://www.kkanews.com/",
+    "s": null,
+    "t": "RemoteDisconnected",
+    "fin": ""
+   }
+  ],
+  "我苏网": [
+   {
+    "u": "https://www.ourjiangsu.com/",
+    "s": 200,
+    "t": "inJiangsu",
+    "fin": "https://www.ourjiangsu.com/"
+   }
+  ],
+  "现代快报网": [
+   {
+    "u": "http://www.xdkb.net/",
+    "s": null,
+    "t": "URLError",
+    "fin": ""
+   }
+  ],
+  "太湖明珠网": [
+   {
+    "u": "https://www.thmz.com/",
+    "s": null,
+    "t": "HTTPError",
+    "fin": ""
+   }
+  ],
+  "平潭网": [
+   {
+    "u": "http://www.pingtan.gov.cn/",
+    "s": null,
+    "t": "RemoteDisconnected",
+    "fin": ""
+   }
+  ],
+  "荆楚网（湖北日报网）": [
+   {
+    "u": "http://www.cnhubei.com/",
+    "s": null,
+    "t": "TimeoutError",
+    "fin": ""
+   }
+  ],
+  "秦楚网": [
+   {
+    "u": "https://www.10yan.com/",
+    "s": null,
+    "t": "RemoteDisconnected",
+    "fin": ""
+   }
+  ],
+  "潇湘晨报网": [
+   {
+    "u": "https://www.xxcb.cn/",
+    "s": null,
+    "t": "HTTPError",
+    "fin": ""
+   }
+  ],
+  "信息时报网站": [
+   {
+    "u": "http://www.infotimes.cn/",
+    "s": 200,
+    "t": "龙盛世纪| 大规模IT基础设施建设与服务",
+    "fin": "https://www.infotimes.cn/"
+   }
+  ],
+  "上游新闻网": [
+   {
+    "u": "https://www.shangyou.com/",
+    "s": null,
+    "t": "URLError",
+    "fin": ""
+   }
+  ],
+  "七一网": [
+   {
+    "u": "https://www.12371.gov.cn/",
+    "s": 200,
+    "t": "涓冧竴缃",
+    "fin": "https://www.12371.gov.cn/"
+   }
+  ],
+  "四川经济网": [
+   {
+    "u": "https://www.scjjrb.com/",
+    "s": null,
+    "t": "URLError",
+    "fin": ""
+   }
+  ],
+  "封面新闻网": [
+   {
+    "u": "https://www.thecover.cn/",
+    "s": null,
+    "t": "HTTPError",
+    "fin": ""
+   }
+  ],
+  "看度新闻": [
+   {
+    "u": "http://www.cdtv.cn/",
+    "s": null,
+    "t": "HTTPError",
+    "fin": ""
+   }
+  ],
+  "当代先锋网": [
+   {
+    "u": "http://www.ddcpc.cn/",
+    "s": null,
+    "t": "TimeoutError",
+    "fin": ""
+   }
+  ],
+  "开屏新闻网": [
+   {
+    "u": "https://www.ynnews.cn/",
+    "s": null,
+    "t": "URLError",
+    "fin": ""
+   }
+  ],
+  "云岭先锋网": [
+   {
+    "u": "http://www.ynylxf.gov.cn/",
+    "s": null,
+    "t": "URLError",
+    "fin": ""
+   }
+  ],
+  "奔流新闻": [
+   {
+    "u": "https://www.benliunews.com/",
+    "s": null,
+    "t": "URLError",
+    "fin": ""
+   }
+  ],
+  "法治甘肃网": [
+   {
+    "u": "http://www.gsfzb.com/",
+    "s": null,
+    "t": "HTTPError",
+    "fin": ""
+   }
+  ]
+ }
+}

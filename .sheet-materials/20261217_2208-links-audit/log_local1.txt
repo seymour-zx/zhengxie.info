@@ -1,0 +1,48 @@
+通过 14/43  失败 29
+
+=== 通过 ===
+  21经济网 -> https://www.21jingji.com/  | 21经济网 - 21世纪经济报道官方网站
+  上观新闻网 -> https://www.jfdaily.com/  | 上观新闻-站上海，观天下
+  北京时间 -> https://www.btime.com/  | 北京时间_创造历史的每时每刻 尽在北京时间
+  南方财经网 -> https://www.sfccn.com/  | 南方财经网 - 南方财经全媒体集团
+  名城苏州网 -> http://www.2500sz.com/  | 名城苏州 苏州城市综合门户 国家一类新闻网站
+  广州日报大洋网 -> https://www.dayoo.com/  | 广州日报大洋网·新闻资讯服务南大门
+  新京报网 -> https://www.bjnews.com.cn/  | 新京报 - 好新闻，无止境
+  泉州网 -> http://www.qzwb.com/  | 泉州网|泉州晚报社 泉州新闻门户网站
+  界面新闻 -> https://www.jiemian.com/  | 界面新闻-只服务于独立思考的人群-Jiemian.com
+  第一财经 -> https://www.yicai.com/  | 第一财经_专业创造价值
+  财联社 -> https://www.cls.cn/  | 财联社-主流财经新闻集团和财经通讯社-cls.cn
+  贵州网络广播电视台 -> https://www.gzstv.com/  | 贵州网络广播电视台
+  青海长云网 -> http://www.qhnews.com/  | 青海新闻网 - 中共青海省委宣传部主管 青海日报社主办
+  黑龙江网 -> https://www.hljnews.cn/  | 黑龙江新闻网 - 黑龙江日报报业集团
+
+=== 失败(需WebSearch补) ===
+  七一网: [('www.12371.gov.cn/', 200, '涓冧竴缃')]
+  上游新闻网: [('www.shangyou.com/', None, 'URLError')]
+  云岭先锋网: [('www.ynylxf.gov.cn/', None, 'URLError')]
+  信息时报网站: [('www.infotimes.cn/', 200, '龙盛世纪| 大规模IT基础设施建')]
+  前线网: [('www.qianzhan.com.cn/', 200, '前瞻资讯(839599)_中国产')]
+  北京日报网: [('www.bjd.com.cn/', 200, '京报网')]
+  北青网: [('www.ynet.com/', None, 'HTTPError')]
+  吉林新闻网: [('www.jlnews.cn/', None, 'URLError')]
+  四川经济网: [('www.scjjrb.com/', None, 'URLError')]
+  太湖明珠网: [('www.thmz.com/', None, 'HTTPError')]
+  奔流新闻: [('www.benliunews.com/', None, 'URLError')]
+  奔腾融媒网: [('www.nmgnews.com.cn/', None, 'HTTPError')]
+  封面新闻网: [('www.thecover.cn/', None, 'HTTPError')]
+  山西日报网: [('www.sxrb.com/', None, 'HTTPError')]
+  平潭网: [('www.pingtan.gov.cn/', None, 'RemoteDisconnect')]
+  开屏新闻网: [('www.ynnews.cn/', None, 'URLError')]
+  当代先锋网: [('www.ddcpc.cn/', None, 'TimeoutError')]
+  我苏网: [('www.ourjiangsu.com/', 200, 'inJiangsu')]
+  承德新闻网: [('www.cdnews.com.cn/', 200, '新成都 - 蓉城 · 成都城市网')]
+  法治甘肃网: [('www.gsfzb.com/', None, 'HTTPError')]
+  津云: [('www.tjyun.com/', 200, '')]
+  潇湘晨报网: [('www.xxcb.cn/', None, 'HTTPError')]
+  环渤海新闻网: [('www.huanbohainews.com.cn/', None, 'URLError')]
+  现代快报网: [('www.xdkb.net/', None, 'URLError')]
+  看度新闻: [('www.cdtv.cn/', None, 'HTTPError')]
+  看看新闻网: [('www.kkanews.com/', None, 'RemoteDisconnect')]
+  秦楚网: [('www.10yan.com/', None, 'RemoteDisconnect')]
+  荆楚网（湖北日报网）: [('www.cnhubei.com/', None, 'TimeoutError')]
+  辽宁长安网: [('www.lnchangan.gov.cn/', None, 'URLError')]
