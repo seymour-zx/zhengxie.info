@@ -50,6 +50,7 @@ https://zhengxie.info/
 │   ├── index.html           专题导航 hub（列出各专题频道）
 │   ├── gov/index.html       政务导航（人大/国务院/部委/政务服务平台等官方入口）
 │   ├── search/index.html    搜索工具（21 个搜索引擎一键调用）
+│   ├── bole/index.html      伯乐荐站（读者做伯乐荐发现的好站，本站筛选收录，一站一卡：网址＋伯乐主页）
 │   └── snh48/index.html     SNH48 成员索引（按 Team SII/NII/HII/X 及预备生分组陈列成员卡片）
 ├── pages/                   说明/合规/功能型子页
 │   ├── overview/index.html  网站全景（全站中枢）
