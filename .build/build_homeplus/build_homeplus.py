@@ -123,7 +123,7 @@ HEAD_TEMPLATE = """  <meta charset="UTF-8">
   <meta property="og:description" content="{desc}">
   <meta property="og:type" content="website">
   <meta property="og:url" content="{canonical}">
-  <meta property="og:image" content="{domain}/assets/images/logo.svg">
+  <meta property="og:image" content="{domain}/assets/images/og-image.png">
   <meta property="og:site_name" content="{brand}">
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="{title}">
