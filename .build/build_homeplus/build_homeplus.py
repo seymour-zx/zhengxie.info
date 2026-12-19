@@ -649,17 +649,19 @@ def _img_media(src, bg=""):
 def build_media(media, title):
     """卡片图区：5 形态（与旧世界一致）——纯URL图 / URL+色衬底 / 纯色块 / 字符+色 / 标题首字兜底 fallback"""
     raw = (media or "").strip()
+    head, tail = raw, ""
     if "," in raw:
-        head, _, tail = raw.partition(",")
-        head, tail = head.strip(), tail.strip()
-    else:
-        head, tail = raw, ""
+        # 【2026-12-20 修复】仅当「最后一个逗号之后」是合法色值时才拆为 URL,色值；
+        # 否则整串即 URL（百度图片 query 参数自带逗号，旧 partition 会把它截断导致裂图）。
+        h, _, t = raw.rpartition(",")
+        if is_color(t.strip()):
+            head, tail = h.strip(), t.strip()
     if is_url(head) and not tail:
         return _img_media(head)
     if is_url(head) and tail and is_color(tail):
         return _img_media(head, tail)
     if is_url(head):
-        return _img_media(head)  # 非法 tail 明确忽略（存量数据此分支不可触发）
+        return _img_media(head)  # 兜底：整串 URL（含未拆分的逗号参数）
     if is_color(head):
         return ('<div class="card__media card__media--color" '
                 'style="background:{bg}"></div>').format(bg=esc(head))
