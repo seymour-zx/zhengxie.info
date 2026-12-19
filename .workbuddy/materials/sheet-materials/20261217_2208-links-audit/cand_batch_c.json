@@ -1,0 +1,19 @@
+{
+  "证券时报网": {"urls": ["https://www.stcn.com/"], "kw": ["证券时报"]},
+  "环球人物": {"urls": ["https://www.globalpeople.com.cn/"], "kw": ["环球人物"]},
+  "消费日报": {"urls": ["http://www.xfrb.com.cn/"], "kw": ["消费日报"]},
+  "消费日报网": {"urls": ["http://www.xfrb.com.cn/"], "kw": ["消费日报"]},
+  "中国外文局": {"urls": ["https://www.cipg.org.cn/"], "kw": ["外文出版", "外文局", "中国外文"]},
+  "中国纪检监察报": {"urls": ["https://jjcb.ccdi.gov.cn/"], "kw": ["纪检监察报", "纪检监察"]},
+  "新京报": {"urls": ["https://www.bjnews.com.cn/"], "kw": ["新京报"]},
+  "北京日报": {"urls": ["https://www.bjd.com.cn/"], "kw": ["北京日报", "京报网"]},
+  "今晚报": {"urls": ["http://www.jinwanbao.cn/"], "kw": ["今晚报", "天津"]},
+  "天津日报": {"urls": ["http://www.tjrb.com.cn/"], "kw": ["天津日报"]},
+  "北方网": {"urls": ["https://www.enorth.com.cn/"], "kw": ["北方网", "天津"]},
+  "千龙网": {"urls": ["http://www.qianlong.com/"], "kw": ["千龙网"]},
+  "北青网": {"urls": ["https://www.ynet.com/"], "kw": ["北青网", "北京青年报"]},
+  "劳动午报": {"urls": ["http://www.ldwb.com.cn/"], "kw": ["劳动午报"]},
+  "北京商报": {"urls": ["http://www.bbtnews.com.cn/"], "kw": ["北京商报"]},
+  "山西晚报": {"urls": ["http://www.sxwb.com/"], "kw": ["山西晚报"]},
+  "内蒙古日报": {"urls": ["http://www.nmgnews.com.cn/"], "kw": ["内蒙古日报", "内蒙古新闻"]}
+}

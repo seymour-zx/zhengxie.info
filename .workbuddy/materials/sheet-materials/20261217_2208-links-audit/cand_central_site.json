@@ -1,0 +1,12 @@
+{
+  "未来网": {"urls": ["https://www.k618.cn/", "http://www.k618.cn/"], "kw": ["未来网"]},
+  "正义网": {"urls": ["https://www.jcrb.com/"], "kw": ["正义网", "检察日报"]},
+  "中国搜索": {"urls": ["https://www.chinaso.com/"], "kw": ["中国搜索", "国搜"]},
+  "中国文明网": {"urls": ["https://www.wenming.cn/", "https://wenming.cn/"], "kw": ["中国文明网"]},
+  "学习强国": {"urls": ["https://www.xuexi.cn/"], "kw": ["学习强国"]},
+  "理论网": {"urls": ["http://www.cntheory.com/", "https://www.cntheory.com/", "http://theory.people.com.cn/"], "kw": ["理论网", "理论"]},
+  "中国社会科学网": {"urls": ["http://www.cssn.cn/", "https://www.cssn.cn/"], "kw": ["中国社会科学网"]},
+  "党建网": {"urls": ["http://www.dangjian.cn/", "https://www.dangjian.cn/"], "kw": ["党建网"]},
+  "旗帜网": {"urls": ["http://www.qizhiwang.org.cn/", "https://www.qizhiwang.org.cn/"], "kw": ["旗帜网", "旗帜"]},
+  "人民论坛网": {"urls": ["http://www.rmlt.com.cn/", "https://www.rmlt.com.cn/"], "kw": ["人民论坛"]}
+}

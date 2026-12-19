@@ -1,0 +1,342 @@
+{
+ "ok": {
+  "上游新闻网": {
+   "url": "https://www.cqcb.com/",
+   "title": "精选-上游新闻",
+   "final": "https://www.cqcb.com/"
+  },
+  "北京日报网": {
+   "url": "https://www.bjd.com.cn/",
+   "title": "京报网",
+   "final": "https://www.bjd.com.cn/"
+  },
+  "河北网络广播电视": {
+   "url": "https://www.hebei.com.cn/",
+   "title": "长城网-长城新媒体_河北新闻网站_河北长城网",
+   "final": "https://www.hebccw.cn/index.shtml"
+  },
+  "新闻晨报网": {
+   "url": "https://www.jfdaily.com/",
+   "title": "上观新闻-站上海，观天下",
+   "final": "https://www.jfdaily.com/staticsg/home"
+  },
+  "群众网": {
+   "url": "http://www.qunzh.com/",
+   "title": "群众网",
+   "final": "https://www.qunzh.com/"
+  },
+  "浙江网信网": {
+   "url": "http://www.zjwx.gov.cn/",
+   "title": "浙江网信网",
+   "final": "https://www.zjwx.gov.cn/"
+  },
+  "安徽财经网": {
+   "url": "https://www.ahcaijing.com/",
+   "title": "安徽财经网",
+   "final": "https://www.ahcaijing.com/"
+  },
+  "泉视界": {
+   "url": "http://www.qztv.cn/",
+   "title": "泉州网络电视台",
+   "final": "http://www.qztv.cn/"
+  },
+  "湖北网络广播电视台": {
+   "url": "https://www.hbtv.com.cn/",
+   "title": "长江云 - 湖北网络广播电视台官方网站",
+   "final": "https://news.hbtv.com.cn/"
+  },
+  "凤网": {
+   "url": "http://www.fengone.com/",
+   "title": "凤网首页",
+   "final": "https://www.fengone.com/"
+  },
+  "佛山在线": {
+   "url": "http://www.fsonline.com.cn/",
+   "title": "佛山在线 - 佛山日报社官方门户网站",
+   "final": "http://www.fsonline.com.cn/"
+  },
+  "平安广西网": {
+   "url": "http://www.pagx.cn/",
+   "title": "平安广西网",
+   "final": "https://www.pagx.cn/"
+  },
+  "椰网": {
+   "url": "http://www.hinews.cn/",
+   "title": "南海网 -海南新闻网 - 权威媒体 海南门户",
+   "final": "https://www.hinews.cn/"
+  },
+  "iChongqing": {
+   "url": "https://www.ichongqing.info/",
+   "title": "Chongqing Tourism, Culture, Business and International-Exchange | ichongqing",
+   "final": "https://www.ichongqing.info/"
+  },
+  "四川党建网": {
+   "url": "http://www.scdjw.com.cn/",
+   "title": "四川党建网 - 中共四川省委机关刊主办",
+   "final": "https://www.scdjw.com.cn/"
+  },
+  "西双版纳网": {
+   "url": "http://www.xsbn.gov.cn/",
+   "title": "西双版纳傣族自治州人民政府",
+   "final": "https://www.xsbn.gov.cn:443/"
+  }
+ },
+ "fail": {
+  "前线网": [
+   {
+    "u": "http://www.bjqx.org.cn/",
+    "s": 200,
+    "t": "",
+    "fin": "http://www.bjqx.org.cn/"
+   }
+  ],
+  "河北共产党员网": [
+   {
+    "u": "http://www.hebcpc.cn/",
+    "s": null,
+    "t": "URLError",
+    "fin": ""
+   }
+  ],
+  "山西晚报网": [
+   {
+    "u": "http://www.sxwb.net/",
+    "s": 200,
+    "t": "PIPNI s.r.o. - 403 Error Page",
+    "fin": "https://pipni.cz/403"
+   }
+  ],
+  "忻州网": [
+   {
+    "u": "http://www.xinzhou.gov.cn/",
+    "s": null,
+    "t": "URLError",
+    "fin": ""
+   }
+  ],
+  "晨网": [
+   {
+    "u": "http://www.nmgnews.com.cn/",
+    "s": null,
+    "t": "HTTPError",
+    "fin": ""
+   }
+  ],
+  "长春新闻网": [
+   {
+    "u": "http://www.changchunnews.cn/",
+    "s": null,
+    "t": "URLError",
+    "fin": ""
+   }
+  ],
+  "劳动报网": [
+   {
+    "u": "https://www.labournet.com.cn/",
+    "s": null,
+    "t": "URLError",
+    "fin": ""
+   }
+  ],
+  "南京广播电视网": [
+   {
+    "u": "https://www.njtv.com.cn/",
+    "s": null,
+    "t": "URLError",
+    "fin": ""
+   }
+  ],
+  "中国常州网": [
+   {
+    "u": "http://www.cz001.com.cn/",
+    "s": null,
+    "t": "HTTPError",
+    "fin": ""
+   }
+  ],
+  "安徽经济网": [
+   {
+    "u": "http://www.ahjjw.com.cn/",
+    "s": null,
+    "t": "URLError",
+    "fin": ""
+   }
+  ],
+  "海都报网": [
+   {
+    "u": "http://www.hd217.com/",
+    "s": null,
+    "t": "URLError",
+    "fin": ""
+   }
+  ],
+  "江西文明网": [
+   {
+    "u": "http://www.jxwmw.cn/",
+    "s": null,
+    "t": "URLError",
+    "fin": ""
+   }
+  ],
+  "赣州客家新闻网": [
+   {
+    "u": "http://www.ganzhounews.com/",
+    "s": 200,
+    "t": "DropCatch.com",
+    "fin": "https://www.DropCatch.com/domain/ganzhounews.com"
+   }
+  ],
+  "青岛财经网": [
+   {
+    "u": "http://www.qdcaijing.com/",
+    "s": null,
+    "t": "HTTPError",
+    "fin": ""
+   }
+  ],
+  "爱临沂网": [
+   {
+    "u": "http://www.langya.cn/",
+    "s": null,
+    "t": "HTTPError",
+    "fin": ""
+   }
+  ],
+  "商丘新闻网": [
+   {
+    "u": "http://www.sqrb.com.cn/",
+    "s": null,
+    "t": "ConnectionResetError",
+    "fin": ""
+   }
+  ],
+  "党员生活网": [
+   {
+    "u": "http://www.dysh.com.cn/",
+    "s": 200,
+    "t": "",
+    "fin": "https://www.dysh.com.cn/"
+   }
+  ],
+  "襄阳网": [
+   {
+    "u": "http://www.xiangyang.gov.cn/",
+    "s": null,
+    "t": "URLError",
+    "fin": ""
+   }
+  ],
+  "三峡新闻网": [
+   {
+    "u": "http://www.3xnews.com/",
+    "s": 200,
+    "t": "",
+    "fin": "https://www.3xnews.com/"
+   }
+  ],
+  "长沙广播电视网": [
+   {
+    "u": "https://www.changsha.tv/",
+    "s": null,
+    "t": "URLError",
+    "fin": ""
+   }
+  ],
+  "南海新闻网": [
+   {
+    "u": "http://www.nanhainet.cn/",
+    "s": null,
+    "t": "URLError",
+    "fin": ""
+   }
+  ],
+  "顺德新闻网": [
+   {
+    "u": "http://www.sdnews.com.cn/",
+    "s": 200,
+    "t": "鲁网 - 山东省重点新闻网站，山东第一财经门户",
+    "fin": "http://www.sdnews.com.cn/"
+   }
+  ],
+  "今日惠州网": [
+   {
+    "u": "http://www.huizhou.gov.cn/",
+    "s": null,
+    "t": "ConnectionResetError",
+    "fin": ""
+   }
+  ],
+  "城乡统筹发展网": [
+   {
+    "u": "http://www.cxcts.com/",
+    "s": null,
+    "t": "URLError",
+    "fin": ""
+   }
+  ],
+  "北纬网": [
+   {
+    "u": "http://www.beiww.com/",
+    "s": 200,
+    "t": "",
+    "fin": "https://www.beiww.com/"
+   }
+  ],
+  "中国绵阳新闻网": [
+   {
+    "u": "http://www.mynews.cn/",
+    "s": 200,
+    "t": "mynews.cn - This website is for sale! - mynews Resources and Information.",
+    "fin": "http://www.mynews.cn/"
+   }
+  ],
+  "内江新闻网": [
+   {
+    "u": "http://www.njnews.cn/",
+    "s": null,
+    "t": "URLError",
+    "fin": ""
+   }
+  ],
+  "贵州法治网": [
+   {
+    "u": "http://www.gzfzw.com/",
+    "s": 200,
+    "t": "gzfzw.com has expired",
+    "fin": "http://www.gzfzw.com/"
+   }
+  ],
+  "云南法治网": [
+   {
+    "u": "http://www.ynfzw.com.cn/",
+    "s": null,
+    "t": "URLError",
+    "fin": ""
+   }
+  ],
+  "西部法制传媒网": [
+   {
+    "u": "http://www.xbfzcm.com/",
+    "s": null,
+    "t": "URLError",
+    "fin": ""
+   }
+  ],
+  "西部决策网": [
+   {
+    "u": "http://www.xbjcw.com/",
+    "s": null,
+    "t": "HTTPError",
+    "fin": ""
+   }
+  ],
+  "宁夏网络广播电视台": [
+   {
+    "u": "https://www.nxtv.com.cn/",
+    "s": null,
+    "t": "HTTPError",
+    "fin": ""
+   }
+  ]
+ }
+}

@@ -1,0 +1,496 @@
+{
+ "ok": {
+  "经济网（中国经济周刊网）": {
+   "url": "https://www.ceweekly.cn/",
+   "title": "经济网_人民日报中国经济周刊官方网站_国家一类新闻网站",
+   "final": "https://www.ceweekly.cn/"
+  },
+  "中国能源网": {
+   "url": "https://www.cnenergynews.cn/",
+   "title": "中国能源网-中国能源报社官网",
+   "final": "https://www.cnenergynews.cn/"
+  },
+  "人民周刊网": {
+   "url": "https://www.peopleweekly.cn/",
+   "title": "人民周刊网—主流舆论融合传播平台",
+   "final": "https://www.peopleweekly.cn/"
+  },
+  "民生网": {
+   "url": "http://www.msweekly.com/",
+   "title": "民生网——人民日报社《民生周刊》杂志官网",
+   "final": "http://www.msweekly.com/"
+  },
+  "参考消息": {
+   "url": "https://www.cankaoxiaoxi.com/",
+   "title": "参考消息",
+   "final": "https://www.cankaoxiaoxi.com/"
+  },
+  "半月谈网": {
+   "url": "http://www.banyuetan.org/",
+   "title": "半月谈首页—半月谈网",
+   "final": "http://www.banyuetan.org/"
+  },
+  "经济参考报": {
+   "url": "https://www.jjckb.cn/",
+   "title": "经济参考网 - 新华社《经济参考报》官方网站",
+   "final": "https://www.jjckb.cn/"
+  },
+  "经济参考网": {
+   "url": "https://www.jjckb.cn/",
+   "title": "经济参考网 - 新华社《经济参考报》官方网站",
+   "final": "https://www.jjckb.cn/"
+  },
+  "中证网": {
+   "url": "https://www.cs.com.cn/",
+   "title": "中证网 - 中国权威的证券财经资讯网站",
+   "final": "https://www.cs.com.cn/"
+  },
+  "上海证券报": {
+   "url": "https://www.cnstock.com/",
+   "title": "上海证券报·中国证券网-权威 价值 专业-www.cnstock.com/",
+   "final": "https://www.cnstock.com/"
+  },
+  "中国证券网": {
+   "url": "https://www.cnstock.com/",
+   "title": "上海证券报·中国证券网-权威 价值 专业-www.cnstock.com/",
+   "final": "https://www.cnstock.com/"
+  },
+  "中国金融信息网": {
+   "url": "http://www.cnfin.com/",
+   "title": "新华财经-中国金融信息网",
+   "final": "https://www.cnfin.com/"
+  },
+  "CGTN": {
+   "url": "https://www.cgtn.com/",
+   "title": "CGTN | Breaking News, China News, World News and Video",
+   "final": "https://www.cgtn.com/"
+  },
+  "红旗文稿（杂志）": {
+   "url": "http://www.qstheory.cn/",
+   "title": "求是网 - 思想建党 理论强党",
+   "final": "https://www.qstheory.cn/"
+  },
+  "中华读书报": {
+   "url": "https://www.gmw.cn/",
+   "title": "光明网_新闻视野、文化视角、思想深度、理论高度",
+   "final": "https://www.gmw.cn/"
+  },
+  "证券日报": {
+   "url": "http://www.zqrb.cn/",
+   "title": "证券日报网",
+   "final": "http://www.zqrb.cn/"
+  },
+  "证券日报网": {
+   "url": "http://www.zqrb.cn/",
+   "title": "证券日报网",
+   "final": "http://www.zqrb.cn/"
+  },
+  "经济网": {
+   "url": "https://www.ce.cn/",
+   "title": "中国经济网——国家经济门户",
+   "final": "http://www.ce.cn/"
+  },
+  "中国企业家网": {
+   "url": "https://www.iceo.com.cn/",
+   "title": "中国企业家网",
+   "final": "https://www.iceo.com.cn/"
+  },
+  "中国新闻周刊": {
+   "url": "https://www.inewsweek.cn/",
+   "title": "中国新闻周刊",
+   "final": "https://www.inewsweek.cn/"
+  },
+  "中新经纬": {
+   "url": "https://www.jwview.com/",
+   "title": "中新经纬",
+   "final": "https://www.jwview.com/"
+  },
+  "北京周报": {
+   "url": "https://www.beijingreview.com.cn/",
+   "title": "Beijing Review",
+   "final": "https://www.beijingreview.com.cn/"
+  },
+  "人民中国": {
+   "url": "http://www.peoplechina.com.cn/",
+   "title": "人民中国杂志社",
+   "final": "http://www.peoplechina.com.cn/"
+  },
+  "学习时报": {
+   "url": "https://www.studytimes.cn/",
+   "title": "学习时报网_依托于读书，着眼于问题",
+   "final": "https://www.studytimes.cn/"
+  },
+  "中国基金报": {
+   "url": "https://www.chnfund.com/",
+   "title": "中国基金报",
+   "final": "https://www.chnfund.com/"
+  },
+  "中国基金报网站": {
+   "url": "https://www.chnfund.com/",
+   "title": "中国基金报",
+   "final": "https://www.chnfund.com/"
+  },
+  "中国石油新闻中心网站": {
+   "url": "https://news.cnpc.com.cn/",
+   "title": "中国石油新闻中心-中国石油新闻中心",
+   "final": "https://news.cnpc.com.cn/"
+  },
+  "中国人权网": {
+   "url": "https://www.humanrights.cn/",
+   "title": "中国人权网_权威发布中国人权信息",
+   "final": "https://www.humanrights.cn/"
+  }
+ },
+ "fail": {
+  "理论网": [
+   {
+    "u": "https://www.cntheory.com/",
+    "s": null,
+    "t": "URLError",
+    "fin": ""
+   },
+   {
+    "u": "http://www.cntheory.com/",
+    "s": null,
+    "t": "URLError",
+    "fin": ""
+   }
+  ],
+  "证券时报网": [
+   {
+    "u": "https://www.stcn.com/",
+    "s": null,
+    "t": "URLError",
+    "fin": ""
+   },
+   {
+    "u": "http://www.stcn.com/",
+    "s": null,
+    "t": "TimeoutError",
+    "fin": ""
+   }
+  ],
+  "环球人物": [
+   {
+    "u": "http://www.globalpeople.com.cn/",
+    "s": null,
+    "t": "HTTPError",
+    "fin": ""
+   },
+   {
+    "u": "http://www.hqrw.com.cn/",
+    "s": null,
+    "t": "HTTPError",
+    "fin": ""
+   }
+  ],
+  "国际金融报": [
+   {
+    "u": "http://www.ifr.com.cn/",
+    "s": null,
+    "t": "URLError",
+    "fin": ""
+   },
+   {
+    "u": "https://www.ifr.com.cn/",
+    "s": null,
+    "t": "URLError",
+    "fin": ""
+   }
+  ],
+  "国际金融报网": [
+   {
+    "u": "http://www.ifr.com.cn/",
+    "s": null,
+    "t": "URLError",
+    "fin": ""
+   },
+   {
+    "u": "https://www.ifr.com.cn/",
+    "s": null,
+    "t": "URLError",
+    "fin": ""
+   }
+  ],
+  "中国汽车报": [
+   {
+    "u": "http://www.cnautonews.com/",
+    "s": null,
+    "t": "URLError",
+    "fin": ""
+   },
+   {
+    "u": "https://www.cnautonews.com/",
+    "s": null,
+    "t": "URLError",
+    "fin": ""
+   }
+  ],
+  "中国汽车报网": [
+   {
+    "u": "http://www.cnautonews.com/",
+    "s": null,
+    "t": "URLError",
+    "fin": ""
+   },
+   {
+    "u": "https://www.cnautonews.com/",
+    "s": null,
+    "t": "URLError",
+    "fin": ""
+   }
+  ],
+  "中国城市网": [
+   {
+    "u": "http://www.chinacitynews.com.cn/",
+    "s": null,
+    "t": "URLError",
+    "fin": ""
+   },
+   {
+    "u": "http://www.chinacitynews.net/",
+    "s": null,
+    "t": "URLError",
+    "fin": ""
+   }
+  ],
+  "人民财经网": [
+   {
+    "u": "http://finance.people.com.cn/",
+    "s": 200,
+    "t": "经济·科技--人民网",
+    "fin": "http://finance.people.com.cn/"
+   },
+   {
+    "u": "http://www.peoplefinance.com.cn/",
+    "s": 200,
+    "t": "中国金融思想政治工作研究会",
+    "fin": "http://www.cfthinkingfront.cn/"
+   }
+  ],
+  "新华每日电讯": [
+   {
+    "u": "http://www.mrdx.cn/",
+    "s": 200,
+    "t": "",
+    "fin": "http://mrdx.cn/"
+   },
+   {
+    "u": "http://mrdx.cn/",
+    "s": 200,
+    "t": "",
+    "fin": "http://mrdx.cn/"
+   },
+   {
+    "u": "https://mrdx.cn/",
+    "s": null,
+    "t": "URLError",
+    "fin": ""
+   }
+  ],
+  "中国财富网": [
+   {
+    "u": "http://www.cf19.com.cn/",
+    "s": null,
+    "t": "URLError",
+    "fin": ""
+   },
+   {
+    "u": "https://www.cf19.com.cn/",
+    "s": null,
+    "t": "URLError",
+    "fin": ""
+   }
+  ],
+  "中国县域经济报": [
+   {
+    "u": "http://www.cyjnews.cn/",
+    "s": null,
+    "t": "URLError",
+    "fin": ""
+   },
+   {
+    "u": "http://www.countyeconomy.cn/",
+    "s": null,
+    "t": "URLError",
+    "fin": ""
+   }
+  ],
+  "县域经济网": [
+   {
+    "u": "http://www.zgxqjy.com/",
+    "s": null,
+    "t": "URLError",
+    "fin": ""
+   },
+   {
+    "u": "http://www.cyjj.cn/",
+    "s": 200,
+    "t": "cyjj.cn 正在出售中！",
+    "fin": "http://www.cyjj.cn/"
+   }
+  ],
+  "人民画报": [
+   {
+    "u": "http://www.chinapictorial.com.cn/",
+    "s": null,
+    "t": "URLError",
+    "fin": ""
+   },
+   {
+    "u": "https://www.chinapictorial.com.cn/",
+    "s": null,
+    "t": "URLError",
+    "fin": ""
+   }
+  ],
+  "中国纪检监察报": [
+   {
+    "u": "https://jjcb.ccdi.gov.cn/",
+    "s": null,
+    "t": "URLError",
+    "fin": ""
+   },
+   {
+    "u": "http://jjcb.ccdi.gov.cn/",
+    "s": null,
+    "t": "URLError",
+    "fin": ""
+   }
+  ],
+  "中国外文局": [
+   {
+    "u": "https://www.china.org.cn/",
+    "s": 200,
+    "t": "China.org.cn 鈥 China news, world news, business, sport",
+    "fin": "http://www.china.org.cn/"
+   },
+   {
+    "u": "https://www.cipg.org.cn/",
+    "s": 200,
+    "t": "中国外文出版发行事业局",
+    "fin": "http://www.cicg.org.cn/"
+   }
+  ],
+  "中国商报": [
+   {
+    "u": "http://www.zgswcn.com/",
+    "s": null,
+    "t": "HTTPError",
+    "fin": ""
+   },
+   {
+    "u": "https://www.zgswcn.com/",
+    "s": null,
+    "t": "HTTPError",
+    "fin": ""
+   }
+  ],
+  "中国商报网": [
+   {
+    "u": "http://www.zgswcn.com/",
+    "s": null,
+    "t": "HTTPError",
+    "fin": ""
+   },
+   {
+    "u": "https://www.zgswcn.com/",
+    "s": null,
+    "t": "HTTPError",
+    "fin": ""
+   }
+  ],
+  "中国食品安全网": [
+   {
+    "u": "https://www.cfsa.net.cn/",
+    "s": null,
+    "t": "URLError",
+    "fin": ""
+   },
+   {
+    "u": "http://www.cfsa.net.cn/",
+    "s": 200,
+    "t": "国家食品安全风险评估中心",
+    "fin": "https://www.cfsa.net.cn/"
+   }
+  ],
+  "中国工业报": [
+   {
+    "u": "https://www.cinn.cn/",
+    "s": null,
+    "t": "TimeoutError",
+    "fin": ""
+   },
+   {
+    "u": "http://www.cinn.cn/",
+    "s": null,
+    "t": "HTTPError",
+    "fin": ""
+   }
+  ],
+  "消费日报": [
+   {
+    "u": "http://www.xfrb.com.cn/",
+    "s": null,
+    "t": "HTTPError",
+    "fin": ""
+   },
+   {
+    "u": "https://www.xfrb.com.cn/",
+    "s": null,
+    "t": "HTTPError",
+    "fin": ""
+   }
+  ],
+  "消费日报网": [
+   {
+    "u": "http://www.xfrb.com.cn/",
+    "s": null,
+    "t": "HTTPError",
+    "fin": ""
+   },
+   {
+    "u": "https://www.xfrb.com.cn/",
+    "s": null,
+    "t": "HTTPError",
+    "fin": ""
+   }
+  ],
+  "人民铁道网": [
+   {
+    "u": "https://www.peoplerail.com/",
+    "s": null,
+    "t": "HTTPError",
+    "fin": ""
+   },
+   {
+    "u": "http://www.peoplerail.com/",
+    "s": null,
+    "t": "HTTPError",
+    "fin": ""
+   }
+  ],
+  "中国石油报": [
+   {
+    "u": "http://www.zgsyb.com/",
+    "s": 200,
+    "t": "中国水运网——交通水运媒体融合第一平台",
+    "fin": "https://www.zgsyb.com/"
+   },
+   {
+    "u": "https://www.zgsyb.com/",
+    "s": 200,
+    "t": "中国水运网——交通水运媒体融合第一平台",
+    "fin": "https://www.zgsyb.com/"
+   }
+  ],
+  "中国老年报": [
+   {
+    "u": "http://www.zglnb.com.cn/",
+    "s": null,
+    "t": "URLError",
+    "fin": ""
+   }
+  ]
+ }
+}

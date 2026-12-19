@@ -1,0 +1,127 @@
+{
+ "ok": {
+  "证券时报网": {
+   "url": "https://www.stcn.com/",
+   "title": "证券时报官方网站-中国资本市场信息披露平台",
+   "final": "https://www.stcn.com/"
+  },
+  "中国外文局": {
+   "url": "https://www.cipg.org.cn/",
+   "title": "中国外文出版发行事业局",
+   "final": "http://www.cicg.org.cn/"
+  },
+  "新京报": {
+   "url": "https://www.bjnews.com.cn/",
+   "title": "新京报 - 好新闻，无止境",
+   "final": "https://www.bjnews.com.cn/"
+  },
+  "北京日报": {
+   "url": "https://www.bjd.com.cn/",
+   "title": "京报网",
+   "final": "https://www.bjd.com.cn/"
+  },
+  "北方网": {
+   "url": "https://www.enorth.com.cn/",
+   "title": "天津北方网——权威媒体 天津门户",
+   "final": "https://www.enorth.com.cn/"
+  }
+ },
+ "fail": {
+  "环球人物": [
+   {
+    "u": "https://www.globalpeople.com.cn/",
+    "s": null,
+    "t": "HTTPError",
+    "fin": ""
+   }
+  ],
+  "消费日报": [
+   {
+    "u": "http://www.xfrb.com.cn/",
+    "s": null,
+    "t": "HTTPError",
+    "fin": ""
+   }
+  ],
+  "消费日报网": [
+   {
+    "u": "http://www.xfrb.com.cn/",
+    "s": null,
+    "t": "HTTPError",
+    "fin": ""
+   }
+  ],
+  "中国纪检监察报": [
+   {
+    "u": "https://jjcb.ccdi.gov.cn/",
+    "s": null,
+    "t": "URLError",
+    "fin": ""
+   }
+  ],
+  "今晚报": [
+   {
+    "u": "http://www.jinwanbao.cn/",
+    "s": 200,
+    "t": "健知汇",
+    "fin": "http://www.jinwanbao.cn/"
+   }
+  ],
+  "天津日报": [
+   {
+    "u": "http://www.tjrb.com.cn/",
+    "s": null,
+    "t": "URLError",
+    "fin": ""
+   }
+  ],
+  "千龙网": [
+   {
+    "u": "http://www.qianlong.com/",
+    "s": 200,
+    "t": "鍗冮緳缃",
+    "fin": "https://www.qianlong.com/"
+   }
+  ],
+  "北青网": [
+   {
+    "u": "https://www.ynet.com/",
+    "s": null,
+    "t": "HTTPError",
+    "fin": ""
+   }
+  ],
+  "劳动午报": [
+   {
+    "u": "http://www.ldwb.com.cn/",
+    "s": null,
+    "t": "RemoteDisconnected",
+    "fin": ""
+   }
+  ],
+  "北京商报": [
+   {
+    "u": "http://www.bbtnews.com.cn/",
+    "s": null,
+    "t": "HTTPError",
+    "fin": ""
+   }
+  ],
+  "山西晚报": [
+   {
+    "u": "http://www.sxwb.com/",
+    "s": 200,
+    "t": "SXWB.COM 一览众山小",
+    "fin": "https://sxwb.com/"
+   }
+  ],
+  "内蒙古日报": [
+   {
+    "u": "http://www.nmgnews.com.cn/",
+    "s": null,
+    "t": "URLError",
+    "fin": ""
+   }
+  ]
+ }
+}

@@ -1,0 +1,53 @@
+通过 16/48  失败 32
+
+=== 通过 ===
+  iChongqing -> https://www.ichongqing.info/  | Chongqing Tourism, Culture, Business and
+  上游新闻网 -> https://www.cqcb.com/  | 精选-上游新闻
+  佛山在线 -> http://www.fsonline.com.cn/  | 佛山在线 - 佛山日报社官方门户网站
+  凤网 -> http://www.fengone.com/  | 凤网首页
+  北京日报网 -> https://www.bjd.com.cn/  | 京报网
+  四川党建网 -> http://www.scdjw.com.cn/  | 四川党建网 - 中共四川省委机关刊主办
+  安徽财经网 -> https://www.ahcaijing.com/  | 安徽财经网
+  平安广西网 -> http://www.pagx.cn/  | 平安广西网
+  新闻晨报网 -> https://www.jfdaily.com/  | 上观新闻-站上海，观天下
+  椰网 -> http://www.hinews.cn/  | 南海网 -海南新闻网 - 权威媒体 海南门户
+  河北网络广播电视 -> https://www.hebei.com.cn/  | 长城网-长城新媒体_河北新闻网站_河北长城网
+  泉视界 -> http://www.qztv.cn/  | 泉州网络电视台
+  浙江网信网 -> http://www.zjwx.gov.cn/  | 浙江网信网
+  湖北网络广播电视台 -> https://www.hbtv.com.cn/  | 长江云 - 湖北网络广播电视台官方网站
+  群众网 -> http://www.qunzh.com/  | 群众网
+  西双版纳网 -> http://www.xsbn.gov.cn/  | 西双版纳傣族自治州人民政府
+
+=== 失败(需WebSearch补) ===
+  三峡新闻网: [('www.3xnews.com/', 200, '')]
+  中国常州网: [('www.cz001.com.cn/', None, 'HTTPError')]
+  中国绵阳新闻网: [('www.mynews.cn/', 200, 'mynews.cn\xa0-\xa0This')]
+  云南法治网: [('www.ynfzw.com.cn/', None, 'URLError')]
+  今日惠州网: [('www.huizhou.gov.cn/', None, 'ConnectionResetE')]
+  党员生活网: [('www.dysh.com.cn/', 200, '')]
+  内江新闻网: [('www.njnews.cn/', None, 'URLError')]
+  前线网: [('www.bjqx.org.cn/', 200, '')]
+  劳动报网: [('www.labournet.com.cn/', None, 'URLError')]
+  北纬网: [('www.beiww.com/', 200, '')]
+  南京广播电视网: [('www.njtv.com.cn/', None, 'URLError')]
+  南海新闻网: [('www.nanhainet.cn/', None, 'URLError')]
+  商丘新闻网: [('www.sqrb.com.cn/', None, 'ConnectionResetE')]
+  城乡统筹发展网: [('www.cxcts.com/', None, 'URLError')]
+  宁夏网络广播电视台: [('www.nxtv.com.cn/', None, 'HTTPError')]
+  安徽经济网: [('www.ahjjw.com.cn/', None, 'URLError')]
+  山西晚报网: [('www.sxwb.net/', 200, 'PIPNI s.r.o. - 4')]
+  忻州网: [('www.xinzhou.gov.cn/', None, 'URLError')]
+  晨网: [('www.nmgnews.com.cn/', None, 'HTTPError')]
+  江西文明网: [('www.jxwmw.cn/', None, 'URLError')]
+  河北共产党员网: [('www.hebcpc.cn/', None, 'URLError')]
+  海都报网: [('www.hd217.com/', None, 'URLError')]
+  爱临沂网: [('www.langya.cn/', None, 'HTTPError')]
+  襄阳网: [('www.xiangyang.gov.cn/', None, 'URLError')]
+  西部决策网: [('www.xbjcw.com/', None, 'HTTPError')]
+  西部法制传媒网: [('www.xbfzcm.com/', None, 'URLError')]
+  贵州法治网: [('www.gzfzw.com/', 200, 'gzfzw.com has ex')]
+  赣州客家新闻网: [('www.ganzhounews.com/', 200, 'DropCatch.com')]
+  长春新闻网: [('www.changchunnews.cn/', None, 'URLError')]
+  长沙广播电视网: [('www.changsha.tv/', None, 'URLError')]
+  青岛财经网: [('www.qdcaijing.com/', None, 'HTTPError')]
+  顺德新闻网: [('www.sdnews.com.cn/', 200, '鲁网 - 山东省重点新闻网站，山')]
