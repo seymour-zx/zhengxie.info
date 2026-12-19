@@ -1,0 +1,55 @@
+{
+ "ok": {
+  "未来网": {
+   "url": "https://www.k618.cn/",
+   "title": "未来网",
+   "final": "https://www.k618.cn/"
+  },
+  "正义网": {
+   "url": "https://www.jcrb.com/",
+   "title": "正义网",
+   "final": "https://www.jcrb.com/"
+  },
+  "中国搜索": {
+   "url": "https://www.chinaso.com/",
+   "title": "中国搜索-国家权威搜索引擎",
+   "final": "https://www.chinaso.com/"
+  },
+  "中国文明网": {
+   "url": "https://wenming.cn/",
+   "title": "中国文明网",
+   "final": "http://wenming.cn/"
+  },
+  "学习强国": {
+   "url": "https://www.xuexi.cn/",
+   "title": "学习强国",
+   "final": "https://www.xuexi.cn/"
+  },
+  "理论网": {
+   "url": "http://theory.people.com.cn/",
+   "title": "理论--人民网",
+   "final": "http://theory.people.com.cn/"
+  },
+  "中国社会科学网": {
+   "url": "https://www.cssn.cn/",
+   "title": "中国社会科学网_繁荣中国学术 发展中国理论 传播中国思想",
+   "final": "https://www.cssn.cn/"
+  },
+  "党建网": {
+   "url": "https://www.dangjian.cn/",
+   "title": "党建网 - 中宣部主管全国性党建网站",
+   "final": "https://www.dangjian.cn/"
+  },
+  "旗帜网": {
+   "url": "https://www.qizhiwang.org.cn/",
+   "title": "旗帜网",
+   "final": "https://www.qizhiwang.org.cn/"
+  },
+  "人民论坛网": {
+   "url": "https://www.rmlt.com.cn/",
+   "title": "人民论坛网_中央重点理论网站_人民日报社主管",
+   "final": "https://www.rmlt.com.cn/"
+  }
+ },
+ "fail": {}
+}

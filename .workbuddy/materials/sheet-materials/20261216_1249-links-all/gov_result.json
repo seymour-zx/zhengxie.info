@@ -1,0 +1,577 @@
+{
+ "ok": {
+  "中央组织部": [
+   "https://www.12371.cn/",
+   "共产党员网_中共中央组织部"
+  ],
+  "中央对外联络部": [
+   "https://www.idcpc.gov.cn/",
+   "中共中央对外联络部 International Department, Central Committee of C.P.C"
+  ],
+  "中央社会工作部": [
+   "https://www.zyshgzb.gov.cn/",
+   "中共中央社会工作部"
+  ],
+  "中央政法委": [
+   "https://www.chinapeace.gov.cn/",
+   "中国长安网-首页"
+  ],
+  "中央网信办": [
+   "https://www.cac.gov.cn/",
+   "中央网络安全和信息化委员会办公室"
+  ],
+  "中央党史和文献研究院": [
+   "https://www.dswxyjy.org.cn/",
+   "中央党史和文献研究院官网"
+  ],
+  "国家发展改革委": [
+   "https://www.ndrc.gov.cn/",
+   "中华人民共和国国家发展和改革委员会"
+  ],
+  "国家民委": [
+   "https://www.neac.gov.cn/",
+   "国家民族事务委员会"
+  ],
+  "国务院国资委": [
+   "http://www.sasac.gov.cn/",
+   "国务院国有资产监督管理委员会"
+  ],
+  "税务总局": [
+   "https://www.chinatax.gov.cn/",
+   "国家税务总局"
+  ],
+  "市场监管总局": [
+   "https://www.samr.gov.cn/",
+   "国家市场监督管理总局"
+  ],
+  "金融监管总局": [
+   "https://www.nfra.gov.cn/",
+   "国家金融监督管理总局"
+  ],
+  "中国证监会": [
+   "https://www.csrc.gov.cn/",
+   "中国证券监督管理委员会"
+  ],
+  "广电总局": [
+   "https://www.nrta.gov.cn/",
+   "国家广播电视总局"
+  ],
+  "体育总局": [
+   "https://www.sport.gov.cn/",
+   "国家体育总局"
+  ],
+  "国务院港澳办": [
+   "http://www.hmo.gov.cn/",
+   "中共中央港澳工作办公室 国务院港澳事务办公室"
+  ],
+  "香港中联办": [
+   "https://www.locpg.hk/",
+   "香港中联办 - 中央人民政府驻香港特别行政区联络办公室"
+  ],
+  "澳门中联办": [
+   "https://www.locpg.gov.cn/",
+   "香港中联办 - 中央人民政府驻香港特别行政区联络办公室"
+  ],
+  "中国社科院": [
+   "https://www.cass.cn/",
+   "中国社会科学院"
+  ],
+  "国家国防科工局": [
+   "https://www.sastind.gov.cn/",
+   "国家国防科技工业局"
+  ],
+  "国家林草局": [
+   "https://www.forestry.gov.cn/",
+   "国家林业和草原局政府网"
+  ],
+  "中国民航局": [
+   "https://www.caac.gov.cn/",
+   "中国民用航空局"
+  ],
+  "国家中医药局": [
+   "http://www.natcm.gov.cn/",
+   "国家中医药管理局政府网站"
+  ],
+  "国家疾控局": [
+   "https://www.ndcpa.gov.cn/",
+   "国家疾病预防控制局"
+  ],
+  "国家外汇局": [
+   "https://www.safe.gov.cn/",
+   "国家外汇管理局门户网站"
+  ],
+  "全国政协办公厅": [
+   "http://www.cppcc.gov.cn/",
+   "中国政协网"
+  ],
+  "全国妇联": [
+   "https://www.cnwomen.com.cn/",
+   "中国妇女网"
+  ],
+  "中国文联": [
+   "http://www.cflac.org.cn/",
+   "中国文艺网—中国文学艺术界联合会"
+  ],
+  "中国科协": [
+   "https://www.cast.org.cn/",
+   "中国科学技术协会"
+  ],
+  "中国记协": [
+   "https://www.zgjx.cn/",
+   "中国记协网"
+  ],
+  "全国工商联": [
+   "https://www.acfic.org.cn/",
+   "中华全国工商业联合会"
+  ],
+  "世界互联网大会": [
+   "https://www.wicinternet.org/",
+   "World Internet Conference"
+  ],
+  "国务院办公厅": [
+   "https://www.gov.cn/",
+   "中国政府网_中央人民政府门户网站"
+  ],
+  "北京": [
+   "https://www.beijing.gov.cn/",
+   "北京市人民政府门户网站"
+  ],
+  "上海": [
+   "https://www.shanghai.gov.cn/",
+   "上海市人民政府"
+  ],
+  "江苏": [
+   "https://www.jiangsu.gov.cn/",
+   "江苏省人民政府"
+  ],
+  "福建": [
+   "https://www.fujian.gov.cn/",
+   "福建省人民政府门户网站"
+  ],
+  "山东": [
+   "http://www.shandong.gov.cn/",
+   "山东省人民政府"
+  ],
+  "湖南": [
+   "http://www.hunan.gov.cn/",
+   "欢迎光临湖南省人民政府门户网站"
+  ],
+  "广东": [
+   "https://www.gd.gov.cn/",
+   "广东省人民政府门户网站"
+  ],
+  "云南": [
+   "https://www.yn.gov.cn/",
+   "云南省人民政府门户网站"
+  ],
+  "西藏": [
+   "https://www.xizang.gov.cn/",
+   "西藏自治区人民政府"
+  ],
+  "青海": [
+   "http://www.qinghai.gov.cn/",
+   "青海省人民政府网-青海省人民政府网"
+  ],
+  "新疆": [
+   "https://www.xinjiang.gov.cn/",
+   "新疆维吾尔自治区人民政府网"
+  ]
+ },
+ "fail": {
+  "中央宣传部": [
+   [
+    "https://www.scio.gov.cn/",
+    null,
+    "HTTPError"
+   ]
+  ],
+  "中央统战部": [
+   [
+    "https://www.tzb.gov.cn/",
+    null,
+    "URLError"
+   ],
+   [
+    "https://www.zytzb.gov.cn/",
+    null,
+    "RemoteDisconnected"
+   ]
+  ],
+  "中央台办": [
+   [
+    "https://www.gwytb.gov.cn/",
+    200,
+    "й̨幤칫ҡԺ̨칫"
+   ]
+  ],
+  "中央党校（国家行政学院）": [
+   [
+    "https://www.ccps.gov.cn/",
+    null,
+    "HTTPError"
+   ]
+  ],
+  "科技部": [
+   [
+    "https://www.most.gov.cn/",
+    200,
+    ""
+   ]
+  ],
+  "人力资源社会保障部": [
+   [
+    "https://www.mohrss.gov.cn/",
+    200,
+    ""
+   ]
+  ],
+  "住房城乡建设部": [
+   [
+    "https://www.mohurd.gov.cn/",
+    null,
+    "URLError"
+   ]
+  ],
+  "国家卫生健康委": [
+   [
+    "https://www.nhc.gov.cn/",
+    null,
+    "HTTPError"
+   ]
+  ],
+  "国家医保局": [
+   [
+    "https://www.nhsa.gov.cn/",
+    null,
+    "URLError"
+   ]
+  ],
+  "国家粮食和储备局": [
+   [
+    "http://www.lswz.gov.cn/",
+    null,
+    "HTTPError"
+   ],
+   [
+    "https://www.lswz.gov.cn/",
+    null,
+    "URLError"
+   ]
+  ],
+  "国家移民局": [
+   [
+    "https://www.nia.gov.cn/",
+    200,
+    ""
+   ]
+  ],
+  "国家矿山安监局": [
+   [
+    "https://www.mem.gov.cn/",
+    200,
+    ""
+   ]
+  ],
+  "国家药监局": [
+   [
+    "https://www.nmpa.gov.cn/",
+    null,
+    "HTTPError"
+   ]
+  ],
+  "全国总工会": [
+   [
+    "https://www.acftu.org/",
+    null,
+    "HTTPError"
+   ],
+   [
+    "http://www.acftu.org/",
+    null,
+    "HTTPError"
+   ]
+  ],
+  "共青团中央": [
+   [
+    "https://www.gqt.org.cn/",
+    200,
+    "й"
+   ]
+  ],
+  "中华全国供销合作总社": [
+   [
+    "https://www.chinacoop.gov.cn/",
+    null,
+    "HTTPError"
+   ]
+  ],
+  "中国国际进口博览会": [
+   [
+    "https://www.ciie.org/",
+    200,
+    ""
+   ]
+  ],
+  "中国网络社会组织联合会": [
+   [
+    "https://www.cnsa.cn/",
+    200,
+    "中国网络视听节目服务协会"
+   ]
+  ],
+  "中国国家铁路集团有限公司": [
+   [
+    "https://www.china-railway.com.cn/",
+    200,
+    "无标题文档"
+   ]
+  ],
+  "全国人大常委会办公厅": [
+   [
+    "http://www.npc.gov.cn/",
+    null,
+    "HTTPError"
+   ]
+  ],
+  "天津": [
+   [
+    "https://www.tianjin.gov.cn/",
+    null,
+    "URLError"
+   ],
+   [
+    "http://www.tianjin.gov.cn/",
+    null,
+    "HTTPError"
+   ]
+  ],
+  "河北": [
+   [
+    "http://www.hebei.gov.cn/",
+    null,
+    "HTTPError"
+   ],
+   [
+    "https://www.hebei.gov.cn/",
+    null,
+    "URLError"
+   ]
+  ],
+  "山西": [
+   [
+    "https://www.shanxi.gov.cn/",
+    null,
+    "URLError"
+   ],
+   [
+    "http://www.shanxi.gov.cn/",
+    null,
+    "HTTPError"
+   ]
+  ],
+  "内蒙古": [
+   [
+    "http://www.nmg.gov.cn/",
+    null,
+    "HTTPError"
+   ],
+   [
+    "https://www.nmg.gov.cn/",
+    null,
+    "ConnectionAbortedError"
+   ]
+  ],
+  "辽宁": [
+   [
+    "https://www.liaoning.gov.cn/",
+    null,
+    "URLError"
+   ],
+   [
+    "http://www.liaoning.gov.cn/",
+    null,
+    "HTTPError"
+   ]
+  ],
+  "吉林": [
+   [
+    "https://www.jilin.gov.cn/",
+    null,
+    "URLError"
+   ],
+   [
+    "http://www.jilin.gov.cn/",
+    null,
+    "HTTPError"
+   ]
+  ],
+  "黑龙江": [
+   [
+    "http://www.heilongjiang.gov.cn/",
+    null,
+    "HTTPError"
+   ],
+   [
+    "https://www.heilongjiang.gov.cn/",
+    null,
+    "URLError"
+   ]
+  ],
+  "浙江": [
+   [
+    "https://www.zhejiang.gov.cn/",
+    null,
+    "URLError"
+   ],
+   [
+    "http://www.zhejiang.gov.cn/",
+    null,
+    "HTTPError"
+   ]
+  ],
+  "安徽": [
+   [
+    "http://www.ah.gov.cn/",
+    null,
+    "HTTPError"
+   ],
+   [
+    "https://www.ah.gov.cn/",
+    null,
+    "HTTPError"
+   ]
+  ],
+  "江西": [
+   [
+    "https://www.jiangxi.gov.cn/",
+    null,
+    "URLError"
+   ],
+   [
+    "http://www.jiangxi.gov.cn/",
+    null,
+    "HTTPError"
+   ]
+  ],
+  "河南": [
+   [
+    "https://www.henan.gov.cn/",
+    null,
+    "HTTPError"
+   ],
+   [
+    "http://www.henan.gov.cn/",
+    null,
+    "HTTPError"
+   ]
+  ],
+  "湖北": [
+   [
+    "http://www.hubei.gov.cn/",
+    null,
+    "HTTPError"
+   ],
+   [
+    "https://www.hubei.gov.cn/",
+    null,
+    "HTTPError"
+   ]
+  ],
+  "广西": [
+   [
+    "https://www.gxzf.gov.cn/",
+    null,
+    "URLError"
+   ],
+   [
+    "http://www.gxzf.gov.cn/",
+    null,
+    "HTTPError"
+   ]
+  ],
+  "海南": [
+   [
+    "https://www.hainan.gov.cn/",
+    null,
+    "URLError"
+   ],
+   [
+    "http://www.hainan.gov.cn/",
+    null,
+    "HTTPError"
+   ]
+  ],
+  "重庆": [
+   [
+    "https://www.cq.gov.cn/",
+    null,
+    "URLError"
+   ],
+   [
+    "http://www.cq.gov.cn/",
+    null,
+    "HTTPError"
+   ]
+  ],
+  "四川": [
+   [
+    "https://www.sc.gov.cn/",
+    null,
+    "URLError"
+   ],
+   [
+    "http://www.sc.gov.cn/",
+    null,
+    "HTTPError"
+   ]
+  ],
+  "贵州": [
+   [
+    "https://www.guizhou.gov.cn/",
+    null,
+    "URLError"
+   ],
+   [
+    "http://www.guizhou.gov.cn/",
+    null,
+    "HTTPError"
+   ]
+  ],
+  "陕西": [
+   [
+    "https://www.shaanxi.gov.cn/",
+    null,
+    "URLError"
+   ],
+   [
+    "http://www.shaanxi.gov.cn/",
+    null,
+    "HTTPError"
+   ]
+  ],
+  "甘肃": [
+   [
+    "http://www.gansu.gov.cn/",
+    null,
+    "HTTPError"
+   ],
+   [
+    "https://www.gansu.gov.cn/",
+    null,
+    "URLError"
+   ]
+  ],
+  "宁夏": [
+   [
+    "https://www.nx.gov.cn/",
+    200,
+    "中国 - 宁夏"
+   ],
+   [
+    "http://www.nx.gov.cn/",
+    null,
+    "TimeoutError"
+   ]
+  ]
+ }
+}
