@@ -1,0 +1,2085 @@
+{
+ "晴天": {
+  "artist": "周杰伦",
+  "q": "晴天 周杰伦",
+  "cands": [
+   {
+    "id": 2668397359,
+    "name": "晴天 (原唱 周杰伦)",
+    "artists": [
+     "RyaVocal"
+    ],
+    "album": "晴天"
+   },
+   {
+    "id": 3440441479,
+    "name": "晴天",
+    "artists": [
+     "Jay"
+    ],
+    "album": "晴天"
+   },
+   {
+    "id": 3443412579,
+    "name": "晴天",
+    "artists": [
+     "舟子"
+    ],
+    "album": "晴天"
+   },
+   {
+    "id": 2653714443,
+    "name": "晴天 (女声版))",
+    "artists": [
+     "GYBeat"
+    ],
+    "album": "晴天 (女声版)"
+   },
+   {
+    "id": 1945894789,
+    "name": "晴天 (钢琴版) [原唱: 周杰伦]",
+    "artists": [
+     "纪钧瀚 (Bryan Chi)"
+    ],
+    "album": "钢琴放松轻听 流行轻音乐 华语经典"
+   },
+   {
+    "id": 3465688742,
+    "name": "晴天",
+    "artists": [
+     "Lucky小爱"
+    ],
+    "album": "晴天"
+   },
+   {
+    "id": 108914,
+    "name": "江南",
+    "artists": [
+     "林俊杰"
+    ],
+    "album": "第二天堂"
+   },
+   {
+    "id": 1412022124,
+    "name": "晴天",
+    "artists": [
+     "空匪"
+    ],
+    "album": "winter"
+   },
+   {
+    "id": 3405047412,
+    "name": "周杰伦“晴天”PopxTrap Beat",
+    "artists": [
+     "NYONTHEBEAT"
+    ],
+    "album": "周杰伦“晴天”PopxTrap Beat"
+   },
+   {
+    "id": 210049,
+    "name": "布拉格广场",
+    "artists": [
+     "蔡依林",
+     "周杰伦"
+    ],
+    "album": "看我72变"
+   }
+  ]
+ },
+ "平凡之路": {
+  "artist": "朴树",
+  "q": "平凡之路 朴树",
+  "cands": [
+   {
+    "id": 28815250,
+    "name": "平凡之路",
+    "artists": [
+     "朴树"
+    ],
+    "album": "猎户星座"
+   },
+   {
+    "id": 518904120,
+    "name": "平凡之路",
+    "artists": [
+     "朴树"
+    ],
+    "album": "猎户星座 (实体专辑版)"
+   },
+   {
+    "id": 500665346,
+    "name": "平凡之路 (Live)",
+    "artists": [
+     "朴树"
+    ],
+    "album": "乐人・Live：朴树“好好地II”巡回演唱会上海站(Live)"
+   },
+   {
+    "id": 553543175,
+    "name": "平凡之路 (Live版)",
+    "artists": [
+     "朴树"
+    ],
+    "album": "朴树 猎户星座·专场"
+   },
+   {
+    "id": 1299844911,
+    "name": "平凡之路 (Live)",
+    "artists": [
+     "朴树"
+    ],
+    "album": "2014恒大音乐节现场版"
+   },
+   {
+    "id": 2092595510,
+    "name": "平凡之路",
+    "artists": [
+     "陌尘"
+    ],
+    "album": "平凡之路"
+   },
+   {
+    "id": 28996922,
+    "name": "那些花儿",
+    "artists": [
+     "朴树"
+    ],
+    "album": "我去2000年"
+   },
+   {
+    "id": 139357,
+    "name": "生如夏花",
+    "artists": [
+     "朴树"
+    ],
+    "album": "生如夏花"
+   },
+   {
+    "id": 518896134,
+    "name": "猎户星座",
+    "artists": [
+     "朴树"
+    ],
+    "album": "猎户星座 (实体专辑版)"
+   },
+   {
+    "id": 1916213996,
+    "name": "平凡之路",
+    "artists": [
+     "韩寒",
+     "刘昊然",
+     "刘浩存",
+     "沈腾",
+     "乔杉",
+     "周奇",
+     "冯绍峰",
+     "张本煜",
+     "尤长靖",
+     "棱镜乐队",
+     "昨夜派对（L.N Party）",
+     "房东的猫"
+    ],
+    "album": "平凡之路"
+   }
+  ]
+ },
+ "月亮代表我的心": {
+  "artist": "邓丽君",
+  "q": "月亮代表我的心 邓丽君",
+  "cands": [
+   {
+    "id": 1847408145,
+    "name": "月亮代表我的心",
+    "artists": [
+     "邓丽君"
+    ],
+    "album": "90年代粵語情歌集"
+   },
+   {
+    "id": 228755,
+    "name": "月亮代表我的心",
+    "artists": [
+     "邓丽君"
+    ],
+    "album": "再见我的爱人2(1977)"
+   },
+   {
+    "id": 1858139295,
+    "name": "月亮代表我的心",
+    "artists": [
+     "邓丽君"
+    ],
+    "album": "邓丽君 纪念特别专辑 第一辑"
+   },
+   {
+    "id": 2149575856,
+    "name": "月亮代表我的心",
+    "artists": [
+     "邓丽君"
+    ],
+    "album": "宝丽金88极品音色系列 - 邓丽君演唱会"
+   },
+   {
+    "id": 1451214880,
+    "name": "月亮代表我的心 (Live)",
+    "artists": [
+     "邓丽君"
+    ],
+    "album": "邓丽君1982香港伊利沙伯体育馆演唱会"
+   },
+   {
+    "id": 487003844,
+    "name": "月亮代表我的心",
+    "artists": [
+     "邓丽君"
+    ],
+    "album": "邓丽君精选1"
+   },
+   {
+    "id": 1889549348,
+    "name": "月亮代表我的心",
+    "artists": [
+     "邓丽君"
+    ],
+    "album": "鄧麗君 永恆不朽 原聲經典 1"
+   },
+   {
+    "id": 2152145656,
+    "name": "月亮代表我的心 (Live in Hong Kong / 1982)",
+    "artists": [
+     "邓丽君"
+    ],
+    "album": "邓丽君演唱会安歌 (Live in Hong Kong / 1982)"
+   },
+   {
+    "id": 2149586685,
+    "name": "月亮代表我的心 (Live in Hong Kong / 1982)",
+    "artists": [
+     "邓丽君"
+    ],
+    "album": "君之千言萬語 - 演唱會4"
+   },
+   {
+    "id": 26608726,
+    "name": "月亮代表我的心",
+    "artists": [
+     "邓丽君"
+    ],
+    "album": "邓丽君15周年"
+   }
+  ]
+ },
+ "Imagine": {
+  "artist": "John Lennon",
+  "q": "Imagine John Lennon",
+  "cands": [
+   {
+    "id": 1476431,
+    "name": "Imagine",
+    "artists": [
+     "John Lennon"
+    ],
+    "album": "Shaved Fish"
+   },
+   {
+    "id": 18687683,
+    "name": "Imagine (Remastered 2010)",
+    "artists": [
+     "John Lennon"
+    ],
+    "album": "Imagine"
+   },
+   {
+    "id": 2003968950,
+    "name": "Imagine",
+    "artists": [
+     "John Lennon"
+    ],
+    "album": "Oh My Love"
+   },
+   {
+    "id": 1475416,
+    "name": "Imagine (take 1) (Session 1971)",
+    "artists": [
+     "John Lennon"
+    ],
+    "album": "John Lennon Anthology"
+   },
+   {
+    "id": 1475023,
+    "name": "Imagine",
+    "artists": [
+     "John Lennon"
+    ],
+    "album": "Working Class Hero: The Definitive Lennon"
+   },
+   {
+    "id": 1476279,
+    "name": "Imagine",
+    "artists": [
+     "John Lennon"
+    ],
+    "album": "The John Lennon Collection"
+   },
+   {
+    "id": 1315441977,
+    "name": "Imagine (Take 1)",
+    "artists": [
+     "John Lennon",
+     "The Plastic Ono Band"
+    ],
+    "album": "Imagine (The Ultimate Collection)"
+   },
+   {
+    "id": 1475186,
+    "name": "Imagine",
+    "artists": [
+     "John Lennon"
+    ],
+    "album": "Peace, Love & Truth"
+   },
+   {
+    "id": 4414343,
+    "name": "Imagine",
+    "artists": [
+     "John Lennon"
+    ],
+    "album": "A Symphony Of British Music: Music For The Closing Ceremony Of The London 2012 Olympic Games"
+   },
+   {
+    "id": 22622006,
+    "name": "Imagine (Karaoke Version)",
+    "artists": [
+     "John Lennon"
+    ],
+    "album": "Imagine (Karaoke Version)"
+   }
+  ]
+ },
+ "Hotel California": {
+  "artist": "Eagles",
+  "q": "Hotel California Eagles",
+  "cands": [
+   {
+    "id": 26289183,
+    "name": "Hotel California (2013 Remaster)",
+    "artists": [
+     "Eagles"
+    ],
+    "album": "The Studio Albums 1972-1979 (2013 Remaster)"
+   },
+   {
+    "id": 4049399,
+    "name": "Hotel California (Live on MTV, 1994)",
+    "artists": [
+     "Eagles"
+    ],
+    "album": "Hell Freezes Over"
+   },
+   {
+    "id": 17678512,
+    "name": "Hotel California (2013 Remaster)",
+    "artists": [
+     "Eagles"
+    ],
+    "album": "Hotel California (2013 Remaster)"
+   },
+   {
+    "id": 1302701468,
+    "name": "Hotel California",
+    "artists": [
+     "Eagles"
+    ],
+    "album": "Unplugged 1994 - The Second Night"
+   },
+   {
+    "id": 2698479305,
+    "name": "Hotel California (Live, 1994)",
+    "artists": [
+     "Eagles"
+    ],
+    "album": "5ive of a Kind - Hotel California (Live)"
+   },
+   {
+    "id": 1963423447,
+    "name": "Hotel California (live)",
+    "artists": [
+     "Eagles"
+    ],
+    "album": "Unplugged 1994 (live)"
+   },
+   {
+    "id": 1318509823,
+    "name": "Hotel California (1999 Remaster)",
+    "artists": [
+     "Eagles"
+    ],
+    "album": "Selected Works 1972-1999"
+   },
+   {
+    "id": 2698477673,
+    "name": "Hotel California (Live, 1976)",
+    "artists": [
+     "Eagles"
+    ],
+    "album": "5ive of a Kind - Hotel California (Live)"
+   },
+   {
+    "id": 531954630,
+    "name": "Hotel California",
+    "artists": [
+     "Eagles"
+    ],
+    "album": "The Summit, Houston, 1976 (Hd Remastered Edition)"
+   },
+   {
+    "id": 17678576,
+    "name": "Hotel California (Live) [1999 Remaster]",
+    "artists": [
+     "Eagles"
+    ],
+    "album": "Eagles Live"
+   }
+  ]
+ },
+ "千千阙歌": {
+  "artist": "陈慧娴",
+  "q": "千千阙歌 陈慧娴",
+  "cands": [
+   {
+    "id": 212233,
+    "name": "千千阙歌",
+    "artists": [
+     "陈慧娴"
+    ],
+    "album": "千千阙歌"
+   },
+   {
+    "id": 1987781815,
+    "name": "千千阙歌 (Live)",
+    "artists": [
+     "陈慧娴",
+     "孟慧圆"
+    ],
+    "album": "中国梦之声·我们的歌第四季 第2期"
+   },
+   {
+    "id": 1987781818,
+    "name": "千千阙歌 (Live|伴奏)",
+    "artists": [
+     "陈慧娴",
+     "孟慧圆"
+    ],
+    "album": "中国梦之声·我们的歌第四季 第2期"
+   },
+   {
+    "id": 211083,
+    "name": "千千阕歌",
+    "artists": [
+     "陈慧娴"
+    ],
+    "album": "活出生命II演唱会"
+   },
+   {
+    "id": 212645,
+    "name": "千千阕歌",
+    "artists": [
+     "陈慧娴"
+    ],
+    "album": "永远是你的朋友"
+   },
+   {
+    "id": 2730189927,
+    "name": "千千阙歌 (阿福Remix版)",
+    "artists": [
+     "陈慧娴"
+    ],
+    "album": "陈慧娴 - 千千阕歌 (阿福 Remix)"
+   },
+   {
+    "id": 2656292424,
+    "name": "千千阕歌+夕阳之歌 (live)",
+    "artists": [
+     "陈慧娴"
+    ],
+    "album": "声生不息·大湾区季 第1期"
+   },
+   {
+    "id": 2063758199,
+    "name": "飘雪",
+    "artists": [
+     "陈慧娴"
+    ],
+    "album": "宝丽金88极品音色系列 - 陈慧娴"
+   },
+   {
+    "id": 34341388,
+    "name": "千千阙歌 (Live)",
+    "artists": [
+     "张国荣"
+    ],
+    "album": "ELEMENTS -现场歌曲"
+   },
+   {
+    "id": 211015,
+    "name": "月半小夜曲",
+    "artists": [
+     "陈慧娴"
+    ],
+    "album": "活出生命II演唱会"
+   }
+  ]
+ },
+ "致爱丽丝": {
+  "artist": "贝多芬",
+  "q": "致爱丽丝 贝多芬",
+  "cands": [
+   {
+    "id": 2102112635,
+    "name": "致爱丽丝（无损钢琴经典完整版）贝多芬",
+    "artists": [
+     "古典留声机"
+    ],
+    "album": "夜曲 摇篮曲 古典音乐 百年古典钢琴曲 世界古典名曲 钢琴曲精选集 肖邦 贝多芬 巴赫 柴可夫斯基"
+   },
+   {
+    "id": 492857516,
+    "name": "致爱丽丝（Cover 贝多芬）",
+    "artists": [
+     "Ed Tom"
+    ],
+    "album": "那片湖"
+   },
+   {
+    "id": 1400390225,
+    "name": "베토벤::Für Elise, Bagatelle in A Minor, WoO 59",
+    "artists": [
+     "郎朗"
+    ],
+    "album": "Beethoven - The Very Best Of"
+   },
+   {
+    "id": 2704177058,
+    "name": "致爱丽丝 贝多芬",
+    "artists": [
+     "安静轻音"
+    ],
+    "album": "温柔如水的古典音乐钢琴曲"
+   },
+   {
+    "id": 2747208725,
+    "name": "致爱丽丝 贝多芬 (无损钢琴经典完整版)",
+    "artists": [
+     "古典时光"
+    ],
+    "album": "古典音乐 百年古典钢琴曲 世界古典名曲 肖邦 贝多芬 巴赫 柴可夫斯基"
+   },
+   {
+    "id": 2755092790,
+    "name": "致爱丽丝 贝多芬",
+    "artists": [
+     "兰秋月"
+    ],
+    "album": "贝多芬钢琴曲 致爱丽丝 土耳其进行曲"
+   },
+   {
+    "id": 1822516523,
+    "name": "致爱丽丝（贝多芬）",
+    "artists": [
+     "离羽墨"
+    ],
+    "album": "贝多芬经典钢琴曲集"
+   },
+   {
+    "id": 2658252658,
+    "name": "致爱丽丝 贝多芬",
+    "artists": [
+     "雪娟"
+    ],
+    "album": "世界名曲一百首 贝多芬 莫扎特 肖邦 柴可夫斯基"
+   },
+   {
+    "id": 3473268472,
+    "name": "致爱丽丝 贝多芬 (钢琴曲纯音乐)",
+    "artists": [
+     "古典印象"
+    ],
+    "album": "钢琴曲世界名曲100首 世界名曲 钢琴曲精选集 百年古典钢琴曲 贝多芬 莫扎特 肖邦 德彪西 柴可夫斯基"
+   },
+   {
+    "id": 2725914297,
+    "name": "致爱丽丝 贝多芬",
+    "artists": [
+     "沐烟清"
+    ],
+    "album": "贝多芬经典钢琴曲集"
+   }
+  ]
+ },
+ "月光奏鸣曲": {
+  "artist": "贝多芬",
+  "q": "月光奏鸣曲 贝多芬",
+  "cands": [
+   {
+    "id": 5276808,
+    "name": "月光奏鸣曲",
+    "artists": [
+     "Ludwig van Beethoven"
+    ],
+    "album": "史上最优美钢琴小品精华"
+   },
+   {
+    "id": 481853658,
+    "name": "月光奏鸣曲 (贝多芬)",
+    "artists": [
+     "群星"
+    ],
+    "album": "快乐宝宝古典乐 (大自然摇篮曲)"
+   },
+   {
+    "id": 25842621,
+    "name": "Sonata No. 14 in C-Sharp Minor, Op. 27 No. 2 \"Moonlight\": I. Adagio sostenuto",
+    "artists": [
+     "Arthur Rubinstein"
+    ],
+    "album": "Beethoven: Sonatas (Moonlight; Les Adieux; Pathetique; Appassionata)"
+   },
+   {
+    "id": 2098511770,
+    "name": "月光奏鸣曲 贝多芬 (钢琴)",
+    "artists": [
+     "微笑旋律音乐"
+    ],
+    "album": "慢板古典钢琴名曲 舒心古典音乐"
+   },
+   {
+    "id": 25842623,
+    "name": "Sonata No. 8 in C Minor, Op. 13, \"Pathétique\": III. Rondo: Allegro",
+    "artists": [
+     "Arthur Rubinstein"
+    ],
+    "album": "Beethoven: Sonatas (Moonlight; Les Adieux; Pathetique; Appassionata)"
+   },
+   {
+    "id": 25842619,
+    "name": "Sonata No. 8 in C Minor, Op. 13, \"Pathétique\": II. Adagio cantabile",
+    "artists": [
+     "Arthur Rubinstein"
+    ],
+    "album": "Beethoven: Sonatas (Moonlight; Les Adieux; Pathetique; Appassionata)"
+   },
+   {
+    "id": 25842626,
+    "name": "Sonata No. 8 in C Minor, Op. 13, \"Pathétique\": I. Grave - Allegro di molto e con brio",
+    "artists": [
+     "Arthur Rubinstein"
+    ],
+    "album": "Beethoven: Sonatas (Moonlight; Les Adieux; Pathetique; Appassionata)"
+   },
+   {
+    "id": 25842622,
+    "name": "Sonata No. 14 in C-Sharp Minor, Op. 27 No. 2 \"Moonlight\": II. Allegretto",
+    "artists": [
+     "Arthur Rubinstein"
+    ],
+    "album": "Beethoven: Sonatas (Moonlight; Les Adieux; Pathetique; Appassionata)"
+   },
+   {
+    "id": 25842630,
+    "name": "Sonata No. 26 in E-Flat, Op. 81a \"Les Adieux\": I. Adagio - Allegro",
+    "artists": [
+     "Arthur Rubinstein"
+    ],
+    "album": "Beethoven: Sonatas (Moonlight; Les Adieux; Pathetique; Appassionata)"
+   },
+   {
+    "id": 1471645027,
+    "name": "Sonata No. 14 in C Sharp Minor Moonlight, Op. 27 No. 2 - I. Adagio sostenuto (8D - Headphones mandatory for the best experience)",
+    "artists": [
+     "Ludwig van Beethoven"
+    ],
+    "album": "Sonata No. 14 in C Sharp Minor Moonlight, Op. 27 No. 2 - Ludwig van Beethoven (3D Sound - Headphones mandatory for the best experience)"
+   }
+  ]
+ },
+ "卡农": {
+  "artist": "帕赫贝尔",
+  "q": "卡农 帕赫贝尔",
+  "cands": [
+   {
+    "id": 560780790,
+    "name": "Canon in D",
+    "artists": [
+     "Johann Pachelbel",
+     "Chris Snelling"
+    ],
+    "album": "Canon in D"
+   },
+   {
+    "id": 1953308043,
+    "name": "卡农 · 帕赫贝尔",
+    "artists": [
+     "朱妮托尼"
+    ],
+    "album": "50首哄睡儿歌 | 古典音乐摇篮曲"
+   },
+   {
+    "id": 37720645,
+    "name": "Canon in D (Violin, Cello & Harp)",
+    "artists": [
+     "Johann Pachelbel"
+    ],
+    "album": "最新热歌慢摇113"
+   },
+   {
+    "id": 26822457,
+    "name": "Canon in D major",
+    "artists": [
+     "Johann Pachelbel"
+    ],
+    "album": "Yuletide Classics: World's Favorite Christmas Carols"
+   },
+   {
+    "id": 27812401,
+    "name": "Pachelbel : Cannon In D Major",
+    "artists": [
+     "Johann Pachelbel"
+    ],
+    "album": "클래식 OST"
+   },
+   {
+    "id": 1998358271,
+    "name": "帕赫贝尔: 卡农 (大提琴版)",
+    "artists": [
+     "贵族音乐古典"
+    ],
+    "album": "大提琴代表作品 钢琴午茶 专注力读书音乐"
+   },
+   {
+    "id": 26731532,
+    "name": "Canon",
+    "artists": [
+     "Johann Pachelbel"
+    ],
+    "album": "100% Classics - The Cream Of The Classics"
+   },
+   {
+    "id": 5215240,
+    "name": "Canon in D Major",
+    "artists": [
+     "Johann Pachelbel"
+    ],
+    "album": "Classical Guitar Masters: Six-String Serenade"
+   },
+   {
+    "id": 478507889,
+    "name": "卡农（经典钢琴版）",
+    "artists": [
+     "dylanf"
+    ],
+    "album": "卡农Canon in D"
+   },
+   {
+    "id": 475218187,
+    "name": "卡农（钢琴小提琴版）",
+    "artists": [
+     "dylanf"
+    ],
+    "album": "卡农Canon in D"
+   }
+  ]
+ },
+ "水边的阿狄丽娜": {
+  "artist": "理查德克莱德曼",
+  "q": "水边的阿狄丽娜 理查德克莱德曼",
+  "cands": [
+   {
+    "id": 5036284,
+    "name": "Ballade Pour Adeline",
+    "artists": [
+     "Richard Clayderman"
+    ],
+    "album": "Ballade Pour Adeline"
+   },
+   {
+    "id": 2079023400,
+    "name": "水边的阿狄丽娜（Ballade pour Adeline）",
+    "artists": [
+     "假面钢琴师Dr.Lemon"
+    ],
+    "album": "理查德克莱德曼作品纯钢琴版(Richard Clayderman)"
+   },
+   {
+    "id": 2660967338,
+    "name": "Ballade pour Adeline 水边的阿狄丽娜 2023 Jackie 致敬理查德克莱德曼",
+    "artists": [
+     "Jackie"
+    ],
+    "album": "Piano & Band II"
+   },
+   {
+    "id": 1994291201,
+    "name": "改编 理查德克莱德曼《水边的阿狄丽娜》",
+    "artists": [
+     "天津卫的钢蛋"
+    ],
+    "album": "天津卫的钢蛋的指弹"
+   },
+   {
+    "id": 1479346188,
+    "name": "水边的阿狄丽娜（翻自 理查德.克莱德曼）",
+    "artists": [
+     "nengcd"
+    ],
+    "album": "水边的阿狄丽娜"
+   }
+  ]
+ },
+ "爱的纪念": {
+  "artist": "理查德克莱德曼",
+  "q": "爱的纪念 理查德克莱德曼",
+  "cands": [
+   {
+    "id": 34341351,
+    "name": "爱的纪念",
+    "artists": [
+     "Richard Clayderman"
+    ],
+    "album": "Richard Clayderman"
+   },
+   {
+    "id": 1478951413,
+    "name": "爱的纪念（童年的回忆）（翻自 理查德.克莱德曼）",
+    "artists": [
+     "nengcd"
+    ],
+    "album": "爱的纪念"
+   },
+   {
+    "id": 2163986685,
+    "name": "自学钢琴：理查德克莱德曼《爱的纪念》",
+    "artists": [
+     "泽西城克里斯"
+    ],
+    "album": ""
+   }
+  ]
+ },
+ "琵琶语": {
+  "artist": "林海",
+  "q": "琵琶语 林海",
+  "cands": [
+   {
+    "id": 30431472,
+    "name": "琵琶语",
+    "artists": [
+     "林海"
+    ],
+    "album": "林海影视音乐精选集三"
+   },
+   {
+    "id": 27698844,
+    "name": "琵琶语",
+    "artists": [
+     "林海"
+    ],
+    "album": "琵琶相"
+   },
+   {
+    "id": 2037938169,
+    "name": "琵琶语 （纯音乐）",
+    "artists": [
+     "天易"
+    ],
+    "album": "《轻音乐》"
+   },
+   {
+    "id": 1930479881,
+    "name": "琵琶语",
+    "artists": [
+     "香香音乐"
+    ],
+    "album": "纯音乐"
+   },
+   {
+    "id": 410715534,
+    "name": "琵琶语",
+    "artists": [
+     "黄顺"
+    ],
+    "album": "致敬林海"
+   },
+   {
+    "id": 1849131767,
+    "name": "琵琶语（古筝）",
+    "artists": [
+     "王小赛"
+    ],
+    "album": "宫商角徵羽"
+   },
+   {
+    "id": 2623186956,
+    "name": "什么齐天大圣（没听说过）",
+    "artists": [
+     "林海zzz"
+    ],
+    "album": "心事说给哑巴听"
+   },
+   {
+    "id": 1851992006,
+    "name": "清庭",
+    "artists": [
+     "林海"
+    ],
+    "album": "花亦山心之月 游戏原声带"
+   },
+   {
+    "id": 3471801291,
+    "name": "琵琶语",
+    "artists": [
+     "VOLT"
+    ],
+    "album": "琵琶语（Trap）"
+   },
+   {
+    "id": 1948855410,
+    "name": "纯古筝翻奏｜林海《琵琶语》",
+    "artists": [
+     "十三玥"
+    ],
+    "album": "纯古筝｜舒缓、古风、静谧、唯美、流行、古风"
+   }
+  ]
+ },
+ "第五交响曲 命运": {
+  "artist": "贝多芬",
+  "q": "命运交响曲 贝多芬",
+  "cands": [
+   {
+    "id": 1400389599,
+    "name": "Symphony No. 5 in C Minor, Op. 67:I. Allegro con brio",
+    "artists": [
+     "Wiener Philharmoniker",
+     "Carlos Kleiber"
+    ],
+    "album": "Beethoven - The Very Best Of"
+   },
+   {
+    "id": 1927617802,
+    "name": "贝多芬命运交响曲（第五交响曲）",
+    "artists": [
+     "Wendy Anderson"
+    ],
+    "album": "贝多芬钢琴曲"
+   },
+   {
+    "id": 1380655803,
+    "name": "命运交响曲（翻自 贝多芬）",
+    "artists": [
+     "兰神"
+    ],
+    "album": "黑暗中的勇士"
+   },
+   {
+    "id": 1940017982,
+    "name": "贝多芬第五交响曲《命运交响曲》- I. Allegro con brio",
+    "artists": [
+     "天之籁音乐"
+    ],
+    "album": "音乐大典-贝多芬第四、第五交响曲《命运交响曲》"
+   },
+   {
+    "id": 1469857761,
+    "name": "命運交響曲 貝多芬",
+    "artists": [
+     "王鈴"
+    ],
+    "album": "妈咪宝宝八音盒 第三辑 (轻轻的音乐旋律 温柔地安抚宝宝甜甜入睡)"
+   },
+   {
+    "id": 1400390230,
+    "name": "Symphony No. 5 in C Minor, Op. 67:II. Andante con moto",
+    "artists": [
+     "Wiener Philharmoniker",
+     "Carlos Kleiber"
+    ],
+    "album": "Beethoven - The Very Best Of"
+   },
+   {
+    "id": 555248274,
+    "name": "Sinfonie No. 5 in C-Moll, Op. 67 „Schicksalssinfonie“: Allegro con brio",
+    "artists": [
+     "Ludwig van Beethoven",
+     "Das grosse Salon-Orchester Wien",
+     "Hubert Alvin Grösser"
+    ],
+    "album": "Beethoven: Die 9 Sinfonien"
+   },
+   {
+    "id": 3451908725,
+    "name": "贝多芬病毒+命运交响曲（震撼混合）",
+    "artists": [
+     "大有"
+    ],
+    "album": "优雅永不过时"
+   },
+   {
+    "id": 1417740913,
+    "name": "命运交响曲（修改版）",
+    "artists": [
+     "兰神"
+    ],
+    "album": "黑暗中的勇士"
+   },
+   {
+    "id": 1869953680,
+    "name": "贝多芬 命运交响曲",
+    "artists": [
+     "艾米希古典美學",
+     "艾米希童趣樂園"
+    ],
+    "album": "亲子古典音乐：陪同、教学、同享"
+   }
+  ]
+ },
+ "第九交响曲 合唱": {
+  "artist": "贝多芬",
+  "q": "第九交响曲 贝多芬",
+  "cands": [
+   {
+    "id": 1901862214,
+    "name": "贝多芬 欢乐颂（第九交响曲钢琴版）",
+    "artists": [
+     "Wendy Anderson"
+    ],
+    "album": "贝多芬钢琴曲"
+   },
+   {
+    "id": 419646114,
+    "name": "贝多芬：第九交响曲 - 第四乐章",
+    "artists": [
+     "中国交响乐团"
+    ],
+    "album": "贝多芬：第九交响曲"
+   },
+   {
+    "id": 1683152,
+    "name": "Symphony No.9 In D Minor Op.125 - \"Choral\":1. Allegro ma non troppo un poco maestoso (Live At Staatsoper, Vienna / 1979)",
+    "artists": [
+     "Wiener Philharmoniker",
+     "Leonard Bernstein"
+    ],
+    "album": "Beethoven: The 9 Symphonies"
+   },
+   {
+    "id": 2747209488,
+    "name": "欢乐颂 贝多芬 (第九交响曲钢琴版)",
+    "artists": [
+     "古典时光"
+    ],
+    "album": "古典音乐 百年古典钢琴曲 世界古典名曲 肖邦 贝多芬 巴赫 柴可夫斯基"
+   },
+   {
+    "id": 1400390229,
+    "name": "Symphony No. 9 in D Minor, Op. 125 \"Choral\":IV. Finale. Presto",
+    "artists": [
+     "Gwyneth Jones",
+     "Tatiana Troyanos",
+     "Jess Thomas",
+     "Karl Ridderbusch",
+     "Wiener Philharmoniker",
+     "Karl Böhm",
+     "Chor der Wiener Staatsoper"
+    ],
+    "album": "Beethoven - The Very Best Of"
+   },
+   {
+    "id": 1369773934,
+    "name": "CPO：贝多芬主题变奏及赋格——向贝多芬致敬",
+    "artists": [
+     "中国爱乐乐团"
+    ],
+    "album": "HD-HALL2018-2019中国爱乐乐团-贝多芬 第九交响曲"
+   },
+   {
+    "id": 1481082965,
+    "name": "Symphony No. 9 in D Minor, Op. 125 \"Choral\":IV. Finale. Presto",
+    "artists": [
+     "Gwyneth Jones",
+     "Tatiana Troyanos",
+     "Jess Thomas",
+     "Karl Ridderbusch",
+     "Wiener Philharmoniker",
+     "Karl Böhm",
+     "Chor der Wiener Staatsoper"
+    ],
+    "album": "The Power of Beethoven – featuring David Garrett"
+   },
+   {
+    "id": 2031097660,
+    "name": "贝多芬 第九交响曲 欢乐颂, Op. 125:第四乐章",
+    "artists": [
+     "秋琴紫若"
+    ],
+    "album": "世界名曲100首 百年古典钢琴曲 古典音乐纯音乐"
+   },
+   {
+    "id": 3471904807,
+    "name": "Ode to Joy (Arr. Peter Schindler for Piano from Symphony No. 9)",
+    "artists": [
+     "郎朗",
+     "Ludwig van Beethoven"
+    ],
+    "album": "Beethoven: Ode to Joy (Arr. Peter Schindler for Piano from Symphony No. 9)"
+   },
+   {
+    "id": 419485695,
+    "name": "贝多芬：第九交响曲",
+    "artists": [
+     "中国交响乐团"
+    ],
+    "album": "中央乐团1956-1996历史性录音"
+   }
+  ]
+ },
+ "蓝色多瑙河": {
+  "artist": "施特劳斯",
+  "q": "蓝色多瑙河 施特劳斯",
+  "cands": [
+   {
+    "id": 5276811,
+    "name": "蓝色多瑙河",
+    "artists": [
+     "Johann Strauss II"
+    ],
+    "album": "史上最优美钢琴小品精华"
+   },
+   {
+    "id": 28908585,
+    "name": "An der schönen, blauen Donau - Walzer, Op. 314",
+    "artists": [
+     "Wiener Philharmoniker"
+    ],
+    "album": "100 Best Wiener Philharmoniker"
+   },
+   {
+    "id": 2102112637,
+    "name": "蓝色多瑙河（无损钢琴经典版）约翰施特劳斯",
+    "artists": [
+     "古典留声机"
+    ],
+    "album": "夜曲 摇篮曲 古典音乐 百年古典钢琴曲 世界古典名曲 钢琴曲精选集 肖邦 贝多芬 巴赫 柴可夫斯基"
+   },
+   {
+    "id": 1953308044,
+    "name": "蓝色多瑙河 · 约翰·施特劳斯",
+    "artists": [
+     "朱妮托尼"
+    ],
+    "album": "50首哄睡儿歌 | 古典音乐摇篮曲"
+   },
+   {
+    "id": 2658252001,
+    "name": "蓝色多瑙河 小约翰·施特劳斯",
+    "artists": [
+     "雪娟"
+    ],
+    "album": "世界名曲一百首 贝多芬 莫扎特 肖邦 柴可夫斯基"
+   },
+   {
+    "id": 2695618934,
+    "name": "蓝色多瑙河 (小约翰·施特劳斯钢琴纯音乐)",
+    "artists": [
+     "荣宛真"
+    ],
+    "album": "世界上最好听的古典音乐钢琴曲 卡农 温柔如水的古典音乐"
+   },
+   {
+    "id": 1824167649,
+    "name": "蓝色多瑙河：施特劳斯（音乐盒版）",
+    "artists": [
+     "Baby Cradle Music Box Delux"
+    ],
+    "album": "古典音乐盒 婴儿睡眠音乐： 贝多芬，勃拉姆斯，格里格，弗兰克, 马塞内，莫扎特，帕切尔贝尔，萨蒂，舒曼，施特劳斯，柴可夫斯基"
+   },
+   {
+    "id": 3311899367,
+    "name": "蓝色多瑙河 小约翰·施特劳斯",
+    "artists": [
+     "兰秋月"
+    ],
+    "album": "约翰·施特劳斯钢琴曲集 古典音乐圆舞曲"
+   },
+   {
+    "id": 2747209499,
+    "name": "蓝色多瑙河 约翰·施特劳斯 (无损钢琴经典版)",
+    "artists": [
+     "古典时光"
+    ],
+    "album": "古典音乐 百年古典钢琴曲 世界古典名曲 肖邦 贝多芬 巴赫 柴可夫斯基"
+   },
+   {
+    "id": 2725914593,
+    "name": "蓝色多瑙河 小约翰·施特劳斯",
+    "artists": [
+     "唐云歌"
+    ],
+    "album": "世界古典名曲合集"
+   }
+  ]
+ },
+ "卡门序曲": {
+  "artist": "比才",
+  "q": "卡门序曲 比才",
+  "cands": [
+   {
+    "id": 2658251999,
+    "name": "卡门序曲 乔治·比才",
+    "artists": [
+     "雪娟"
+    ],
+    "album": "世界名曲一百首 贝多芬 莫扎特 肖邦 柴可夫斯基"
+   },
+   {
+    "id": 552384254,
+    "name": "Prelude from Carmen: Prelude from Carmen",
+    "artists": [
+     "Georges Bizet",
+     "Pierre Carbidier",
+     "French National Radio Orchestra"
+    ],
+    "album": "The World of Classics Fourth Movement"
+   },
+   {
+    "id": 2033186548,
+    "name": "卡门序曲",
+    "artists": [
+     "欧翠峰"
+    ],
+    "album": "中国第一小号"
+   },
+   {
+    "id": 465515938,
+    "name": "Carmen:Prelude",
+    "artists": [
+     "Graciela Alperyn",
+     "Giorgio Lamberti",
+     "Ann Liebeck",
+     "Doina Palade",
+     "Danilo Rigosa",
+     "Dalia Schaechter",
+     "Alan Titus",
+     "Slovak Philharmonic Chorus",
+     "Slovak Radio Symphony Orchestra",
+     "Alexander Rahbari"
+    ],
+    "album": "BIZET: Carmen"
+   },
+   {
+    "id": 138925,
+    "name": "卡门序曲",
+    "artists": [
+     "欧翠峰"
+    ],
+    "album": "永恒的号角"
+   },
+   {
+    "id": 1947973544,
+    "name": "卡门序曲",
+    "artists": [
+     "中央乐团"
+    ],
+    "album": "交响乐精选辑"
+   },
+   {
+    "id": 1350322010,
+    "name": "卡门序曲",
+    "artists": [
+     "古典天团"
+    ],
+    "album": "古典音乐合集（2）"
+   },
+   {
+    "id": 539047617,
+    "name": "Carmen-Ouverture: 1875",
+    "artists": [
+     "Georges Bizet.",
+     "José Teran"
+    ],
+    "album": "Clásico"
+   },
+   {
+    "id": 1402845597,
+    "name": "Ouverture in A Minor:No. 3, Allegro vivace",
+    "artists": [
+     "Philharmonie de Lublin",
+     "Didier Talpain"
+    ],
+    "album": "Bizet: Le Docteur Miracle (Opéra en un acte)"
+   },
+   {
+    "id": 1402843594,
+    "name": "Ouverture in A Minor:No. 1, Andante ma non troppo",
+    "artists": [
+     "Philharmonie de Lublin",
+     "Didier Talpain"
+    ],
+    "album": "Bizet: Le Docteur Miracle (Opéra en un acte)"
+   }
+  ]
+ },
+ "自新大陆交响曲": {
+  "artist": "德沃夏克",
+  "q": "自新大陆交响曲 德沃夏克",
+  "cands": [
+   {
+    "id": 33638486,
+    "name": "Symphony No.9 in E minor, Op.95 \"From the New World\": IV.Allegro con fuoco",
+    "artists": [
+     "Herbert von Karajan",
+     "Berliner Philharmoniker"
+    ],
+    "album": "Karajan - Complete Recordings on Deutsche Grammophon (Vol. 2.5 1959-1965)"
+   },
+   {
+    "id": 1931620,
+    "name": "Symphony No.9 in E minor, Op.95 \"From the New World\":4. Allegro con fuoco",
+    "artists": [
+     "Rafael Kubelík",
+     "Berliner Philharmoniker"
+    ],
+    "album": "Dvorák: Symphonies Nos. 8 & 9"
+   },
+   {
+    "id": 33638485,
+    "name": "Symphony No.9 in E minor, Op.95 \"From the New World\": III.Scherzo (Molto vivace)",
+    "artists": [
+     "Herbert von Karajan",
+     "Berliner Philharmoniker"
+    ],
+    "album": "Karajan - Complete Recordings on Deutsche Grammophon (Vol. 2.5 1959-1965)"
+   },
+   {
+    "id": 2028342296,
+    "name": "德沃夏克：E小调第九交响曲\"自新大陆\"：第四乐章 · 如火如荼的快板（Dvořák: Symphony No. 9 in E Minor \"From the New World\" IV. Allegro con fuoco）",
+    "artists": [
+     "中国国家大剧院管弦乐团",
+     "吕嘉"
+    ],
+    "album": "十载嘉音之六：德沃夏克（Ten Years Of Music Journey 06: Dvořák）"
+   },
+   {
+    "id": 2028342295,
+    "name": "德沃夏克：E小调第九交响曲\"自新大陆\"：第二乐章 · 广板（Dvořák: Symphony No. 9 in E Minor \"From the New World\" II. Largo）",
+    "artists": [
+     "中国国家大剧院管弦乐团",
+     "吕嘉"
+    ],
+    "album": "十载嘉音之六：德沃夏克（Ten Years Of Music Journey 06: Dvořák）"
+   },
+   {
+    "id": 3316536799,
+    "name": "德沃夏克--自新大陆交响曲第二乐章“念故乡”",
+    "artists": [
+     "拿弓子的波塞东"
+    ],
+    "album": "波塞东的音乐时间 | 古典篇"
+   },
+   {
+    "id": 2621129611,
+    "name": "第九交响曲\"自新大陆\"第二乐章",
+    "artists": [
+     "华艺轻乐团"
+    ],
+    "album": "古典音乐系列 民族音乐家 德沃夏克"
+   },
+   {
+    "id": 32432057,
+    "name": "自新大陆",
+    "artists": [
+     "Pure Morning"
+    ],
+    "album": "节奏大师"
+   },
+   {
+    "id": 2033187884,
+    "name": "自新大陆",
+    "artists": [
+     "欧翠峰"
+    ],
+    "album": "中国第一小号"
+   },
+   {
+    "id": 560312812,
+    "name": "Quartet in D Minor, Op. 76, No. 2 \"Fifths\": II. Andante o più tosto allegretto",
+    "artists": [
+     "Fine Arts Quartet",
+     "Franz Joseph Haydn"
+    ],
+    "album": "Classical Music for Study"
+   }
+  ]
+ },
+ "1812序曲": {
+  "artist": "柴可夫斯基",
+  "q": "1812序曲 柴可夫斯基",
+  "cands": [
+   {
+    "id": 26090129,
+    "name": "《1812序曲》OP.49",
+    "artists": [
+     "Pyotr Ilyich Tchaikovsky"
+    ],
+    "album": "金色大厅中的柴可夫斯基"
+   },
+   {
+    "id": 4873376,
+    "name": "柴可夫斯基1812序曲",
+    "artists": [
+     "群星"
+    ],
+    "album": "星专辑之Only Chow"
+   },
+   {
+    "id": 1498508110,
+    "name": "1812序曲",
+    "artists": [
+     "土星皇家交响乐团"
+    ],
+    "album": "Op.49 柴可夫斯基：1812序曲"
+   },
+   {
+    "id": 25813882,
+    "name": "“1812”序曲 15",
+    "artists": [
+     "Oregon Symphony",
+     "James DePriest"
+    ],
+    "album": "Tchaikovsky Overture 1812"
+   },
+   {
+    "id": 1469860257,
+    "name": "1812 序曲 柴可夫斯基",
+    "artists": [
+     "葉文"
+    ],
+    "album": "妈咪宝宝八音盒 第十辑 (轻轻的音乐旋律 温柔地安抚宝宝甜甜入睡)"
+   },
+   {
+    "id": 566829522,
+    "name": "1812, Op. 49: Overture",
+    "artists": [
+     "Philharmonia Cassovia",
+     "Pyotr Ilyich Tchaikovsky",
+     "Johannes Wildner"
+    ],
+    "album": "Tchaikovsky: The Best Classical Works, Vol. II"
+   },
+   {
+    "id": 26090132,
+    "name": "花之圆舞曲 第二幕第三场第13首",
+    "artists": [
+     "Pyotr Ilyich Tchaikovsky"
+    ],
+    "album": "金色大厅中的柴可夫斯基"
+   },
+   {
+    "id": 1806779079,
+    "name": "胡桃夹子",
+    "artists": [
+     "Pyotr Ilyich Tchaikovsky"
+    ],
+    "album": ""
+   },
+   {
+    "id": 26090130,
+    "name": "《斯拉夫进行曲》OP.31",
+    "artists": [
+     "Pyotr Ilyich Tchaikovsky"
+    ],
+    "album": "金色大厅中的柴可夫斯基"
+   },
+   {
+    "id": 1806779111,
+    "name": "那不勒斯舞曲",
+    "artists": [
+     "Pyotr Ilyich Tchaikovsky"
+    ],
+    "album": ""
+   }
+  ]
+ },
+ "星球大战主题曲": {
+  "artist": "约翰威廉姆斯",
+  "q": "星球大战主题曲 Star Wars",
+  "cands": [
+   {
+    "id": 399340478,
+    "name": "原动力",
+    "artists": [
+     "鹿晗"
+    ],
+    "album": "原动力 (星战版)"
+   },
+   {
+    "id": 18671655,
+    "name": "Cantina Band",
+    "artists": [
+     "John Williams",
+     "London Symphony Orchestra"
+    ],
+    "album": "Star Wars Episode IV: A New Hope (Original Motion Picture Soundtrack)"
+   },
+   {
+    "id": 411236759,
+    "name": "原动力 (Original Mix)",
+    "artists": [
+     "鹿晗"
+    ],
+    "album": "Reloaded +"
+   },
+   {
+    "id": 1489019,
+    "name": "Cantina Band",
+    "artists": [
+     "John Williams"
+    ],
+    "album": "Star Wars: A New Hope (RCA Special Edition)"
+   },
+   {
+    "id": 1403150408,
+    "name": "The Mandalorian (From \"The Mandalorian: Chapter 1\"/Score)",
+    "artists": [
+     "Ludwig Göransson"
+    ],
+    "album": "The Mandalorian: Chapter 1 (Original Score)"
+   },
+   {
+    "id": 1410455847,
+    "name": "Finale (From \"Star Wars: The Rise of Skywalker\"/Score)",
+    "artists": [
+     "John Williams"
+    ],
+    "album": "Star Wars: The Rise of Skywalker (Original Motion Picture Soundtrack)"
+   },
+   {
+    "id": 18671646,
+    "name": "Main Title/Rebel Blockade Runner (Medley)",
+    "artists": [
+     "John Williams",
+     "London Symphony Orchestra"
+    ],
+    "album": "Star Wars Episode IV: A New Hope (Original Motion Picture Soundtrack)"
+   },
+   {
+    "id": 446549799,
+    "name": "The Imperial Suite",
+    "artists": [
+     "Michael Giacchino"
+    ],
+    "album": "Rogue One: A Star Wars Story (Original Motion Picture Soundtrack)"
+   },
+   {
+    "id": 1489073,
+    "name": "The Throne Room / End Title",
+    "artists": [
+     "John Williams"
+    ],
+    "album": "Star Wars: A New Hope (RCA Special Edition)"
+   },
+   {
+    "id": 39449177,
+    "name": "March of the Resistance",
+    "artists": [
+     "John Williams"
+    ],
+    "album": "Star Wars: The Force Awakens (Original Motion Picture Soundtrack)"
+   }
+  ]
+ },
+ "辛德勒的名单主题曲": {
+  "artist": "约翰威廉姆斯",
+  "q": "辛德勒的名单 Schindler's List",
+  "cands": [
+   {
+    "id": 1387538839,
+    "name": "Schindler's List: Theme",
+    "artists": [
+     "Anne-Sophie Mutter",
+     "The Recording Arts Orchestra of Los Angeles",
+     "John Williams"
+    ],
+    "album": "Across The Stars"
+   },
+   {
+    "id": 2091665794,
+    "name": "辛德勒的名单 SCHINDLER'S LIST",
+    "artists": [
+     "纯音乐"
+    ],
+    "album": "鸟儿到来 ARRIVAL OF THE BIRDS"
+   },
+   {
+    "id": 1489566,
+    "name": "Theme From Schindler's List",
+    "artists": [
+     "John Williams"
+    ],
+    "album": "Schindler's List (Original Motion Picture Soundtrack)"
+   },
+   {
+    "id": 2088431736,
+    "name": "辛德勒的名单 Schindler's List 小提琴 钢琴",
+    "artists": [
+     "琴者"
+    ],
+    "album": "小提琴钢琴浪漫之旅 I"
+   },
+   {
+    "id": 2157304233,
+    "name": "辛德勒的名单-Theme From Schindler's List 吉他版",
+    "artists": [
+     "林哲成（命里阿苦）"
+    ],
+    "album": "钢弦上的古典音乐"
+   },
+   {
+    "id": 1451380664,
+    "name": "辛德勒的名单Schindlers List",
+    "artists": [
+     "王佳稚"
+    ],
+    "album": "Romance"
+   },
+   {
+    "id": 1944135003,
+    "name": "Schindler's list（辛德勒的名单）-口琴版",
+    "artists": [
+     "图嘉陈"
+    ],
+    "album": "呼吸簧鸣之间"
+   },
+   {
+    "id": 2154002464,
+    "name": "Schindler‘s List（辛德勒的名单）",
+    "artists": [
+     "Sally"
+    ],
+    "album": "Beautiful World"
+   },
+   {
+    "id": 1489282,
+    "name": "Theme from Schindler's List",
+    "artists": [
+     "John Williams"
+    ],
+    "album": "John Williams: Live At The Barbican Centre London '96"
+   },
+   {
+    "id": 3427314127,
+    "name": "Theme from Schindler's List (Version for Cello & Orchestra)",
+    "artists": [
+     "Sheku Kanneh-Mason",
+     "London Philharmonic Orchestra",
+     "Edward Gardner",
+     "John Williams"
+    ],
+    "album": "John Williams: Theme from Schindler's List (Version for Cello & Orchestra)"
+   }
+  ]
+ },
+ "狮子王配乐": {
+  "artist": "汉斯季默",
+  "q": "狮子王 Lion King 配乐",
+  "cands": [
+   {
+    "id": 5051356,
+    "name": "I Just Can't Wait To Be King",
+    "artists": [
+     "Various Artists"
+    ],
+    "album": "The Lion King Complete Score"
+   },
+   {
+    "id": 5051367,
+    "name": "Hakuna Matata",
+    "artists": [
+     "Various Artists"
+    ],
+    "album": "The Lion King Complete Score"
+   },
+   {
+    "id": 5051379,
+    "name": "Can You Feel The Love Tonight (End Credits - Part II) - Elton John",
+    "artists": [
+     "Various Artists"
+    ],
+    "album": "The Lion King Complete Score"
+   },
+   {
+    "id": 5051353,
+    "name": "This Land",
+    "artists": [
+     "Various Artists"
+    ],
+    "album": "The Lion King Complete Score"
+   },
+   {
+    "id": 5051380,
+    "name": "Circle of Life (Film Version)",
+    "artists": [
+     "Various Artists"
+    ],
+    "album": "The Lion King Complete Score"
+   },
+   {
+    "id": 5051358,
+    "name": "Father and Son",
+    "artists": [
+     "Various Artists"
+    ],
+    "album": "The Lion King Complete Score"
+   },
+   {
+    "id": 5051382,
+    "name": "Be Prepared (Film Version)",
+    "artists": [
+     "Various Artists"
+    ],
+    "album": "The Lion King Complete Score"
+   },
+   {
+    "id": 5051375,
+    "name": "He Lives In You",
+    "artists": [
+     "Various Artists"
+    ],
+    "album": "The Lion King Complete Score"
+   },
+   {
+    "id": 5051351,
+    "name": "Circle of Life",
+    "artists": [
+     "Various Artists"
+    ],
+    "album": "The Lion King Complete Score"
+   },
+   {
+    "id": 5051390,
+    "name": "Can You Feel The Love Tonight",
+    "artists": [
+     "Various Artists"
+    ],
+    "album": "The Lion King Complete Score"
+   }
+  ]
+ },
+ "图兰朵": {
+  "artist": "普契尼",
+  "q": "图兰朵 普契尼 Turandot",
+  "cands": [
+   {
+    "id": 426881126,
+    "name": "Turandot / Act 3:\"Nessun dorma\"",
+    "artists": [
+     "Wiener Philharmoniker",
+     "Plácido Domingo",
+     "Herbert von Karajan",
+     "Wiener Staatsopernchor"
+    ],
+    "album": "Puccini: Turandot"
+   },
+   {
+    "id": 426881088,
+    "name": "Turandot / Act 1:Là sui monti dell'Est (Coro di ragazzi)",
+    "artists": [
+     "Wiener Philharmoniker",
+     "Herbert von Karajan",
+     "Wiener Sängerknaben"
+    ],
+    "album": "Puccini: Turandot"
+   },
+   {
+    "id": 426881093,
+    "name": "Turandot / Act 1:Popolo di Pechino! (Un Mandarino Coro)",
+    "artists": [
+     "Wiener Philharmoniker",
+     "Siegmund Nimsgern",
+     "Herbert von Karajan",
+     "Wiener Staatsopernchor"
+    ],
+    "album": "Puccini: Turandot"
+   },
+   {
+    "id": 426881104,
+    "name": "Turandot / Act 1:\"Signore ascolta!\"",
+    "artists": [
+     "Barbara Hendricks",
+     "Wiener Philharmoniker",
+     "Herbert von Karajan"
+    ],
+    "album": "Puccini: Turandot"
+   },
+   {
+    "id": 426881096,
+    "name": "Turandot / Act 1:Gira la cote! (Coro Calaf Liù)",
+    "artists": [
+     "Barbara Hendricks",
+     "Wiener Philharmoniker",
+     "Plácido Domingo",
+     "Herbert von Karajan",
+     "Wiener Staatsopernchor"
+    ],
+    "album": "Puccini: Turandot"
+   },
+   {
+    "id": 426881101,
+    "name": "Turandot / Act 1:Fermo! Che fai? (Ping Pong Pang Calaf)",
+    "artists": [
+     "Gottfried Hornik",
+     "Wiener Philharmoniker",
+     "Plácido Domingo",
+     "Herbert von Karajan",
+     "Francisco Araiza",
+     "Heinz Zednik"
+    ],
+    "album": "Puccini: Turandot"
+   },
+   {
+    "id": 426881131,
+    "name": "Turandot / Act 2:Gravi enormi ed imponenti (Coro)",
+    "artists": [
+     "Wiener Philharmoniker",
+     "Herbert von Karajan",
+     "Wiener Staatsopernchor"
+    ],
+    "album": "Puccini: Turandot"
+   },
+   {
+    "id": 426881094,
+    "name": "Turandot / Act 1:Indietro cani! (Coro Liù)",
+    "artists": [
+     "Barbara Hendricks",
+     "Wiener Philharmoniker",
+     "Herbert von Karajan",
+     "Wiener Staatsopernchor"
+    ],
+    "album": "Puccini: Turandot"
+   },
+   {
+    "id": 426881106,
+    "name": "Turandot / Act 1:Ah! Per l'ultima volta! (Timur Liù Ping Pang Pong Calaf Coro)",
+    "artists": [
+     "Barbara Hendricks",
+     "Gottfried Hornik",
+     "Wiener Philharmoniker",
+     "Plácido Domingo",
+     "Herbert von Karajan",
+     "Francisco Araiza",
+     "Ruggero Raimondi",
+     "Heinz Zednik",
+     "Wiener Staatsopernchor"
+    ],
+    "album": "Puccini: Turandot"
+   },
+   {
+    "id": 426881105,
+    "name": "Turandot / Act 1:\"Non piangere Liu\"",
+    "artists": [
+     "Barbara Hendricks",
+     "Wiener Philharmoniker",
+     "Plácido Domingo",
+     "Herbert von Karajan",
+     "Ruggero Raimondi"
+    ],
+    "album": "Puccini: Turandot"
+   }
+  ]
+ },
+ "歌剧魅影": {
+  "artist": "韦伯",
+  "q": "歌剧魅影 Phantom of the Opera",
+  "cands": [
+   {
+    "id": 993453,
+    "name": "The Phantom Of The Opera",
+    "artists": [
+     "Original London Cast"
+    ],
+    "album": "The Phantom of the Opera (Original 1986 London Cast)"
+   },
+   {
+    "id": 5049239,
+    "name": "Phantom of the Opera",
+    "artists": [
+     "Various Artists"
+    ],
+    "album": "The Phantom of the Opera (2004 Movie Soundtrack)"
+   },
+   {
+    "id": 38846467,
+    "name": "The Phantom Of The Opera",
+    "artists": [
+     "Original Moscow Cast Of The Phantom Of The Opera"
+    ],
+    "album": "The Phantom Of The Opera"
+   },
+   {
+    "id": 3412645405,
+    "name": "The Phantom of the Opera (The Andrew Lloyd Webber 2026 Mix)",
+    "artists": [
+     "Andrew Lloyd Webber",
+     "Michael Crawford",
+     "The Phantom Of The Opera Original London Cast",
+     "Sarah Brightman"
+    ],
+    "album": "The Phantom of the Opera (The Andrew Lloyd Webber 2026 Mix)"
+   },
+   {
+    "id": 480769425,
+    "name": "The Phantom Of The Opera (歌剧魅影)",
+    "artists": [
+     "Albert Bennett"
+    ],
+    "album": "歌剧魅影 (安德烈洛依韦伯钢琴全纪录)"
+   },
+   {
+    "id": 2752202567,
+    "name": "The Phantom of the Opera",
+    "artists": [
+     "Emmy Rossum",
+     "Andrew Lloyd Webber",
+     "Gerard Butler"
+    ],
+    "album": "The Phantom of the Opera (Original Motion Picture Soundtrack)"
+   },
+   {
+    "id": 2752202566,
+    "name": "Think of Me",
+    "artists": [
+     "Emmy Rossum",
+     "Patrick Wilson",
+     "Andrew Lloyd Webber"
+    ],
+    "album": "The Phantom of the Opera (Original Motion Picture Soundtrack)"
+   },
+   {
+    "id": 3406390,
+    "name": "The Phantom of the Opera",
+    "artists": [
+     "Sarah Brightman",
+     "Andrew Lloyd Webber"
+    ],
+    "album": "Sings the Music of Andrew Lloyd Webber"
+   },
+   {
+    "id": 1931811,
+    "name": "Music of the Night",
+    "artists": [
+     "Ramin Karimloo"
+    ],
+    "album": "Ramin"
+   },
+   {
+    "id": 993475,
+    "name": "All I Ask Of You",
+    "artists": [
+     "Original London Cast"
+    ],
+    "album": "The Phantom of the Opera (Original 1986 London Cast)"
+   }
+  ]
+ },
+ "猫 音乐剧": {
+  "artist": "韦伯",
+  "q": "猫 音乐剧 Cats",
+  "cands": [
+   {
+    "id": 993168,
+    "name": "Memory",
+    "artists": [
+     "Elaine Paige"
+    ],
+    "album": "The Very Best Of Andrew Lloyd Webber"
+   },
+   {
+    "id": 1299346137,
+    "name": "Memory",
+    "artists": [
+     "Cats The Musical"
+    ],
+    "album": "Music from Cats"
+   },
+   {
+    "id": 1410775670,
+    "name": "Macavity (From The Motion Picture Soundtrack \"Cats\")",
+    "artists": [
+     "Taylor Swift"
+    ],
+    "album": "Cats: Highlights From The Motion Picture Soundtrack"
+   },
+   {
+    "id": 1410773914,
+    "name": "Beautiful Ghosts (From The Motion Picture Soundtrack \"Cats\")",
+    "artists": [
+     "Taylor Swift"
+    ],
+    "album": "Cats: Highlights From The Motion Picture Soundtrack"
+   },
+   {
+    "id": 1410230509,
+    "name": "Memory (From The Motion Picture Soundtrack \"Cats\")",
+    "artists": [
+     "Jennifer Hudson"
+    ],
+    "album": "Cats: Highlights From The Motion Picture Soundtrack"
+   },
+   {
+    "id": 1410773905,
+    "name": "Jellicle Songs For Jellicle Cats (From The Motion Picture Soundtrack \"Cats\")",
+    "artists": [
+     "Cast Of The Motion Picture \"Cats\""
+    ],
+    "album": "Cats: Highlights From The Motion Picture Soundtrack"
+   },
+   {
+    "id": 2752203270,
+    "name": "Macavity: The Mystery Cat",
+    "artists": [
+     "Donna King",
+     "Hector Jaime Mercado",
+     "Harry Groener",
+     "Andrew Lloyd Webber",
+     "Kenneth Ard",
+     "Wendy Edmead",
+     "\"Cats\" 1983 Broadway Cast"
+    ],
+    "album": "Cats (Original Broadway Cast Recording)"
+   },
+   {
+    "id": 254146,
+    "name": "小手拉大手",
+    "artists": [
+     "梁静茹"
+    ],
+    "album": "亲亲"
+   },
+   {
+    "id": 1334112562,
+    "name": "飘荡",
+    "artists": [
+     "胡莎莎"
+    ],
+    "album": "飘荡"
+   },
+   {
+    "id": 5263407,
+    "name": "黑猫警长",
+    "artists": [
+     "沈小岑"
+    ],
+    "album": "记忆的符号-中国电影百年寻音集 CD19"
+   }
+  ]
+ }
+}
