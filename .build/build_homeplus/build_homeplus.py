@@ -672,6 +672,47 @@ def build_media(media, title):
             '<span class="card__media-fallback" aria-hidden="true">{fb}</span></div>').format(fb=esc(first_char(title)))
 
 
+# 【2026-12-20 新增】build_carousel：电商轮播图（卡片版式 4/5 专用）
+# 媒体单元格按中文逗号「，」拆成 N 个 URL → N 张图。
+# 只按全角「，」拆：URL 自带的半角逗号参数（如百度 u=315987885,4050958705）不会被误拆。
+# 无合法 URL → 降级 build_media（首字占位等原有 5 形态）；单个 URL → 轮播骨架但不出箭头/圆点（JS 亦按 count 隐藏控件）。
+def build_carousel(media, title):
+    """媒体单元格 → 轮播图 HTML：每张图 = 一个 slide + 一个圆点；无合法 URL → 降级 build_media。"""
+    raw = (media or "").strip()
+    # 只按全角「，」拆；半角逗号保留给 URL 自带参数（如百度 u=1,2）。
+    parts = [p.strip() for p in raw.split("，") if p.strip()]
+    urls = [p for p in parts if is_url(p)]
+    if not urls:
+        return build_media(media, title)   # 无合法图 → 首字占位等原有 5 形态兜底
+    n = len(urls)
+    slides = "".join(
+        '<div class="carousel__slide">'
+        '<img class="card__media-img" src="{src}" alt="" '
+        'loading="lazy" decoding="async" referrerpolicy="no-referrer" '
+        'onerror="this.remove()"></div>'
+        .format(src=esc(u)) for u in urls
+    )
+    dots = "".join(
+        '<button type="button" class="carousel__dot{active}" data-idx="{i}" '
+        'aria-label="第{n}张"></button>'
+        .format(active=" is-active" if i == 0 else "", i=i, n=i + 1)
+        for i in range(n)
+    )
+    arrows = ""
+    if n > 1:
+        arrows = (
+            '<button type="button" class="carousel__arrow carousel__arrow--prev" aria-label="上一张">‹</button>'
+            '<button type="button" class="carousel__arrow carousel__arrow--next" aria-label="下一张">›</button>'
+        )
+    return (
+        '<div class="card__media card__media--carousel" data-carousel data-count="{n}">'
+        '<div class="carousel__track">{slides}</div>'
+        '{arrows}'
+        '<div class="carousel__dots">{dots}</div>'
+        '</div>'
+    ).format(n=n, slides=slides, arrows=arrows, dots=dots)
+
+
 # 【步骤 31】build_tags：分类名固定第 1 个标签（铁律）
 def build_tags(category, tags):
     """标签行：其余标签在前，分类名固定放末尾（去重）——按钮可点击筛选"""
@@ -713,8 +754,13 @@ def frag_card(c):
     d = val(c, "卡片描述")
     cat = val(c, "分类名称")
     layout = val(c, "卡片版式", "1")
-    cls = {"1": "card--t1", "2": "card--t2", "3": "card--t3"}.get(layout, "card--t2")
-    media_html = build_media(val(c, "卡片媒体"), t)
+    cls = {"1": "card--t1", "2": "card--t2", "3": "card--t3",
+           "4": "card--t4", "5": "card--t5"}.get(layout, "card--t2")
+    # 版式 4/5 = t2/t3 的轮播改版：媒体区用电商轮播（中文逗号分隔多图）。
+    if layout in ("4", "5"):
+        media_html = build_carousel(val(c, "卡片媒体"), t)
+    else:
+        media_html = build_media(val(c, "卡片媒体"), t)
     tags_html = build_tags(cat, parse_tags(val(c, "卡片标签")))
     links = collect_links(c)
     links_html = build_links(links, val(c, "跳转属性"))

@@ -116,16 +116,21 @@
 
   var catBtns = Array.prototype.slice.call(document.querySelectorAll('.category-btn'));
   var cards = Array.prototype.slice.call(document.querySelectorAll('.card'));
-  /* 可整行联动展开的类型1/2/3卡片（类型4 等 2×N 栅格不参与） */
+  /* 可整行联动展开的类型1/2/3/4/5卡片（4/5 分别是 2/3 的轮播改版，文字区行为一致）。
+     其他 2×N 栅格类型不参与。 */
   var expandableCards = cards.filter(function (c) {
-    return c.classList.contains('card--t1') || c.classList.contains('card--t2') || c.classList.contains('card--t3');
+    return c.classList.contains('card--t1') || c.classList.contains('card--t2') ||
+           c.classList.contains('card--t3') || c.classList.contains('card--t4') ||
+           c.classList.contains('card--t5');
   });
-  /* 取卡片的「可展开类型」（t1/t2/t3），非此类返回 null */
+  /* 取卡片的「可展开类型」（t1/t2/t3/t4/t5），非此类返回 null */
   function getCardExpandType(card) {
     if (!card) { return null; }
     if (card.classList.contains('card--t1')) { return 't1'; }
     if (card.classList.contains('card--t2')) { return 't2'; }
     if (card.classList.contains('card--t3')) { return 't3'; }
+    if (card.classList.contains('card--t4')) { return 't4'; }
+    if (card.classList.contains('card--t5')) { return 't5'; }
     return null;
   }
   /* 名称折叠态默认行数：类型1 = 2 行（与 48px 图标平行）；类型2/3 = 1 行（用户指定）。 */
@@ -583,6 +588,96 @@
       addTag(t.getAttribute('data-tag'));
     }
   });
+
+  /* ── 2b. 电商轮播（卡片版式 4/5）：箭头 / 圆点 / 自动播放 / 触摸滑动 ──
+     渐进增强：无 JS 时首图正常显示（HTML 已渲染全部 slide，靠 overflow 裁切）。
+     每个轮播独立维护 index，切换只改 transform + 圆点态；单图(data-count=1)不启动。 */
+  (function () {
+    var boxes = Array.prototype.slice.call(document.querySelectorAll('[data-carousel]'));
+    if (!boxes.length) { return; }
+    var AUTO_MS = 4500;   // 自动播放间隔
+
+    boxes.forEach(function (box) {
+      var count = parseInt(box.getAttribute('data-count'), 10) || 0;
+      if (count < 2) { return; }                 // 单图：无需交互
+      var track = box.querySelector('.carousel__track');
+      var dots = Array.prototype.slice.call(box.querySelectorAll('.carousel__dot'));
+      if (!track || !dots.length) { return; }
+      var idx = 0;
+      var timer = null;
+      var hovered = false;
+
+      function go(next) {
+        idx = ((next % count) + count) % count;  // 循环（含负数）
+        track.style.transform = 'translateX(' + (-100 * idx) + '%)';
+        for (var i = 0; i < dots.length; i++) {
+          if (i === idx) { dots[i].classList.add('is-active'); }
+          else { dots[i].classList.remove('is-active'); }
+        }
+      }
+      function play() {
+        if (timer || hovered || document.hidden) { return; }
+        timer = setInterval(function () { go(idx + 1); }, AUTO_MS);
+      }
+      function pause() {
+        if (timer) { clearInterval(timer); timer = null; }
+      }
+
+      /* 箭头点击：阻止冒泡（否则触发卡片标题/描述展开委托） */
+      Array.prototype.forEach.call(box.querySelectorAll('.carousel__arrow'), function (btn) {
+        btn.addEventListener('click', function (e) {
+          e.preventDefault();
+          e.stopPropagation();
+          go(idx + (btn.classList.contains('carousel__arrow--next') ? 1 : -1));
+          pause(); play();                       // 手动切换后重置计时
+        });
+      });
+      /* 圆点点击 */
+      dots.forEach(function (dot) {
+        dot.addEventListener('click', function (e) {
+          e.preventDefault();
+          e.stopPropagation();
+          var target = parseInt(dot.getAttribute('data-idx'), 10);
+          if (!isNaN(target)) { go(target); }
+          pause(); play();
+        });
+      });
+      /* 悬停暂停 / 离开续播 */
+      box.addEventListener('mouseenter', function () { hovered = true; pause(); });
+      box.addEventListener('mouseleave', function () { hovered = false; play(); });
+      /* 触摸滑动：横向位移 > 竖向上限才算一次滑动，避免干扰页面纵向滚动 */
+      var tsX = 0, tsY = 0, tracking = false;
+      box.addEventListener('touchstart', function (e) {
+        if (!e.touches || !e.touches.length) { return; }
+        tsX = e.touches[0].clientX; tsY = e.touches[0].clientY; tracking = true;
+        pause();
+      }, { passive: true });
+      box.addEventListener('touchend', function (e) {
+        if (!tracking) { return; }
+        tracking = false;
+        var chX = (e.changedTouches && e.changedTouches[0]) ? e.changedTouches[0].clientX - tsX : 0;
+        var chY = (e.changedTouches && e.changedTouches[0]) ? e.changedTouches[0].clientY - tsY : 0;
+        if (Math.abs(chX) > 32 && Math.abs(chX) > Math.abs(chY)) { go(idx + (chX < 0 ? 1 : -1)); }
+        play();
+      }, { passive: true });
+
+      /* 仅在轮播进入视口时播放，离屏暂停（省资源 + 避免后台空转） */
+      if ('IntersectionObserver' in window) {
+        var obs = new window.IntersectionObserver(function (entries) {
+          entries.forEach(function (en) {
+            if (en.isIntersecting) { play(); } else { pause(); }
+          });
+        }, { threshold: 0.15 });
+        obs.observe(box);
+      } else {
+        play();
+      }
+      /* 页面隐藏时全局暂停，回来续播 */
+      document.addEventListener('visibilitychange', function () {
+        if (document.hidden) { pause(); } else { play(); }
+      });
+    });
+  })();
 
   /* ── 3. 筛选标签区：单个删除 / 清除筛选（不影响分类与收藏） ── */
   tagsWrap.addEventListener('click', function (e) {

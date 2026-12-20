@@ -661,6 +661,116 @@ input, textarea, select { font-family: inherit; }
 /* 纵向卡较高：不强行拉伸同行卡片 */
 .card--t3 { align-self: start; }
 
+/* ═══════════ 结构4/5 = 结构2/3 的轮播改版（v4.2） ═══════════
+   4 = t2 横向（1.618:1）+ 电商轮播；5 = t3 纵向（1:1.618）+ 电商轮播。
+   全部 grid 布局沿用 t2/t3（选择器并列），仅媒体区比例与轮播控件不同。 */
+.card--t4, .card--t5 {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  grid-template-areas:
+    "media media"
+    "title title"
+    "desc  fav"
+    "tags  tags"
+    "links links";
+  row-gap: 6px;
+  padding: 0 0 14px;
+}
+.card--t4 .card__media, .card--t5 .card__media { grid-area: media; }
+.card--t4 .card__title, .card--t5 .card__title {
+  grid-area: title;
+  margin: 12px 14px 0;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: var(--title-lines, 1);
+  height: calc(var(--title-lines, 1) * 1.5em);
+  overflow: hidden;
+  white-space: normal;
+  cursor: pointer;
+}
+.card--t4 .card__fav, .card--t5 .card__fav   { grid-area: fav;   margin: 2px 14px 0 0; align-self: start; justify-self: center; }
+.card--t4 .card__desc,  .card--t5 .card__desc  {
+  grid-area: desc;
+  margin: 2px 14px 0;
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+  height: 1.5em; cursor: pointer; line-height: 1.5;
+}
+.card--t4 .card__desc.is-expanded, .card--t5 .card__desc.is-expanded { white-space: normal; height: calc(var(--lines, 1) * 1.5em); }
+.card--t4 .card__tags,  .card--t5 .card__tags  { grid-area: tags;  margin: 10px 14px 0; }
+.card--t4 .card__links, .card--t5 .card__links { grid-area: links; margin: 6px 14px 0; }
+.card--t4 .card__media { aspect-ratio: 1.618 / 1; }   /* 横向轮播（同 t2） */
+.card--t5 .card__media { aspect-ratio: 1 / 1.618; }   /* 纵向轮播（同 t3） */
+.card--t5 { align-self: start; }
+
+/* ── 电商轮播：轨道 + 图片（滑动由 JS 改 transform） ── */
+.card__media--carousel { overflow: hidden; }
+.carousel__track {
+  display: flex;
+  height: 100%;
+  width: 100%;
+  transition: transform .38s cubic-bezier(.22, .61, .36, 1);
+  will-change: transform;
+  touch-action: pan-y;              /* 纵向仍可滚页；横向交给轮播 */
+}
+.carousel__slide {
+  flex: 0 0 100%;
+  width: 100%;
+  height: 100%;
+  position: relative;
+}
+/* 轨道内图片沿用 .card__media-img 的绝对铺满 + object-fit:cover */
+
+/* ── 轮播控件：左右箭头 + 圆点（悬停/聚焦才显形，避免静态干扰） ── */
+.carousel__arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 32px; height: 32px;
+  display: flex; align-items: center; justify-content: center;
+  border: none;
+  border-radius: 50%;
+  background: rgba(0, 0, 0, .42);
+  color: #fff;
+  font-size: 22px; line-height: 1;
+  cursor: pointer;
+  opacity: 0;
+  transition: opacity .18s ease, background-color .18s ease;
+  z-index: 2;
+  padding: 0 0 2px;
+}
+.carousel__arrow--prev { left: 6px; }
+.carousel__arrow--next { right: 6px; }
+.card__media--carousel:hover .carousel__arrow,
+.carousel__arrow:focus-visible { opacity: 1; }
+.carousel__arrow:hover { background: rgba(0, 0, 0, .66); }
+.carousel__arrow:focus-visible { outline: 2px solid var(--gold-bright); outline-offset: 2px; }
+/* 触控设备无 hover：箭头常显（半透明） */
+@media (hover: none) {
+  .carousel__arrow { opacity: .75; }
+}
+
+.carousel__dots {
+  position: absolute;
+  left: 0; right: 0; bottom: 7px;
+  display: flex; justify-content: center; gap: 6px;
+  z-index: 2;
+  pointer-events: none;             /* 容器透传，仅圆点自身可点 */
+}
+.carousel__dot {
+  width: 8px; height: 8px;
+  border: none; border-radius: 50%;
+  background: rgba(255, 255, 255, .5);
+  padding: 0;
+  cursor: pointer;
+  pointer-events: auto;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, .3);
+  transition: background-color .18s ease, transform .18s ease;
+}
+.carousel__dot.is-active { background: var(--gold-bright); transform: scale(1.25); }
+.carousel__dot:focus-visible { outline: 2px solid var(--gold-bright); outline-offset: 2px; }
+/* 单图：圆点仍有 1 个但无意义，隐藏之 */
+.card__media--carousel[data-count="1"] .carousel__dots { display: none; }
+
 /* ═══════════ 第8行块：Footer ═══════════ */
 .footer {
   border-top: 1px solid var(--gold);
