@@ -4,13 +4,13 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>网址导航HTML模板的代码详解 - 正协导航</title>
-  <meta name="description" content="逐模块拆解 build_homeplus.py：从路径常量、资源版本戳、7 个 HTML 模板常量，到 head/JSON-LD、卡片渲染、页面组装与 main 入口，讲清一份 xlsx 如何变成一整个网址导航站。">
+  <meta name="description" content="逐模块拆解 build_homeplus.py：路径常量、7 个 HTML 模板常量、head/JSON-LD、卡片渲染与页面组装。">
   <meta name="keywords" content="build_homeplus.py,HTML模板,网址导航,代码详解,Python,静态站点生成,xlsx,正协导航">
   <meta name="author" content="正协导航">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://zhengxie.info/articles/网址导航HTML模板的代码详解/">
   <meta property="og:title" content="网址导航HTML模板的代码详解 - 正协导航">
-  <meta property="og:description" content="逐模块拆解 build_homeplus.py：从路径常量、资源版本戳、7 个 HTML 模板常量，到 head/JSON-LD、卡片渲染、页面组装与 main 入口。">
+  <meta property="og:description" content="逐模块拆解 build_homeplus.py：路径常量、7 个 HTML 模板常量、head/JSON-LD、卡片渲染与页面组装。">
   <meta property="og:type" content="article">
   <meta property="og:url" content="https://zhengxie.info/articles/网址导航HTML模板的代码详解/">
   <meta property="og:image" content="https://zhengxie.info/assets/images/og-image.png">
@@ -197,7 +197,7 @@ PAGES = os.path.join(HERE, "pages.unified.xlsx")</code></pre>
       <p><code>frag_head()</code> 负责把页面配置翻译成 head：先算 <code>canonical</code>（根页是域名加斜杠，其余是域名加 <code>页面路径</code>），再调 <code>build_jsonld()</code> 取结构化数据块，最后按统计开关拼预连接与脚本。</p>
       <p><code>build_jsonld()</code> 是当前三态分派的核心：</p>
       <ul>
-        <li><strong>首页（<code>dp == "/"</code>）</strong>→ <code>WebSite</code> + <code>SearchAction</code>，声明站内搜索能力。</li>
+        <li><strong>首页（<code>dp == "/"</code>）</strong>→ 仅 <code>WebSite</code>（站点名称与简介），不再声明 <code>SearchAction</code>；站内筛选由前端 <code>#q=</code> 参数承担。</li>
         <li><strong>普通专题页</strong> → <code>WebPage</code> + <code>BreadcrumbList</code>（首页 › 专题导航 › 本专题）。</li>
         <li><strong>专题导航 hub</strong> → 已从本脚本移出，由 <code>build_hub_topics.py</code> 单独生成。</li>
       </ul>

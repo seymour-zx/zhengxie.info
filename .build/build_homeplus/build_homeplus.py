@@ -230,7 +230,7 @@ PAGE_TEMPLATE = """<!DOCTYPE html>
   {consent}
   <header class="hero">
     <h1 class="hero__logo">{brand}</h1>
-    <p class="hero__slogan">{slogan}</p>
+    <{slogan_tag} class="hero__slogan">{slogan_text}</{slogan_tag}>
 {search}{intro}  </header>
 {ads_top}  <div class="sticky-top">
 {nav}    <section class="site-search" aria-label="站内筛选">
@@ -381,9 +381,8 @@ def build_jsonld(page, dp, canonical):
         return [json.dumps({
             "@context": "https://schema.org", "@type": "WebSite",
             "name": title, "url": canonical, "description": desc,
-            "potentialAction": {"@type": "SearchAction",
-                                "target": canonical + "?q={search_term_string}",
-                                "query-input": "required name=search_term_string"},
+            "publisher": {"@type": "Organization", "name": BRAND,
+                          "url": SITE_DOMAIN},
         }, ensure_ascii=False)]
     # 专题页：WebPage + BreadcrumbList（面包屑：首页 › 专题导航 › 本专题）
     webpage_ld = json.dumps({"@context": "https://schema.org", "@type": "WebPage",
@@ -899,10 +898,19 @@ def build_page(dp, page, page_cards):
     page_cats = ordered_categories(_sorted_page_cards(page_cards, "行类排序"))
     cards_html = render_cards(page_cards)
     nav = frag_category_nav(page_cats)
+    # P2-7：专题页在 hero 的 slogan 行输出带专题名的 h2（首页仍为 p，不破坏视觉骨架）
+    if dp == "/":
+        slogan_tag, slogan_text = "p", SLOGAN
+    else:
+        topic = val(page, "导航名称")
+        if topic == "互联网新闻信息稿源单位名单索引":
+            topic = "稿源单位索引"
+        slogan_tag = "h2"
+        slogan_text = f"{esc(topic)} · {SLOGAN}" if topic else SLOGAN
     return PAGE_TEMPLATE.format(
         head=frag_head(page, dp, bool(slot_numbers), rel),
         sprite=frag_star_sprite(), consent=frag_consent_bar(),
-        brand=BRAND, slogan=SLOGAN,
+        brand=BRAND, slogan_tag=slogan_tag, slogan_text=slogan_text,
         search=search_box, intro=intro,
         ads_top=ads_top, nav=nav, card_count=len(page_cards), cards=cards_html,
         ads_bottom=ads_bottom, footer=frag_footer(rel), scroll_btns=frag_scroll_btns(),

@@ -175,6 +175,8 @@ input, textarea, select { font-family: inherit; }
 }
 .hero__slogan {
   margin-top: 10px;
+  margin-bottom: 1em;
+  font-weight: normal;
   font-family: var(--serif);
   font-size: clamp(15px, 2.2vw, 21px);
   color: var(--red);
